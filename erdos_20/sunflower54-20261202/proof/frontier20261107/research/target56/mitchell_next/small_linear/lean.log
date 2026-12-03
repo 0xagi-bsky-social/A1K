@@ -1,0 +1,3 @@
+'PrivateBound.denseNine' depends on axioms: [propext, Quot.sound]
+'PrivateBound.closedCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateBound.minLinear' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,27 @@
+# A family of 55 four-sets with a degree-seventeen point uses exactly eighteen sites
+
+**Corrected seventeen-site exclusion.** A fresh traversal with the tracked deficit switch disabled covered all eleven physical roots, made 4,868,023 placements and sent 292,864 to coloring. Every complete root returned zero. The separate sixteen-site census also returned zero for all eleven roots, using the plain weight floor and 412,292 placements. With at most fifteen sites, 17+14·14=213 incidences falls short of 220. The independent maximum-seventeen support price bounds the support by 1,880,156,542/100,000,000, strictly less than nineteen. These calculations re-establish the displayed support theorem. The historical tables below are retained for comparison. [Fresh status and receipts](../DEFICIT_REPLAY.md) · [Exact seventeen-site results](../SAFE_17_standard.log) · [Extra four roots](../SAFE_17_extra.log) · [Sixteen-site results](../SAFE_16_standard.log) · [Support price](../../../support26/NINETEEN_ONLY_SIXTEEN.md)
+
+Let a finite family consist of 55 distinct four-element sets, with no three distinct members having identical pairwise intersections. If some point p belongs to seventeen members, the union has exactly 18 elements.
+
+The unrestricted 55-member support theorem gives at most eighteen sites. On sixteen or fewer sites every such family has at most 54 members. At order 55 each of the other sites has degree between eight and fourteen whenever a seventeen-site is present. [Upper support](../../../support26/ACTUAL18_AT55.md) · [Sixteen-site exclusion](../../../../frontier20261120_push/next/SIXTEEN_REGULAR.md) · [Other points have degree at most fourteen](../../degree15/UNIQUE_SEVENTEEN.md) · [Minimum eight](../../full/MINIMUM_EIGHT_55.md)
+
+Assume there are seventeen sites. Up to relabeling, the complete triple link at p belongs to eleven classes. Classes 2, 4, 6 and 7 have previous order-55 exclusions on the permitted ground. For the seven other classes, an explicit point permutation identifies the physical input used in the two-star enumeration with the corresponding complete seventeen-link. [Permutations](INDEX.log) · [Permutation verifier](root_index.py) · [Root 2](../../full/root2_exact18_55_integer_replay.log) · [Root 4](../../full/TYPE_FOUR.md) · [Root 6](../../full/TYPE_SIX.md) · [Root 7](../../full/TYPE_SEVEN.md)
+
+For each remaining link, choose an ordinary point q from a collection of complete second stars that must occur by the degree and centered-score bounds. The complete second-star list covers a choice even if several sites have the same degree or weight. Enumeration matches the common two-point link through p,q by actual vertex permutations, then injects every remaining label of the q-star into the seventeen-site board. The unassigned rows avoid p,q and range over its fifteen other sites. The residual search tests each allowed row against the fixed stars, imposes capacities and removes conflicting pairs, followed where needed by exact extension branching. The program checked every required second-star segment. [Underlying board reduction](../../../board17_general/HIGH_ROOTS.md) · [Specialization and flags](prepare_board.py) · [Journal runner](search.py)
+
+The ordinary links used for pruning have degree 8 through 14. For a triple T of such a link at x, let w(T) sum its intersection sizes with the remaining triples at x. The proven three-singleton bound with disjoint coefficient two and separate maximum 14 at all points other than p yield w(T)≤2d(x)−11+3[p∈T]. The physical triple link at x contains no intersecting nine; if there is no common x,p row it contains no intersecting eight. After checking these conditions for each ordered mark, the two-mark table records all possible triples of total site weight and its two centered contributions, retaining all nondominated triples. The two different physical catalogues independently give 3,375,646 ordered marks, 30,513 signature/degree entries and 77,273 nondominated triples. The numerical tables agree byte for byte. The order-55 point-weight floor is 11,952. [Table emitter](emit_two_marked.cpp) · [Two generation receipts](PREPARE.log) · [Weight and neighborhood bounds](../../../cycle/DISJOINT_EDGES.md)
+
+| Complete root | Labeled common-section identifications | Completed placements | Passed to coloring | Open extensions |
+|---:|---:|---:|---:|---:|
+| 0 | 23,296 | 699,310 | 53,844 | 0 |
+| 1 | 16,232 | 777,543 | 35,096 | 0 |
+| 3 | 5,966 | 313,214 | 16,288 | 0 |
+| 5 | 7,078 | 369,547 | 27,987 | 0 |
+| 8 | 7,020 | 478,677 | 44,537 | 0 |
+| 9 | 7,826 | 665,670 | 22,260 | 0 |
+| 10 | 13,570 | 958,936 | 54,547 | 0 |
+
+The table gives the ordinary finite search, including the exact residual decision. Thus none of the eleven roots can yield size 55 on seventeen sites. The family in the theorem, if one exists, must use eighteen sites. [Complete primary receipt](ROOT_SEARCH.log)
+
+A separate execution reads the second physical two-mark tables, uses the opposite label and residual branch order, and runs the full final degree dynamic program. All seven complete roots again have zero open extensions. Their completed-placement counts in root order 0,1,3,5,8,9,10 are 700,164, 777,126, 313,242, 370,969, 479,444, 666,218, and 963,359. This verifies the search under a second traversal using the same residual decision implementation. [Second search construction](second_board.py) · [Complete replay](REPLAY_SEARCH.log)

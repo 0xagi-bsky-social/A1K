@@ -1,0 +1,5 @@
+# At most five degree-nine sites at order 55 and maximum fourteen
+
+In the support of an ordinary three-sunflower-free family F of 55 four-sets of maximum point degree fourteen, let S be the set of degree-nine sites. They are pairwise absent from the same row since the degrees of cooccurring sites have sum at least nineteen. Exactly 9|S| rows meet S, each in one site. Those rows again form an ordinary sunflower-free family. The established exact-transversal bound for four-sets thus gives 9|S|≤53, or |S|≤5. In particular the eighteen-site inventory with eleven degree-fourteen sites, one degree-twelve site and six degree-nine sites is impossible. [Degree-sum bounds](../structure/actual19_pairs55.log) · [Exact-transversal upper bound](../one14_faces/h62/EXACT_UPPER_53.md)
+
+More generally, in any ordinary three-sunflower-free four-uniform family, sites with disjoint incident row sets have total degree at most 53. Restrict the family to the rows incident with one of those sites and apply the same theorem.

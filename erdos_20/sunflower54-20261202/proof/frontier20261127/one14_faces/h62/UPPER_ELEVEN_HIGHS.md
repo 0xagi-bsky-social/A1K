@@ -1,0 +1,18 @@
+# At most eleven maximum sites in a 56-member family of peak degree fourteen
+
+Suppose a family of 56 distinct four-sets has no ordinary three-sunflower and has maximum site degree fourteen. The number of sites of degree fourteen is at most eleven. Combined with the previously verified minimum, the candidates here are eight, nine, ten and eleven. [Lower bound](EIGHT_MAXIMUM_SITES.md) · [Exclusion of thirteen or more](UPPER_TWELVE_HIGHS.md)
+
+If there were twelve maximum sites, the remaining six sites on the eighteen-point support would have total degree 56. All degrees are at least eight. Summing the unrestricted per-degree weight ceilings and requiring total weight 12,480 leaves sixteen degree inventories. This deliberately uses the earlier, weaker numerical threshold. In twelve inventories, mark every site of degree eight or nine as a small site. Two small sites never meet in a row. Match the exact row-corner and cross-pair graph identities described in the thirteen-high proof. Each case has an independently reconstructed equality of its physical link and row files and an integer infeasibility or weight certificate. [Small-site argument](UPPER_TWELVE_HIGHS.md) · [Inventory-specific sources and numerical gaps](twelve_complete.json)
+
+For the other four inventories, assign the actual degrees of all seventeen labels surrounding each physical link. Labels outside its support use the remaining inventory multiplicities. Each residual triple with its center must realize an admissible four-corner row of the assigned degrees. Check the H61 overlap inequality with the actual sum of the other three degrees. Record the degrees on that row and its physical corner weight and singleton count. Every two sites of *different* degrees have the same cross-pair graph when reconstructed from either end. Assign a signed charge to its component type and the two degrees, positive at the smaller endpoint and negative at the larger. In a true family such charges cancel. The per-corner charges likewise cancel between stars and rows.
+
+The forward star program assigns the exceptional degrees to the site labels. A second program propagates the lists of permitted degree triples on the rows, prunes exhausted degree multiplicities, and branches on the point having the smallest remaining degree domain. Each independent complete table is byte-for-byte identical to the first. The row programs directly construct all ten trace cells in one direction and recover all trace cells from the four physical corners in the other. Two cases permit a further reduction of corner names to the central degree and sorted row degrees after the initial compatibility test. These use the stronger order-56 edge cap 555, giving weight at least 12,492, and the upper 854 on a degree-fourteen link when the family has maximum degree fourteen. [Actual degree assignment](../all_degree_stars.cpp) · [Independent constraint propagation](../all_degree_csp.cpp) · [Disjoint-edge bound](../../cycle/EIGHT_DEFICIT.md) · [Maximum-root ceiling](../../board18_general/anchor_budget_14_s53.log)
+
+| Six ordinary degrees | Complete labelled star table | Integer upper | Required |
+|---|---:|---:|---:|
+| 8,8,10,10,10,10 | 33,862 | −756,544 | 0 |
+| 9,9,9,9,10,10 | 41,827 | −1,184,144 | 0 |
+| 8,9,9,9,10,11 | 162,936 | −38,399 | 0 |
+| 8,9,9,10,10,10 | 79,275 | 1,243,189,415 | 1,249,200,000 |
+
+All sixteen disjoint inventory branches have checked strict inequalities. The table of receipt digests identifies the precise evidence used for each. [Sixteen-case reconciliation](../twelve_complete.log) · [Whole-row re-evaluation](../all_degree_verify.py) · [Reduced-corner integer re-evaluation](../grade_class_verify.py)

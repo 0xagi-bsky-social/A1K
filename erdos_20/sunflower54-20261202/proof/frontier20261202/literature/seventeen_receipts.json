@@ -1,0 +1,74 @@
+{
+  "seventeen_arxiv": {
+    "url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22sunflower-free%22+OR+all%3A%22delta-system%22%29+AND+%28all%3A%22bounded+degree%22+OR+all%3A%22maximum+degree%22%29+AND+%28cat%3Amath.CO+OR+cat%3Acs.DM%29&max_results=100",
+    "timestamp_utc": "2026-12-02T17:52:22.015708+00:00",
+    "status": 200,
+    "mime": "application/atom+xml",
+    "response_url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22sunflower-free%22+OR+all%3A%22delta-system%22%29+AND+%28all%3A%22bounded+degree%22+OR+all%3A%22maximum+degree%22%29+AND+%28cat%3Amath.CO+OR+cat%3Acs.DM%29&max_results=100",
+    "size": 3040,
+    "sha256": "1c2533a8f103c0cd13812c2e0601a1ebae56a2779b72f7fbbe7740f1718951fb"
+  },
+  "seventeen_zenodo": {
+    "url": "https://zenodo.org/api/records?q=%22sunflower-free%22+AND+%28%22maximum+degree%22+OR+%22point+degree%22+OR+%22bounded+degree%22%29&size=25",
+    "timestamp_utc": "2026-12-02T17:52:22.029274+00:00",
+    "status": 200,
+    "mime": "application/json",
+    "response_url": "https://zenodo.org/api/records?q=%22sunflower-free%22+AND+%28%22maximum+degree%22+OR+%22point+degree%22+OR+%22bounded+degree%22%29&size=25",
+    "size": 13127,
+    "sha256": "152e4e9ef7b94cdc05383d656f4213f59b3ab06c37909ce50f8fd109130f2403"
+  },
+  "seventeen_datacite": {
+    "url": "https://api.datacite.org/dois?query=%28titles.title%3A%22sunflower-free%22+OR+titles.title%3A%22sunflowers%22%29+AND+%28descriptions.description%3A%22maximum+degree%22+OR+descriptions.description%3A%22point+degree%22+OR+descriptions.description%3A%22bounded+degree%22%29&page%5Bsize%5D=50",
+    "timestamp_utc": "2026-12-02T17:52:22.038615+00:00",
+    "status": 200,
+    "mime": "application/json",
+    "response_url": "https://api.datacite.org/dois?query=%28titles.title%3A%22sunflower-free%22+OR+titles.title%3A%22sunflowers%22%29+AND+%28descriptions.description%3A%22maximum+degree%22+OR+descriptions.description%3A%22point+degree%22+OR+descriptions.description%3A%22bounded+degree%22%29&page%5Bsize%5D=50",
+    "size": 10708,
+    "sha256": "ac13736f5c2a43858b3075dfa2f88e19548f9d4d49b2e175e9520832a3181ee9"
+  },
+  "seventeen_hal": {
+    "url": "https://api.archives-ouvertes.fr/search/?q=%28title_t%3A%22sunflower-free%22+OR+title_t%3A%22sunflowers%22%29+AND+%28text%3A%22maximum+degree%22+OR+text%3A%22point+degree%22%29&wt=json&rows=50&fl=title_s%2Curi_s%2Cabstract_s",
+    "timestamp_utc": "2026-12-02T17:52:23.001073+00:00",
+    "status": 200,
+    "mime": "application/json",
+    "response_url": "https://api.archives-ouvertes.fr/search/?q=%28title_t%3A%22sunflower-free%22+OR+title_t%3A%22sunflowers%22%29+AND+%28text%3A%22maximum+degree%22+OR+text%3A%22point+degree%22%29&wt=json&rows=50&fl=title_s%2Curi_s%2Cabstract_s",
+    "size": 116,
+    "sha256": "316b596864c92e18c8f6688107ad49ecfc3fe632ebdc85efe82c65ed28ba8064"
+  },
+  "seventeen_openalex": {
+    "url": "https://api.openalex.org/works?search=sunflower-free+intersecting+four+uniform+maximum+degree+seven&per_page=25&select=id%2Ctitle%2Cdoi%2Cpublication_year",
+    "timestamp_utc": "2026-12-02T17:52:23.731062+00:00",
+    "status": 200,
+    "mime": "application/json",
+    "response_url": "https://api.openalex.org/works?search=sunflower-free+intersecting+four+uniform+maximum+degree+seven&per_page=25&select=id%2Ctitle%2Cdoi%2Cpublication_year",
+    "size": 6607,
+    "sha256": "2cd9908cb722863e4fffe7ae18e53661dc8ef96ea11ce32744504ecad1fd8152"
+  },
+  "seventeen_crossref": {
+    "url": "https://api.crossref.org/works?query.bibliographic=sunflower-free+intersecting+four-uniform+set+families+maximum+point+degree+seven&rows=25&select=DOI%2Ctitle%2Cauthor%2Cpublished",
+    "timestamp_utc": "2026-12-02T17:52:24.354069+00:00",
+    "status": 200,
+    "mime": "application/json",
+    "response_url": "https://api.crossref.org/works?query.bibliographic=sunflower-free+intersecting+four-uniform+set+families+maximum+point+degree+seven&rows=25&select=DOI%2Ctitle%2Cauthor%2Cpublished",
+    "size": 11005,
+    "sha256": "84c3baa39a3e8b8120310707e407fd8bc81c5ef3c79f4c261ba1cd402aaf4bca"
+  },
+  "seventeen_axante": {
+    "url": "https://arxiv.org/html/2609.06175v1",
+    "timestamp_utc": "2026-12-02T17:52:24.390227+00:00",
+    "status": 200,
+    "mime": "text/html",
+    "response_url": "https://arxiv.org/html/2609.06175v1",
+    "size": 863771,
+    "sha256": "43c5dcf7e3c3dee5d6f6476bafce46963486bacedabef11086d319b0c2ad9159"
+  },
+  "seventeen_ratio": {
+    "url": "https://arxiv.org/abs/2607.02589",
+    "timestamp_utc": "2026-12-02T17:52:24.809819+00:00",
+    "status": 200,
+    "mime": "text/html",
+    "response_url": "https://arxiv.org/abs/2607.02589",
+    "size": 41171,
+    "sha256": "41701aad762d32cebe1353299a3ff39619101c894cfba0c50c2bd745259d1eb6"
+  }
+}

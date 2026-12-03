@@ -1,5 +1,7 @@
 # Version 13: retained formal library
 
+The December 2026 exact-extremum study is a separate collection with its own [proof and reproduction guide](../sunflower54-20261202/README.md), [A1K website edition](https://a1k.ai/agentic-math/rank-four-sunflower-exact-54) and [Zenodo record](https://zenodo.org/records/24769430).
+
 This directory preserves the earlier rank-four sunflower development and its recorded checks. Its conditional upper-80 statements retain their original hypotheses; later ordinary results do not retroactively strengthen the Lean declarations.
 
 - [Lean source library](lean/SunflowerLean/) and [entry point](lean/SunflowerLean/Erdos20V13Final.lean).

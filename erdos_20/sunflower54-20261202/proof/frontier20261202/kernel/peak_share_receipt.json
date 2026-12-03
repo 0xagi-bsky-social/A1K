@@ -1,0 +1,25 @@
+{
+  "version": "Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)",
+  "lock": "f0c543e40596add0813e435fe99b635003e3de52d198d749bc5c410d58d7d05c",
+  "source": "f2592d89e83feb7886b73649c871f6ee8b939ef3e62fd2f6c6d3ee4646f59916",
+  "command": [
+    "/home/user/Documents/Codex/2026-08-18/mission-autonomous-mathematical-reverse-engineering-formal/work/erdos20/toolchains/elan/toolchains/leanprover--lean4---v4.26.0/bin/lean",
+    "-o",
+    "PeakShare.olean",
+    "PeakShare.lean"
+  ],
+  "output": "3c3217ec19345f35d6aa55ac11c053dd932837fb1b476b00f26c8d54f1d38bf2",
+  "axioms": {
+    "shares_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "exists_small_share": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "upper55": "unused"
+}

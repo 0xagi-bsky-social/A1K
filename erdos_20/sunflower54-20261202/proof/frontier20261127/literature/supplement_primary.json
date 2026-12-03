@@ -1,0 +1,100 @@
+{
+  "oai_fixedbase.txt": {
+    "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Combinatorics/Sunflower/FixedBase.lean",
+    "utc": "2026-11-27T08:25:43.306115+00:00",
+    "status": 200,
+    "bytes": 2314,
+    "sha256": "989d293114bb6a8873f8038a4196e515ada94dfac46f06c6a79cffd48ea19a52"
+  },
+  "oai_transfer.txt": {
+    "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Combinatorics/Sunflower/Transfer.lean",
+    "utc": "2026-11-27T08:25:43.309128+00:00",
+    "status": 200,
+    "bytes": 5028,
+    "sha256": "5c2738b806425ce2ef3a67f3cfbab356c43413bb78ed3567b9aeea81969912d2"
+  },
+  "oai_intro.tex": {
+    "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/An-exponential-bound-for-sunflowers-November-24-2026/build/intro.tex",
+    "utc": "2026-11-27T08:25:43.309714+00:00",
+    "status": 200,
+    "bytes": 8425,
+    "sha256": "c28b44293f448e417d27f9a7e48b1b71f330c6184605f2b798ee7ef632d111ea"
+  },
+  "oai_words.tex": {
+    "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/An-exponential-bound-for-sunflowers-November-24-2026/build/words.tex",
+    "utc": "2026-11-27T08:25:43.310186+00:00",
+    "status": 200,
+    "bytes": 8503,
+    "sha256": "715bb74a8f04678dfa8ac12f8add076ca2d3c37dfd62d9603efa0e0ca3a8bedc"
+  },
+  "airr_exact.txt": {
+    "url": "https://raw.githubusercontent.com/lluiseriksson/sunflower-base-certificates/3baf37a211b23ba184324190352da8b29c547173/src/sunflower_exact.py",
+    "utc": "2026-11-27T08:25:43.310581+00:00",
+    "status": 200,
+    "bytes": 3996,
+    "sha256": "49084285c14de5ece4feef07777b6e89a0d2b08a434424d41c024336d2c04d0b"
+  },
+  "airr_rank3.json": {
+    "url": "https://raw.githubusercontent.com/lluiseriksson/sunflower-base-certificates/3baf37a211b23ba184324190352da8b29c547173/results/certificates/sf_r3_k3_hemi_icosa_size20.cert.json",
+    "utc": "2026-11-27T08:25:43.310949+00:00",
+    "status": 200,
+    "bytes": 1037,
+    "sha256": "ae7299153ca37c3e10f5995a1ea80ea284d1638eb54b12793a8ece2c7b378306"
+  },
+  "airr_tree.json": {
+    "url": "https://api.github.com/repos/lluiseriksson/sunflower-base-certificates/git/trees/3baf37a211b23ba184324190352da8b29c547173?recursive=1",
+    "utc": "2026-11-27T08:25:43.966612+00:00",
+    "status": 200,
+    "bytes": 13417,
+    "sha256": "290cf1dcc7d012f997574fdc7a05de2a8cdc1233191cae85977036e6f326ed99"
+  },
+  "ahs1972_publisher.xml": {
+    "url": "https://api.elsevier.com/content/article/pii/0097316572901033?httpAccept=text%2Fxml",
+    "utc": "2026-11-27T08:25:43.967476+00:00",
+    "status": 200,
+    "bytes": 1932,
+    "sha256": "b37b75c4eb61824f02f8443a59b64bd8d2b9db317a0d2998a058739a76b72bae"
+  },
+  "ahs1972_openalex.json": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1016/0097-3165(72)90103-3",
+    "utc": "2026-11-27T08:25:43.968890+00:00",
+    "status": 200,
+    "bytes": 12854,
+    "sha256": "0556d565e38bf4aee87b2923b60e2a4c84d42d3e845d38096a0c4cadea0936f6"
+  },
+  "ahs1972_semantic.json": {
+    "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/0097-3165(72)90103-3?fields=title,openAccessPdf,url",
+    "utc": "2026-11-27T08:25:43.970601+00:00",
+    "status": 200,
+    "bytes": 310,
+    "sha256": "bba0401574415f5174449b90b8bc29e8bc4c0b8931df212c4e06ba6f3b0c3d56"
+  },
+  "hexagon.html": {
+    "url": "https://hexagonmath.org/2611.00552v1",
+    "utc": "2026-11-27T08:25:43.971312+00:00",
+    "status": 200,
+    "bytes": 73112,
+    "sha256": "798dcf540487ed9b5cb440f7ed96392147ec8fa793f99d6980f8e303143df657"
+  },
+  "bucic.html": {
+    "url": "https://arxiv.org/abs/2610.26686",
+    "utc": "2026-11-27T08:25:43.972080+00:00",
+    "status": 200,
+    "bytes": 38763,
+    "sha256": "e5a8e1b83a4dbce93a602993e0ed62fd161625739eaef7ce43ffc4d534f98e6c"
+  },
+  "wood.html": {
+    "url": "https://arxiv.org/abs/2611.13495",
+    "utc": "2026-11-27T08:25:44.120137+00:00",
+    "status": 200,
+    "bytes": 37377,
+    "sha256": "cb985b6d6f32e0f8c09d58e1332dfe3af3af4af6ab85cf69fa635b73f75f331d"
+  },
+  "zbmath1972.json": {
+    "url": "https://api.zbmath.org/v1/document/_search?search_string=ti%3A%22Intersection+theorems+for+systems+of+sets%22+%26+au%3AAbbott",
+    "utc": "2026-11-27T08:25:44.265966+00:00",
+    "status": 200,
+    "bytes": 3546,
+    "sha256": "b7daf964df5624ee76482c318a23bbee4d181033dd7f1dd148e94a480506166e"
+  }
+}

@@ -1,0 +1,7 @@
+# Connectivity after deleting any member of a 56-family
+
+Every point of every 56-member sunflower-free four-uniform family has a vertex-biconnected exterior-witness graph on its incident rows. Every bipartition of those incident rows has witnesses from at least two different exterior rows.
+
+Indeed the family has exactly 18 used sites, each of degree at least eight. After deleting any one member it still has 18 used sites. Every 55-family has actual support at most 18. A disconnected witness graph would allow the corresponding point to be split into two nonempty points on separate components, producing a 55-family on 19 used sites. Hence after this arbitrary deletion every such graph stays connected. If the deleted row contains the chosen point, it removes one graph vertex and leaves exactly the induced witness graph on the other vertices. If it avoids the point, it removes all edges for which it is the sole exterior witness. If a cut had only one crossing witness row, deleting it would disconnect the graph.
+
+At order 55 itself, every point has connected witness graph when s=18. At s=17 the simultaneous-splitting argument bounds the sum of the nontrivial component-count increases by one across any selection of sites such that a row contains at most one selected site. [Definition and splitting theorem](EXACT_EIGHTEEN.md) · [Actual support at order 55](../support26/ACTUAL18_AT55.md) · [Minimum degree](../low4/MINIMUM_EIGHT_56.md) · [Kernel-checked simultaneous split](IndependentSplits.lean)

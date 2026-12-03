@@ -1,0 +1,92 @@
+{
+  "zenodo_f25": {
+    "url": "https://zenodo.org/api/records?q=%22sunflower-free%22&size=25&page=1",
+    "timestamp_utc": "2026-12-02T17:01:58.598304+00:00",
+    "status": 200,
+    "mime": "application/json",
+    "response_url": "https://zenodo.org/api/records?q=%22sunflower-free%22&size=25&page=1",
+    "size": 87422,
+    "sha256": "7239688d0f107e585eeecc4560c52827b49bb811f84b2dd22f0b071a52a55a5d"
+  },
+  "zenodo_u25": {
+    "url": "https://zenodo.org/api/records?q=%22sunflower%22+AND+%22four-uniform%22&size=25&page=1",
+    "timestamp_utc": "2026-12-02T17:01:58.611322+00:00",
+    "status": 200,
+    "mime": "application/json",
+    "response_url": "https://zenodo.org/api/records?q=%22sunflower%22+AND+%22four-uniform%22&size=25&page=1",
+    "size": 18746,
+    "sha256": "e534413f873f17b06772417fefca86c1e777c7ca5a4c5b5bf1119434292380ee"
+  },
+  "zenodo_d25": {
+    "url": "https://zenodo.org/api/records?q=%22Delta-system%22+AND+%22petals%22&size=25&page=1",
+    "timestamp_utc": "2026-12-02T17:01:58.613602+00:00",
+    "status": 200,
+    "mime": "application/json",
+    "response_url": "https://zenodo.org/api/records?q=%22Delta-system%22+AND+%22petals%22&size=25&page=1",
+    "size": 8642,
+    "sha256": "b97cf23f9ab33106d2ac5c3257b9c8cc6787e9510d643c9c16e28cbf991a2a84"
+  },
+  "zenodo_r25": {
+    "url": "https://zenodo.org/api/records?q=sunflower+AND+created%3A%5B2026-11-27+TO+2026-12-02%5D&size=25&page=1",
+    "timestamp_utc": "2026-12-02T17:01:59.579760+00:00",
+    "status": 200,
+    "mime": "application/json",
+    "response_url": "https://zenodo.org/api/records?q=sunflower+AND+created%3A%5B2026-11-27+TO+2026-12-02%5D&size=25&page=1",
+    "size": 190516,
+    "sha256": "50332e9c6c591953215f9f043d84ccc034daf7269071d55656825a6c4430e71e"
+  },
+  "cr_short": {
+    "url": "https://api.crossref.org/works?query.title=sunflower-free&filter=from-pub-date%3A2026-11-27%2Cuntil-pub-date%3A2026-12-02&rows=25&select=title%2CDOI%2Cpublished",
+    "timestamp_utc": "2026-12-02T17:02:00.981347+00:00",
+    "status": 200,
+    "mime": "application/json",
+    "response_url": "https://api.crossref.org/works?query.title=sunflower-free&filter=from-pub-date%3A2026-11-27%2Cuntil-pub-date%3A2026-12-02&rows=25&select=title%2CDOI%2Cpublished",
+    "size": 4509,
+    "sha256": "aa35d754d4c48899752e76a4dd1a2a2d82f4a8caf99f00808140b3cab0694ba2"
+  },
+  "openalex_2": {
+    "url": "https://api.openalex.org/works?filter=title.search%3Asunflower%2Cfrom_publication_date%3A2026-01-01&search=sunflower-free+families&per_page=100&page=2",
+    "timestamp_utc": "2026-12-02T17:02:01.385544+00:00",
+    "status": 200,
+    "mime": "application/json",
+    "response_url": "https://api.openalex.org/works?filter=title.search%3Asunflower%2Cfrom_publication_date%3A2026-01-01&search=sunflower-free+families&per_page=100&page=2",
+    "size": 985461,
+    "sha256": "5db2ee6eb6a83d43d54fa366aa5c30b3a769bde93f3a46ac4293aac3a3289853"
+  },
+  "derandom": {
+    "url": "https://arxiv.org/abs/2611.23109",
+    "timestamp_utc": "2026-12-02T17:02:01.710351+00:00",
+    "status": 200,
+    "mime": "text/html",
+    "response_url": "https://arxiv.org/abs/2611.23109",
+    "size": 42516,
+    "sha256": "a220c6b3c297610b88f27fe267729a0784380fe3b9a4d9bc7323e20848414966"
+  },
+  "set_like": {
+    "url": "https://www.aimsciences.org/article/doi/10.3934/amc.2026.101093",
+    "timestamp_utc": "2026-12-02T17:02:01.885451+00:00",
+    "status": 200,
+    "mime": "text/html",
+    "response_url": "https://www.aimsciences.org/article/doi/10.3934/amc.2026.101093",
+    "size": 96913,
+    "sha256": "9fe0229ea179cae7fba4cebeb1669de3aa0ca26ce2752de264d4dfd64b8a16ac"
+  },
+  "airr_head": {
+    "url": "https://api.github.com/repos/lluiseriksson/sunflower-base-certificates/commits/v1.0.0",
+    "timestamp_utc": "2026-12-02T17:02:02.726417+00:00",
+    "status": 200,
+    "mime": "application/json",
+    "response_url": "https://api.github.com/repos/lluiseriksson/sunflower-base-certificates/commits/v1.0.0",
+    "size": 154148,
+    "sha256": "5ce0c581cc1592fd6fed9fabde333267d3dd4227cd1a3c18af798e417ba9ac7a"
+  },
+  "airr_current_head": {
+    "url": "https://api.github.com/repos/lluiseriksson/sunflower-base-certificates/commits?per_page=1",
+    "timestamp_utc": "2026-12-02T17:02:03.172571+00:00",
+    "status": 200,
+    "mime": "application/json",
+    "response_url": "https://api.github.com/repos/lluiseriksson/sunflower-base-certificates/commits?per_page=1",
+    "size": 3330,
+    "sha256": "a8107bb32d8ab24b8aa1fd3a2bc922240175a9275554862533f0b170fd563902"
+  }
+}

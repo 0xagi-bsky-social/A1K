@@ -1,0 +1,36 @@
+{
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "replays": {
+    "d2gen19-fast": {
+      "source": "495e310b9978a3831a8c1cb7469cc93f4859a7b995c9dc9f8933f5799eab0d1d",
+      "binary": "39094d0af9a6047539e26249ca9cd119e4829630cdc2037ea046efba09dd724e",
+      "flags": [
+        "-DSHORE_SATELLITES=12",
+        "-DSHORE_AUTOS",
+        "-DSHORE_P10"
+      ]
+    },
+    "d2gen14-fast": {
+      "source": "da016631615e145cfb2d4d51e176e04ab81b8de4f1108cb8a253f13bc7482403",
+      "binary": "f4b36bbb0b10c6e5a7ef6b9879a89e21b283b43e5c231fd71557ecceb0e54ce1",
+      "flags": [
+        "-DSHORE_SATELLITES=13",
+        "-DSHORE_AUTOS"
+      ]
+    },
+    "d2gen14-global19": {
+      "source": "da016631615e145cfb2d4d51e176e04ab81b8de4f1108cb8a253f13bc7482403",
+      "binary": "9eaeb07658272b8784f7cb0cec14de3be3457be8b8736215b556ba5400aa0270",
+      "flags": [
+        "-DSHORE_SATELLITES=13",
+        "-DSHORE_AUTOS",
+        "-DSHORE_P10"
+      ]
+    },
+    "d2-price-global19": {
+      "source": "18c9d61425e8d5e3980e8fedff4b1863de4d033ab208f80fd0260f641197b861",
+      "binary": "52afce9478fae6cc7360adc40da4c803323ae1403447c26345abb8acede574f8",
+      "flags": []
+    }
+  }
+}

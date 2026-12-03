@@ -1,0 +1,4 @@
+degree 1 star classes [] row types 0 other degree words Counter()
+degree 2 star classes [(18, (1, 1))] row types 1 other degree words Counter({(np.int32(2), np.int32(16), np.int32(16), np.int32(16)): 1})
+degree 3 star classes [(39, (4, 5, 5))] row types 5 other degree words Counter({(np.int32(3), np.int32(16), np.int32(16), np.int32(16)): 2, (np.int32(3), np.int32(15), np.int32(15), np.int32(15)): 1, (np.int32(3), np.int32(15), np.int32(15), np.int32(16)): 1, (np.int32(3), np.int32(15), np.int32(16), np.int32(16)): 1})
+recognized degree-two row corner (np.int32(16), np.int32(3), np.int32(3), np.int32(4)) literal Q8 corners with genuinely private leaf 10 in 4 sixteen-star types

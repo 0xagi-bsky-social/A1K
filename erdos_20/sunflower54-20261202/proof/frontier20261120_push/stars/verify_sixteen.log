@@ -1,0 +1,39 @@
+In file included from /home/user/Documents/Codex/2026-10-09/https-github-com-openai-math-blob/work/frontier20261120_push/boards/point_projection.cpp:2:
+/home/user/Documents/Codex/2026-10-09/https-github-com-openai-math-blob/work/frontier20261120_push/boards/hub15_fast.cpp: In function ‘int archived_hub_projection(int, char**)’:
+/home/user/Documents/Codex/2026-10-09/https-github-com-openai-math-blob/work/frontier20261120_push/boards/hub15_fast.cpp:43:1: warning: control reaches end of non-void function [-Wreturn-type]
+   43 | }
+      | ^
+processed 250 from 0 {'twenty': 107, 'matrix': 134, 'dense': 9}
+processed 500 from 0 {'twenty': 267, 'matrix': 224, 'dense': 9}
+processed 750 from 0 {'twenty': 397, 'matrix': 344, 'dense': 9}
+processed 1000 from 0 {'twenty': 647, 'matrix': 344, 'dense': 9}
+processed 1250 from 0 {'twenty': 897, 'matrix': 344, 'dense': 9}
+processed 1500 from 0 {'twenty': 1147, 'matrix': 344, 'dense': 9}
+processed 1750 from 0 {'twenty': 1245, 'matrix': 469, 'dense': 36}
+processed 2000 from 0 {'twenty': 1295, 'matrix': 632, 'dense': 73}
+processed 2250 from 0 {'twenty': 1388, 'matrix': 789, 'dense': 73}
+processed 2500 from 0 {'twenty': 1570, 'matrix': 855, 'dense': 73, 'first corner': 2}
+processed 2750 from 0 {'twenty': 1793, 'matrix': 880, 'dense': 73, 'first corner': 4}
+processed 3000 from 0 {'twenty': 2016, 'matrix': 907, 'dense': 73, 'first corner': 4}
+processed 3250 from 0 {'twenty': 2266, 'matrix': 907, 'dense': 73, 'first corner': 4}
+processed 3500 from 0 {'twenty': 2516, 'matrix': 907, 'dense': 73, 'first corner': 4}
+processed 3750 from 0 {'twenty': 2766, 'matrix': 907, 'dense': 73, 'first corner': 4}
+processed 4000 from 0 {'twenty': 3016, 'matrix': 907, 'dense': 73, 'first corner': 4}
+processed 4250 from 0 {'twenty': 3047, 'matrix': 1120, 'dense': 73, 'first corner': 10}
+processed 4500 from 0 {'twenty': 3169, 'matrix': 1229, 'dense': 88, 'first corner': 14}
+processed 4750 from 0 {'twenty': 3283, 'matrix': 1263, 'dense': 180, 'first corner': 14, 'tight corner': 4, 'tight': 6}
+processed 5000 from 0 {'twenty': 3461, 'matrix': 1312, 'dense': 203, 'first corner': 14, 'tight corner': 4, 'tight': 6}
+processed 5250 from 0 {'twenty': 3675, 'matrix': 1348, 'dense': 203, 'first corner': 14, 'tight corner': 4, 'tight': 6}
+processed 5500 from 0 {'twenty': 3925, 'matrix': 1348, 'dense': 203, 'first corner': 14, 'tight corner': 4, 'tight': 6}
+processed 5750 from 0 {'twenty': 4175, 'matrix': 1348, 'dense': 203, 'first corner': 14, 'tight corner': 4, 'tight': 6}
+processed 6000 from 0 {'twenty': 4425, 'matrix': 1348, 'dense': 203, 'first corner': 14, 'tight corner': 4, 'tight': 6}
+processed 6250 from 0 {'twenty': 4612, 'matrix': 1348, 'dense': 203, 'first corner': 14, 'tight corner': 4, 'tight': 6, 'fast': 63}
+processed 6500 from 0 {'twenty': 4757, 'matrix': 1348, 'dense': 203, 'first corner': 14, 'tight corner': 4, 'tight': 6, 'fast': 168}
+processed 6750 from 0 {'twenty': 4935, 'matrix': 1348, 'dense': 214, 'first corner': 14, 'tight corner': 4, 'tight': 6, 'fast': 229}
+processed 7000 from 0 {'twenty': 5100, 'matrix': 1348, 'dense': 282, 'first corner': 14, 'tight corner': 4, 'tight': 6, 'fast': 246}
+processed 7250 from 0 {'twenty': 5254, 'matrix': 1348, 'dense': 324, 'first corner': 16, 'tight corner': 4, 'tight': 6, 'fast': 298}
+processed 7500 from 0 {'twenty': 5442, 'matrix': 1348, 'dense': 324, 'first corner': 22, 'tight corner': 4, 'tight': 6, 'fast': 354}
+processed 7750 from 0 {'twenty': 5636, 'matrix': 1348, 'dense': 334, 'first corner': 32, 'tight corner': 4, 'tight': 6, 'fast': 386, 'second corner': 4}
+processed 8000 from 0 {'twenty': 5795, 'matrix': 1348, 'dense': 422, 'first corner': 32, 'tight corner': 4, 'tight': 6, 'fast': 389, 'second corner': 4}
+processed 8250 from 0 {'twenty': 5923, 'matrix': 1348, 'dense': 537, 'first corner': 32, 'tight corner': 4, 'tight': 6, 'fast': 396, 'second corner': 4}
+verified interval 0 8427 exact {'twenty': 5923, 'matrix': 1348, 'dense': 703, 'first corner': 32, 'tight corner': 4, 'tight': 6, 'fast': 407, 'second corner': 4}

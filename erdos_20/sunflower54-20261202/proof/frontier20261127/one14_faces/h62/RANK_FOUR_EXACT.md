@@ -1,0 +1,23 @@
+# A rank-four upper bound for families with an exact transversal
+
+Let F be a finite family of distinct four-sets without an ordinary three-sunflower. If some set T meets every row exactly once, then |F|≤54 on any ground set. Accordingly, among any 55 rows of an arbitrary sunflower-free family, at least one misses T or meets T at least twice. Among 56 rows there must be at least two such exceptions. This does not assert that 54 is attained within the exact-transversal class. Forty rows are obtained with two distinct roots on two disjoint copies of a maximum twenty-row triple family.
+
+If |F|≥55, retain 55 rows. The new rank-three exact-transversal theorem gives degree at most twelve for points outside T. The unrestricted bound for maximum degree thirteen therefore forces a point in T to have degree h≥14, and the rank-three sunflower bound gives h≤20. Point degrees sum to 55 on T and 165 on its complement. [Rank-three theorem](EXACT_TRANSVERSAL.md) · [Sharp maximum-degree-thirteen bound](../../regular18/ROW_COMPATIBILITY.md)
+
+For each used pair consisting of one point on either side, remove the pair from the rows containing it. The residual pairs form a graph of maximum degree two and matching number at most two. Its isomorphism type is the multiset of the component orders with their path or cycle status. For a T-site link, count such a type for **every** used triple coordinate. For an ordinary site x, enumerate every set S of coordinates meeting its residual triples exactly once, and count the types at the coordinates of S. In a genuine family take S=T intersected with that link's support. Summing the isomorphism-type counters over the T-sites gives exactly the counters summed over the ordinary sites. Each side counts the same physical cross-pairs.
+
+Assign an integer price to each of the thirteen pair-graph types. Add the resulting total to the scaled four-corner weight of a T-link and subtract it at an ordinary link. The modifications cancel globally. For each side and degree, take the largest modified weight over the complete physical patterns. An unbounded integer knapsack adds the maxima with degree sums 55 and 165, requiring at least one T-site of the actual maximum degree h. The worst of the seven upper bounds is 1,186,800,002 at the common scale 100,000, below the required 1,195,200,000 from the 544-edge theorem. Sources of the prices are irrelevant to this integer comparison. [55-row disjointness bound](../../cycle/TEN_DEFICIT.md) · [Price discovery](../exact_partition.py) · [All integer prices](exact_partition_prices.json)
+
+The first pattern generator branches on uncovered triples to mark an ordinary link. The second enumerates every literal subset of its union, evaluates the weights from incidence multiplicities and identifies all graph components using an independent traversal. They produced the identical list of 17,606 patterns. A separate degree-multiplicity dynamic program then checked the fourteen stored certificates for 55 and 56 rows. [First generator](../exact_partition.cpp) · [Subset reconstruction](../exact_partition_rebuild.cpp) · [Independent integer check](../exact_partition_check.py) · [Receipt](exact_partition_verified.json)
+
+For a quantitative local consequence, write B={R in F : |R∩T|≠1}. Then
+
+    Σ_{x∉T} max(d_F(x)−12,0) ≤ Σ_{R∈B} (4−|R∩T|).
+
+Indeed, the good rows through any outside point x have a rank-three link with exact transversal, so at most twelve of its incidences are good. Summing the required exceptional incidences over x proves the formula.
+
+## The intersecting case
+
+The maximum intersecting size in this exact-transversal class is twenty. A common root on a maximum twenty-triple family attains it. For the upper bound use the imported complete intersecting census at 21 through 27 and ordinary intersecting maximum 27. The class counts are 407,115, 69,616, 12,524, 1,976, 298, 6 and 1, for a total of 491,536. The exact-cover recursion finds no transversal in any of them. The census completeness and its computational scope are inherited from the cited source. As a result, each member of an exact-transversal family has at most twenty disjoint neighbors at every family size, because three disjoint rows are forbidden and its neighbors inherit T. [Census provenance](../../../frontier20261107/research/foundation_audit/algorithm_completeness.md) · [Cover search](../exact_intersect4.cpp) · [Counts](../exact_intersect4.log) · [Meet-in-the-middle replay](../exact_intersect4_replay.cpp)
+
+The subsequent whole-row and three-named-color proof excludes 54 rows as well, sharpening the upper bound to 53 and the minimum exceptions at orders 55 and 56 to two and three. [Complete stricter theorem](EXACT_UPPER_53.md)

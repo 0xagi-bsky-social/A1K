@@ -1,0 +1,8 @@
+raw boards 455 sunflower-free 435 orbit lengths [(0, 15), (1, 60), (2, 180), (3, 180)]
+board 0 [15, 51, 60] signed bound 300000 10000
+board 1 [27, 29, 30] signed bound 320000 10000
+board 2 [39, 58, 60] signed bound 3300001 100000
+board 3 [53, 58, 60] signed bound 3488945 100000
+signed price 3488945 denominator 100000 slack 88945 point patterns [3620, 3620, 4423, 2875, 456, 345]
+matched hub states [456, 345] partials 24554 joined 137544 capacity survivors 8566
+16 residual histograms, triple 012 union counts [(21, 1), (22, 4), (23, 6), (24, 4), (25, 1)] valid families 0

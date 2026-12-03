@@ -1,0 +1,29 @@
+model 1 0 110 395 [(17, 1961), (17, 4160), (29, 44294), (35, 59556), (31, 16279), (30, 7894), (32, 49141), (47, 318633), (47, 120401)]
+cut iteration 0 best upper 3900.0 block slack 3900.0
+marks 1 0 exterior bound 32359414 1000000 needed 35
+model 1 1 110 384 [(17, 1961), (17, 4160), (29, 44294), (33, 42172), (30, 7894), (30, 7894), (47, 314164), (29, 16478), (47, 120401)]
+cut iteration 0 best upper 3900.0 block slack 3900.0
+cut iteration 10 best upper 36.911049 block slack 12.918698457720598
+marks 1 1 exterior bound 31586107 1000000 needed 35
+model 1 2 65 246 [(17, 1961), (17, 4160), (29, 44294), (29, 240222), (31, 22351), (32, 49141), (29, 44294)]
+cut iteration 0 best upper 3100.0 block slack 3100.0
+marks 1 2 exterior bound 31912378 1000000 needed 35
+model 1 3 116 423 [(17, 1961), (17, 4160), (29, 44294), (34, 80711), (30, 7894), (31, 16279), (47, 306290), (47, 306290), (27, 9249)]
+cut iteration 0 best upper 3950.0 block slack 3950.0
+marks 1 3 exterior bound 33940362 1000000 needed 35
+model 1 4 108 397 [(17, 1961), (17, 4160), (29, 44294), (34, 80711), (31, 22351), (47, 318633), (29, 16478), (47, 314164), (26, 4674)]
+cut iteration 0 best upper 4000.0 block slack 4000.0
+cut iteration 10 best upper 36.243881 block slack 9.743173664823491
+marks 1 4 exterior bound 32569023 1000000 needed 35
+model 1 5 70 272 [(17, 1961), (17, 4160), (29, 44294), (22, 38557), (47, 318633), (31, 22351), (17, 4160)]
+cut iteration 0 best upper 3050.0 block slack 3050.0
+marks 1 5 exterior bound 29969913 1000000 needed 35
+model 1 6 114 413 [(17, 1961), (17, 4160), (29, 44294), (47, 871946), (29, 16478), (29, 16478), (30, 49053), (47, 306290), (26, 4674)]
+cut iteration 0 best upper 4000.0 block slack 4000.0
+marks 1 6 exterior bound 34276039 1000000 needed 35
+model 1 7 64 242 [(17, 1961), (17, 4160), (29, 44294), (22, 36956), (32, 49141), (47, 318633), (17, 1961)]
+cut iteration 0 best upper 3000.0 block slack 3000.0
+marks 1 7 exterior bound 34257252 1000000 needed 35
+model 1 8 114 411 [(17, 1961), (17, 4160), (29, 44294), (47, 846902), (32, 49141), (31, 22351), (47, 306290), (30, 49053), (27, 9249)]
+cut iteration 0 best upper 4000.0 block slack 4000.0
+marks 1 8 exterior bound 33121884 1000000 needed 35

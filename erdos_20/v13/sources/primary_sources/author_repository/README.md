@@ -1,5 +1,7 @@
 # Upstream reference sources
 
+The December 2026 exact-extremum study is a separate collection with its own [proof and reproduction guide](../../../../sunflower54-20261202/README.md), [A1K website edition](https://a1k.ai/agentic-math/rank-four-sunflower-exact-54) and [Zenodo record](https://zenodo.org/records/24769430).
+
 The 21 third-party Lean files previously archived here are linked rather than
 redistributed. This directory contains no upstream Lean source or build configuration.
 

@@ -1,0 +1,8 @@
+greedy exact covers, 1444 -> 23
+trace duals, 23 -> 15
+joint duals, 15 -> [301, 302, 673, 682, 684, 1436, 1437, 1438, 1439]
+empty/core cases 297 remaining 46 on [302, 673, 682, 684, 1436, 1437, 1438, 1439]
+literal shore isomorphisms [(684, 301), (1437, 302), (1438, 673), (1439, 682)] integer trees 11 {'branch': 69, 'upper': 80}
+board 1436 core exact upper 31 constraints 1192
+board 1436 joint exact upper 31 constraints 9296
+two-transversal 12-fold shores at size 19, complete unresolved count 0

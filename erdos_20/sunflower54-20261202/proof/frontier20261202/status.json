@@ -1,0 +1,117 @@
+{
+  "ordinary_extremum": 54,
+  "forcing_threshold": 55,
+  "complete_upper_in_lean": false,
+  "endpoint": "endpoint_evidence.json",
+  "literal_lower": "fifteen/lower54/Lower54.lean",
+  "cases": {
+    "17/14": {
+      "coincident_peak_roots": 200,
+      "degree14_pair_placements": 140685735,
+      "nineteen_shore_completions": 10669151
+    },
+    "17/15": {
+      "roots": 67,
+      "placements": 135788334
+    },
+    "17/16": {
+      "roots": 37,
+      "placements": 82570469
+    },
+    "18/14": {
+      "minimum_disjoint_pairs": 525,
+      "upper_disjoint_pairs": 522
+    },
+    "18/15": {
+      "populations": 1717,
+      "signed_certificates": 35
+    },
+    "18/16/all-neighborhoods-at-most-18": {
+      "physical_root_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        22,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        36
+      ],
+      "additional_no19_root_ids": [
+        17,
+        20,
+        21,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    "18/16/a-neighborhood-of-size-19": {
+      "13_d9": {
+        "domain": 12765,
+        "covered": 12765,
+        "marked": 676235,
+        "open": 0,
+        "commitment_sha256": "069d6c303a7039114379c69b23d43b94c2514c120612adea75727fd91778e090"
+      },
+      "13_d10": {
+        "domain": 10899,
+        "covered": 10899,
+        "marked": 6698976,
+        "open": 0,
+        "commitment_sha256": "475f998dd8984f8633d34aef2898082504bd8155e78989e7e526e4b8407176e1"
+      },
+      "13_d11": {
+        "domain": 4883,
+        "covered": 4883,
+        "marked": 3291807,
+        "open": 0,
+        "commitment_sha256": "0d07c83d3a9acb39e3870a80d4ec38f7044349b6b549e12e2666ad855380960f"
+      },
+      "14_d9": {
+        "domain": 12968,
+        "covered": 12968,
+        "marked": 63,
+        "open": 0,
+        "commitment_sha256": "0aefe0e04f2e20da24120774658420adadad35464cd44d0e288a309d594d60eb"
+      },
+      "14_d10": {
+        "domain": 11390,
+        "covered": 11390,
+        "marked": 349381,
+        "open": 0,
+        "commitment_sha256": "0cdee86c3552f9aa4f546ab6073a6944d69de8a1358c235bbc009689f62e0f42"
+      },
+      "14_d11": {
+        "domain": 5459,
+        "covered": 5459,
+        "marked": 469761,
+        "open": 0,
+        "commitment_sha256": "81aedf86aaa92687c6e280894c1e2234bc900d84bf99abe8807a4092fcf556de"
+      }
+    }
+  }
+}

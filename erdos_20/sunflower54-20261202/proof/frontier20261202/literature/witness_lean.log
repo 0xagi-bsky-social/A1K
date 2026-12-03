@@ -1,0 +1,5 @@
+'IntersectingDegreeSeven.uniform' depends on axioms: [propext, Quot.sound]
+'IntersectingDegreeSeven.distinct_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingDegreeSeven.intersecting' depends on axioms: [propext, Quot.sound]
+'IntersectingDegreeSeven.point_degree_le_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntersectingDegreeSeven.sunflower_free' depends on axioms: [propext, Classical.choice, Quot.sound]

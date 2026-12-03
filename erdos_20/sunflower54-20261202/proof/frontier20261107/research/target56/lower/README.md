@@ -1,0 +1,3 @@
+# Concrete lower witness
+
+LowerInput.lean uses the 27-set, nine-label row of ../../../literature/classes_25_27.txt and its disjoint copy on a second nine-label board. It checks the bit count four, the 54 distinct masks and the unequal pairwise-intersection test on all ordered row positions i<j<k by kernel reduction. LowerMeaning.lean proves that the recursive Boolean triple test entails its ordered pairwise-list formulation for every list, and applies it to this concrete list. Their elaboration logs used Lean 4.26.0; the declared witness theorem depends only on propext and Quot.sound. The known construction supplies the established lower bound. No census completeness is required to check an explicit positive example.

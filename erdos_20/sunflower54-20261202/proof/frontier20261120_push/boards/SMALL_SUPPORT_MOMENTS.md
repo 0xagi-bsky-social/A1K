@@ -1,0 +1,9 @@
+# Disjoint-edge floors on sixteen through eighteen sites
+
+For a hypothetical 57-member sunflower-free family of four-sets on respectively 16, 17 or 18 used sites, the disjointness graph has at least **440, 467 or 505 edges**. These are ordinary consequences of the [endpoint degree and link bounds](../density/NINETEEN_552.md).
+
+The exact identity is ΣW=19836−12e. Over every sorted degree multiset of the prescribed length and sum 228 use the preceding degree-specific W caps and the singleton and low/high incidence restrictions. Profiles with W below 12996 cannot maximize any of these three bounds. For the remaining profiles, for each status of the unique possible nonexceptional sixteen-site, apply each previously certified integer price vector with the same status whose allowed low-site neighbor count is at least the current permissible count. For any present low site of degree m all its neighbors have degree at least 19−m. Using the largest present m bounds the number of available high sites uniformly. Price inequalities for a larger supply remain valid. With no low sites the price can be skipped; the unpriced degree bound is always retained.
+
+The [integer program](other_moments.py) verifies the original numeric price caps before applying them when passed the argument `check`. It does not use a numerical optimizer. It enumerates 996, 17,322 and 52,100 degree profiles, and checks both possible exceptional statuses whenever appropriate. The three upper bounds for ΣW are 14564, 14232 and 82718417760/6000000. Substitution in the identity and rounding upward give the edge floors. [Fresh complete replay](other_moments_check.log)
+
+The [Lean arithmetic terminal](ShoreJoin.lean) independently derives 440, 467 and 505 from the moment identity and the three numerical ceilings. [Lean axiom output](shore_join_lean.log)

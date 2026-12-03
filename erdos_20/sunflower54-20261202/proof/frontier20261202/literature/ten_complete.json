@@ -1,0 +1,27 @@
+{
+  "domain": 11390,
+  "covered": 11390,
+  "closed": 11390,
+  "open_roots": [],
+  "open_completions": 0,
+  "analytic_root": 1,
+  "nodes": 30854468,
+  "completions": 1413949,
+  "passed_first_stage": 0,
+  "completed_receipts_sha256": "8dbf278e4edf627a7e08443cebe1b08b08cdf2280bfc0b10f380ba8b4438cf83",
+  "source_sha256": {
+    "shore20_independent.cpp": "33cbca662054c0b5ed82a4f54af1e7e5024379a2da7085e0274b0e8c46e42e7a",
+    "price_shores_fast.cpp": "a5c43835e1df9a625445f4deb59819d8ee627fb2bfb71f82de43cadf9f50eb35",
+    "price_closed_row.cpp": "43db529abe254da33193256de892616207b415792e90b3775d964e2a96bb7ba0",
+    "shore_shards.py": "02ffd603f4d5c61c58553670e74304e29cdb930c88400d41b38ec10767a15432",
+    "coverage10.py": "ade586f2655d40988d8cc7db86fba5a7bf2da28d523551b8e8715d5e31de6241",
+    "check_double_p10.py": "cd89d84f74bd4baea4ca6dd53e23a05dc9d3392000fa88830d9a54bd90d116ed",
+    "ten_p10.py": "25db3befa88d654aac7ec39cec19104a301bcb5de84c77eb41604a12156afcff",
+    "twenty_kept10.txt": "aac49ab1e446b638659de376fb7cab6b7d7449404dc32dd08e510d90ee4a4333"
+  },
+  "executed_binary_sha256": {
+    "d2-shore-aut": "6c1c541135a59f3bba42e6d4dfb560ad7445b8f8552b1e2b92cace16958575e2",
+    "d2-price-fast": "c706e307f3f1b887e1a0c076afa9d23c755cbb9702700f2f29fdcd23065495a6",
+    "d2-price-closed-row": "edf7aa060fe4c9ad813e1acf3a6dd5b3cb5cdc428c88b60f9b46e6b958e77fb5"
+  }
+}

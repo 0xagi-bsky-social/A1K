@@ -1,0 +1,22 @@
+# Point multiplicities in a large disjoint neighborhood
+
+Let $F$ be a three-sunflower-free family of at least 55 distinct four-element sets. The empty core is included. For $R\in F$, let $H$ consist of all members disjoint from $R$. If $|H|$ is 19 or 20, then every ground point occurs in at most twelve members of $H$. This ordinary computer-assisted statement is independent of the size of the full ground set. It uses the previously established implication that every intersecting subfamily of such an $F$ has at most twenty members. [Underlying census and ambient descent](../../frontier20261107/research/target56/intersecting_cap/INTERSECTING_21.md)
+
+The argument for multiplicities at least seventeen uses the complete high rank-three classification and the structure of the missing rows through a common point. [Proof and independent computation](CENTERED_SHORES.md)
+
+Fix a point $p$ of multiplicity $k\in\{13,14,15,16\}$ inside $H$. Deleting it gives a simple rank-three sunflower-free link. The complete unrooted link counts in that order are 454, 200, 67 and 37. Enumerate every additional member of $H$ by requiring its four sites to hit this link. At $k=15,16$ all four sites lie in its support because no three sites cover the link. At $k=13,14$ no two sites cover it. A member with a fresh site then consists of a three-site transversal and one fresh site. Each triple is in at most two members. Allow all possible coincidences of fresh sites at different transversals, assigning their names by first appearance. Test intersection and the sunflower predicate with every pair already present. For quotienting, use only verified point permutations of the marked link and permutations of the fresh sites. An orbit check asserts that every generated image occurs among the original canonicalized inputs. [Full rank-three inventory](../next/rank3/all.log) · [Enumeration at 15 and 16](high_shore_shapes.py) · [Enumeration at 13 and 14](shore_augments.cpp) · [Permutation check](augment_reps.py)
+
+For each remaining shore let $h=|H|$. At least $54-h$ other members meet $R$. Their traces on the support of $H$ have at most three sites. A trace is impossible if two fixed members already force a sunflower with it. Write $m(t)$ for the set of fixed members that miss trace $t$. The admissible multiple of a nonempty exact trace of size 1, 2 or 3 is bounded by the respective codegrees 20, 6 or 2 minus fixed members already consuming that codegree. If it is contained in a fixed row its residuals are intersecting, giving the bounds 10, 3 or 1. For an exact intersection with a single fixed row, the same residual bounds apply, while its empty fiber has capacity twenty and already contains $R$. These facts give integer inequalities for any chosen group of traces.
+
+Two outsiders must meet when their traces meet or their missed-member sets intersect. Otherwise a common missed member would form an empty-core sunflower with two disjoint outsiders. Every pairwise guaranteed-intersecting group has capacity nineteen because every outsider meets $R$. It has the further cap $20-h+|\bigcup m(t)|$, by adjoining all fixed rows it always meets. Outsiders meeting every member of a nineteen-member shore are pairwise disjoint, hence number at most two. Any such outsider at a twenty-member shore would violate the intersecting cap. A nonnegative sum of certified group inequalities, with individual residual capacities for uncovered traces, now bounds the number of outsiders. [Integer pricing for 15 and 16](high_shore_prices.py) · [Direct integer covers](fast_shore.cpp) · [Independent trace and arithmetic verification](check_fast_shore.py)
+
+| $k$ | $h$ | Marked classes | Greatest certified integer bound on additional outsiders | Required |
+|---:|---:|---:|---:|---:|
+| 13 | 19 | 6,491 | 34 | 35 |
+| 13 | 20 | 1,774 | 32 | 34 |
+| 14 | 19 | 813 | 34 | 35 |
+| 14 | 20 | 582 | 33 | 34 |
+| 15 or 16 | 19 | 79 | 31 | 35 |
+| 15 or 16 | 20 | 84 | 29 | 34 |
+
+The four larger classes have separately regenerated all their legal traces with set differences and rechecked each selected integral-price inequality. These are upper bounds from covers, so equality in the displayed intermediate numbers is not asserted. [13/19 replay](augment_13_19_replay.log) · [13/20 replay](augment_13_20_replay.log) · [14/19 replay](augment_14_19_replay.log) · [14/20 replay](augment_14_20_replay.log) · [15/16 replay](high_shore_prices_replay.log)

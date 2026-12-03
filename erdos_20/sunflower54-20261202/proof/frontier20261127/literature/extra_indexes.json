@@ -1,0 +1,711 @@
+{
+  "updated arXiv titles": {
+    "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Asunflower+OR+ti%3A%22delta-systems%22+OR+ti%3A%22delta+systems%22%29+AND+%28cat%3Amath.CO+OR+cat%3Acs.CC%29+AND+lastUpdatedDate%3A%5B202611200000+TO+202611272359%5D&sortBy=lastUpdatedDate&sortOrder=descending&max_results=100",
+    "utc": "2026-11-27T08:26:41.781903+00:00",
+    "status": 200,
+    "sha256": "3a597238233db4e378666135ad749c92b1af23196048f9d02ec59673964463ee",
+    "entries": []
+  },
+  "new arXiv all fields": {
+    "url": "https://export.arxiv.org/api/query?search_query=%28abs%3Asunflower+OR+ti%3Asunflower%29+AND+%28cat%3Amath.CO+OR+cat%3Acs.CC%29+AND+submittedDate%3A%5B202611200000+TO+202611272359%5D&sortBy=submittedDate&sortOrder=descending&max_results=100",
+    "utc": "2026-11-27T08:26:41.787133+00:00",
+    "status": 200,
+    "sha256": "e602eb285b732d66e133252a672ae322bf786409e3e0f5a348da0f357b6f254a",
+    "entries": []
+  },
+  "narrow HAL": {
+    "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3A%28sunflower+OR+sunflowers%29+AND+%28abstract_t%3Acombinatorics+OR+abstract_t%3Aextremal+OR+abstract_t%3AErdos%29&fl=title_s%2Curi_s&rows=100&wt=json",
+    "utc": "2026-11-27T08:26:41.787485+00:00",
+    "status": 200,
+    "sha256": "316b596864c92e18c8f6688107ad49ecfc3fe632ebdc85efe82c65ed28ba8064",
+    "entries": []
+  },
+  "Crossref title": {
+    "url": "https://api.crossref.org/works?query.title=sunflower-free+families&filter=from-pub-date%3A2026-01-01%2Cuntil-pub-date%3A2026-11-27&rows=100&select=title%2CDOI%2Cpublished",
+    "utc": "2026-11-27T08:26:41.788054+00:00",
+    "status": 200,
+    "sha256": "22ad2599339682da6d23f867b99190e95b3c113c4ea1f422574d0dd56fca822c",
+    "entries": [
+      [
+        "10.2139/ssrn.7152298",
+        [
+          "Does Free Trade Favor Dynastic Business Families?"
+        ]
+      ],
+      [
+        "10.59254/sbpo-2026-232539",
+        [
+          "Constructing Cover-Free Families with SAT Solvers"
+        ]
+      ],
+      [
+        "10.2307/jj.41405325.83",
+        [
+          "Sunflower"
+        ]
+      ],
+      [
+        "10.2307/jj.34278832.23",
+        [
+          "Sunflower"
+        ]
+      ],
+      [
+        "10.1016/j.jcta.2025.106131",
+        [
+          "On cover-free families of finite vector spaces"
+        ]
+      ],
+      [
+        "10.3390/fermentation12100474",
+        [
+          "Supplement-Free Cultivation of Saccharomyces cerevisiae var. boulardii Using Sunflower Meal Hydrolysate"
+        ]
+      ],
+      [
+        "10.1364/josaa.587986",
+        [
+          "Multidimensional controllable sunflower beams: turbulence-resistant encoding in free-space optical communication"
+        ]
+      ],
+      [
+        "10.1038/s41598-026-51029-5",
+        [
+          "Comparative analysis of ABC, LTP, and WAK families in non-specific immunity of wheat and sunflower"
+        ]
+      ],
+      [
+        "10.1007/s10878-026-01429-0",
+        [
+          "Cover-free families on hypergraphs and combinatorial group testing"
+        ]
+      ],
+      [
+        "10.4324/9781003663454-6",
+        [
+          "Tala's sunflower"
+        ]
+      ],
+      [
+        "10.1093/oed/9119218139",
+        [
+          "sunflower, n."
+        ]
+      ],
+      [
+        "10.4310/cms.260505113408",
+        [
+          "Blind free deconvolution over one-parameter sparse families via eigenmatrix"
+        ]
+      ],
+      [
+        "10.1007/s00233-026-10656-0",
+        [
+          "Adjoining universal inverses to families of elements of free monoids"
+        ]
+      ],
+      [
+        "10.2307/jj.37730303.17",
+        [
+          "A Solitary Sunflower"
+        ]
+      ],
+      [
+        "10.1016/b978-0-443-24849-8.00008-3",
+        [
+          "Sunflower oil blends"
+        ]
+      ],
+      [
+        "10.3389/fnut.2026.1831803",
+        [
+          "Gut dysbiosis induced by sunflower oil-based sucrose-free high-fat diet leads to steatohepatitis"
+        ]
+      ],
+      [
+        "10.1038/s41467-026-79607-1",
+        [
+          "Sunflower pollen microgels enable sonication-free dispersion of carbon nanotubes for bio-based conductive inks"
+        ]
+      ],
+      [
+        "10.1093/jee/toag301",
+        [
+          "Dispersion of red sunflower seed weevil damage in commercial sunflower fields"
+        ]
+      ],
+      [
+        "10.21203/rs.3.rs-8498337/v1",
+        [
+          "Orobanche cumana-Sunflower Interaction: Histological Dissection of Sunflower Parasitic Resistance Mechanisms"
+        ]
+      ],
+      [
+        "10.2210/pdb26sg/pdb",
+        [
+          "Sunflower protein amyloid fibrils"
+        ]
+      ],
+      [
+        "10.32832/amk.v5i2.3547",
+        [
+          "Preparing Stunting-Free Families: A Family-Centered Strategy for Preventing Childhood Stunting"
+        ]
+      ],
+      [
+        "10.14321/jj.37697537.60",
+        [
+          "Diary of a Sunflower"
+        ]
+      ],
+      [
+        "10.66856/ijees.2026.8.4.8085",
+        [
+          "Screening of sunflower genotypes against sunflower leaf curl disease under field conditions"
+        ]
+      ],
+      [
+        "10.28983/asj.y2026i2pp26-33",
+        [
+          "Improving sunflower production management"
+        ]
+      ],
+      [
+        "10.1353/book.149563",
+        [
+          "Breaking Families, Making Families"
+        ]
+      ],
+      [
+        "10.37547/tajas/volume08issue01-04",
+        [
+          "Obtaining Halva from A Mixture of Sunflower Seeds and Ground Sunflower Meal"
+        ]
+      ],
+      [
+        "10.3390/foods15030472",
+        [
+          "The Impact of Adding Sunflower Seed Oil Bodies to a Sugar-Free Plant-Based Ice Cream Formulation"
+        ]
+      ],
+      [
+        "10.66278/vlqn3746",
+        [
+          "Changes in the Content of Free Phenolic Acids in Maize and Sunflower Leaves Treated with Sodium Cholate"
+        ]
+      ],
+      [
+        "10.1109/tcbbio.2026.3677797",
+        [
+          "A New Alignment-Free Approach to Compare Protein Secondary Structure Families Through SSEs"
+        ]
+      ],
+      [
+        "10.1142/9789819822959_0008",
+        [
+          "NEW DREAMS — The Sunflower Watershed"
+        ]
+      ],
+      [
+        "10.2210/pdb44zg/pdb",
+        [
+          "Sunflower protein amyloid fibrils - PM2"
+        ]
+      ],
+      [
+        "10.31435/rsglobal/065-13",
+        [
+          "FEATURES OF SUNFLOWER YIELD FORMATION"
+        ]
+      ],
+      [
+        "10.36718/2500-1825-2026-1-50-57",
+        [
+          "REGIONAL PROBLEMS OF SUNFLOWER PRODUCTION"
+        ]
+      ],
+      [
+        "10.2139/ssrn.7395458",
+        [
+          "&lt;p&gt;The Exact Value of a Pairwise-GCD Sunflower-Free Function At 126&lt;/p&gt;"
+        ]
+      ],
+      [
+        "10.1093/9780191925740.003.0004",
+        [
+          "Families"
+        ]
+      ],
+      [
+        "10.25230/2412-608x-2026-1-205-115-117",
+        [
+          "New early-maturing sunflower variety Klassik"
+        ]
+      ],
+      [
+        "10.1007/s00122-026-05404-5",
+        [
+          "Identification of the sunflower EDL gene family reveals that HaEDL2 confers salt tolerance in sunflower"
+        ]
+      ],
+      [
+        "10.1007/s00153-026-01041-3",
+        [
+          "Splitting families, reaping families and families of permutations associated with asymptotic density"
+        ]
+      ],
+      [
+        "10.47528/1026-8634_2026_9_26",
+        [
+          "A BIOLOGICAL GROWTH REGULATOR FOR SUNFLOWER"
+        ]
+      ],
+      [
+        "10.33545/2618060x.2026.v9.i9sa.6467",
+        [
+          "Engineering properties of MPKV sunflower varieties"
+        ]
+      ],
+      [
+        "10.1201/9781003600169-18",
+        [
+          "Sunflower as an Efficient Biofuel Producer"
+        ]
+      ],
+      [
+        "10.36710/ioc-2026-40-09",
+        [
+          "Response of sunflower hybrids to weeds"
+        ]
+      ],
+      [
+        "10.1080/17544750.2026.2740492",
+        [
+          "Learning to be free: smartwatches, mediated negotiation, and children’s everyday agency in Chinese urban families"
+        ]
+      ],
+      [
+        "10.34049/bcc.58.3.d011",
+        [
+          "Biomass energy production from sunflower plant"
+        ]
+      ],
+      [
+        "10.4324/9781003413387-9",
+        [
+          "Multilingual Families"
+        ]
+      ],
+      [
+        "10.4324/9781003788355-5",
+        [
+          "Disrupted families"
+        ]
+      ],
+      [
+        "10.4324/9781003453390-8",
+        [
+          "Vulnerable Families"
+        ]
+      ],
+      [
+        "10.5040/9781399427470.ch-18",
+        [
+          "Plant Families"
+        ]
+      ],
+      [
+        "10.25303/304rjce01010",
+        [
+          "Optimization of Free Fatty Acids Production by Solvent Assisted Hydrolysis of Crude Sunflower Oil employing Statistical and Machine Learning Models"
+        ]
+      ],
+      [
+        "10.1017/9781009585835.017",
+        [
+          "Intersecting Families"
+        ]
+      ],
+      [
+        "10.2307/jj.28248884.7",
+        [
+          "Sentimental Families"
+        ]
+      ],
+      [
+        "10.3368/jhr.0824-13793r2",
+        [
+          "Fortunate Families?"
+        ]
+      ],
+      [
+        "10.1017/9781009360067.005",
+        [
+          "Happy Families"
+        ]
+      ],
+      [
+        "10.1002/9781394258154.ch4",
+        [
+          "ENGAGING FAMILIES"
+        ]
+      ],
+      [
+        "10.1093/9780197848609.003.0004",
+        [
+          "Restoring Families"
+        ]
+      ],
+      [
+        "10.1007/978-3-032-04068-8_7",
+        [
+          "Interviewing Families"
+        ]
+      ],
+      [
+        "10.3390/foods15224145",
+        [
+          "Influence of Sunflower Cultivar on the Structural Characteristics, Gel Behavior, and Yogurt Functionality of Sunflower Receptacle Pectin"
+        ]
+      ],
+      [
+        "10.1109/taes.2026.3737763",
+        [
+          "Supervised Classification of Synthetic LEO Debris Families Using Multiset Proper Elements Under Atmospheric-Drag-Free Dynamics"
+        ]
+      ],
+      [
+        "10.64628/ab.jtvfmv7kp",
+        [
+          "How to be clutter free with kids – minimalist families told me how they live with less"
+        ]
+      ],
+      [
+        "10.62951/ijhm.v3i4.715",
+        [
+          "Affluent and Low-Income Families’ Acceptance of the Free Nutritious Meal Program in Medan City, 2026"
+        ]
+      ],
+      [
+        "10.47772/ijriss.2026.10100010",
+        [
+          "Citizen Ownership and Economic Futures: An Evaluation of Mongolia’s One-Time Free Land Distribution for Families"
+        ]
+      ],
+      [
+        "10.2139/ssrn.7118656",
+        [
+          "Sunflower lemma for polynomials over finite fields"
+        ]
+      ],
+      [
+        "10.66247/ec0qt825",
+        [
+          "Preparation of Cationic Surfactants Using Sunflower Oil"
+        ]
+      ],
+      [
+        "10.9734/ijpss/2026/v38i36013",
+        [
+          "Hydropriming and Physiological Enhancement in Sunflower Seeds"
+        ]
+      ],
+      [
+        "10.22199/issn.0717-6279-6690",
+        [
+          "Stability of solutions of the sunflower equation"
+        ]
+      ],
+      [
+        "10.1007/s10404-026-02922-y",
+        [
+          "Superior mixing efficiency in inertial sunflower microfluidics"
+        ]
+      ],
+      [
+        "10.1109/icvadv67766.2026.11470511",
+        [
+          "DenseNet121 Based Off-Type Sunflower Plant Detection"
+        ]
+      ],
+      [
+        "10.1007/s00122-026-05446-9",
+        [
+          "Genetic dissection of dehulling efficiency in sunflower"
+        ]
+      ],
+      [
+        "10.71058/jodac.v10i04018",
+        [
+          "PHYTOCHEMICAL AND PHYSICOCHEMICAL ANALYSIS OF SUNFLOWER OIL"
+        ]
+      ],
+      [
+        "10.5958/0975-928x.2016.00090.9",
+        [
+          "Genetic variability and genetic diversity in sunflower"
+        ]
+      ],
+      [
+        "10.64058/jpc260107hdads",
+        [
+          "Harmonious Discourse Analysis of Distant Sunflower Fields"
+        ]
+      ],
+      [
+        "10.32782/2226-0099.2026.148.2.14",
+        [
+          "Elements of sunflower productivity depending on fertilizer"
+        ]
+      ],
+      [
+        "10.30901/2227-8834-2026-2-o9",
+        [
+          "Sunflower genetic resources in the VIR collection"
+        ]
+      ],
+      [
+        "10.1094/php-05-26-0109-dg",
+        [
+          "Sunflower Head Rot Diseases: Sclerotinia Head Rot"
+        ]
+      ],
+      [
+        "10.32651/264-124",
+        [
+          "REVIEW OF THE NATIONAL SUNFLOWER OIL MARKET"
+        ]
+      ],
+      [
+        "10.33424/futurum706",
+        [
+          "Sunflower speciation: how do new species evolve?"
+        ]
+      ],
+      [
+        "10.1155/jfq/4571197",
+        [
+          "Evaluation of Impingement‐Dried Noodles Containing Sunflower Oil–Sunflower Wax Oleogels as an Alternative to Fried Instant Noodles"
+        ]
+      ],
+      [
+        "10.1007/s10508-026-03421-5",
+        [
+          "Families and Choice: Disassembling Same-Sex Families with Children"
+        ]
+      ],
+      [
+        "10.9790/0837-3110015970",
+        [
+          "The Hidden Price of Free Schooling: Private Costs, the RTE Act, and Low-Income Families in India"
+        ]
+      ],
+      [
+        "10.1016/j.supflu.2025.106735",
+        [
+          "Life cycle assessment of refined sunflower oil production for food industry: Exploring hexane-free alternative using supercritical CO2 for processing pressed cake"
+        ]
+      ],
+      [
+        "10.5937/ratpov63-60776",
+        [
+          "Towards an efficient sunflower regeneration system: Evaluation of different methods for efficient in vitro rooting of four sunflower genotypes"
+        ]
+      ],
+      [
+        "10.58928/ku26.17117",
+        [
+          "Population dynamics of sunflower lace bug, Galeatus scrophicus on different sunflower varieties in Erbil city during the summer season"
+        ]
+      ],
+      [
+        "10.4337/9781035324828.00093",
+        [
+          "Electoral system families"
+        ]
+      ],
+      [
+        "10.1093/9780197794142.003.0010",
+        [
+          "Parents and Families"
+        ]
+      ],
+      [
+        "10.4337/9781800888180.00163",
+        [
+          "Networked transnational families"
+        ]
+      ],
+      [
+        "10.4324/9781003596790-11",
+        [
+          "Working with families"
+        ]
+      ],
+      [
+        "10.4324/9781003600770-8",
+        [
+          "Working with Families"
+        ]
+      ],
+      [
+        "10.5040/9798881871239.0022",
+        [
+          "Collaborating with Families"
+        ]
+      ],
+      [
+        "10.4324/9781003408901-14",
+        [
+          "Literacy through Families"
+        ]
+      ],
+      [
+        "10.4324/9781003531531-7",
+        [
+          "Working with families"
+        ]
+      ],
+      [
+        "10.4324/9781003686569-3",
+        [
+          "What Families Say"
+        ]
+      ],
+      [
+        "10.1007/978-3-032-05988-8_2765",
+        [
+          "Nomenclature HSP Families"
+        ]
+      ],
+      [
+        "10.18574/nyu/9781479838813.001.0001",
+        [
+          "Families We Lose"
+        ]
+      ],
+      [
+        "10.18016/ksutarimdoga.vi.1833689",
+        [
+          "Economic Analysis of Oilseed Sunflower Production in Türkiye"
+        ]
+      ],
+      [
+        "10.1093/acrefore/9780190277727.013.796",
+        [
+          "Japanese-Pakistani Families"
+        ]
+      ],
+      [
+        "10.4324/9781315733357-14",
+        [
+          "Families and Emotions"
+        ]
+      ],
+      [
+        "10.4324/9781003613961-10",
+        [
+          "Abusive Organizational Families"
+        ]
+      ],
+      [
+        "10.1002/9781394258154",
+        [
+          "Working With Families"
+        ]
+      ],
+      [
+        "10.1503/cmaj.251684",
+        [
+          "Low-income families"
+        ]
+      ],
+      [
+        "10.4324/9781315733357-13",
+        [
+          "Families And Meaning"
+        ]
+      ]
+    ]
+  },
+  "latest A1K": {
+    "url": "https://zenodo.org/api/records/23647893/versions/latest",
+    "utc": "2026-11-27T08:26:41.791279+00:00",
+    "status": 200,
+    "sha256": "047ddc455c8d9299004dde5684b3bfc5dfe4d2710f46769eebd95d0c33e7f4d5",
+    "title": "An upper bound for four-uniform three-sunflower-free families",
+    "description": "<p>This research report by A1K Agentic SuperMath presents an ordinary computer-assisted proof that every finite simple four-uniform family with no three-sunflower has at most 67 members. The common core may be empty. With M(4, 3) denoting the maximum number of members, the result is 54 &le; M(4, 3) &le; 67; the known lower bound 54 is unchanged. Equivalently, every such family with at least 68 members contains a three-sunflower.</p>\n<p>The argument excludes every possible maximum point degree. Its new low-degree ingredient proves that every sunflower-free family of fifteen triples has a member disjoint from at least seven others. The proof combines arbitrary-support reductions, structural arguments, exact integer certificates, acyclic coverage records, deletion-cover checks and graph-fibre reconstructions.</p>\n<p>The result imports the established intersecting bound H27, Jin&rsquo;s graph theorem and specified prior structural results. The complete historical H27 computation has not been replayed locally. Lean sources and audit receipts support the component results identified in the companion; the full upper-67 theorem is not an end-to-end Lean formalization. The general Erdős&ndash;Rado sunflower conjecture remains outside the claim.</p>\n<p><strong>AI assistance:</strong> OpenAI Codex and autonomous AI agents were used for literature search, mathematical proof exploration, proof-source and checker generation, certificate and finite-check workflows, manuscript preparation and the recorded agent reviews. The archived source, status and verification records document these workflows and their limits. Agent reviews do not constitute independent human peer review or certification.</p>\n<p>The main PDF adds a bibliographic cover to the unchanged original manuscript. The original PDF, HTML and Markdown are also supplied, together with a frozen GitHub repository snapshot containing the accompanying proof sources, mathematical certificates, verification scripts, evidence, status records and indexes. The README and SHA-256 manifest identify the archived files and source revision. Historical drafts and negative controls retain their recorded status. Third-party sources without established redistribution permission remain external references with pinned identifiers and hashes.</p>\n<p>This work is published by <a href=\"https://a1k.ai\">A1K</a>. Repository: <a href=\"https://github.com/0xagi-bsky-social/A1K\">https://github.com/0xagi-bsky-social/A1K</a>. Archived source revision: <a href=\"https://github.com/0xagi-bsky-social/A1K/commit/424f6716ea580863011739517503ebea61fd7e40\">424f6716ea580863011739517503ebea61fd7e40</a>. Copyright &copy; 2026 A1K. A1K contributions retain the repository&rsquo;s Apache-2.0 license; third-party components retain their own licenses, notices and attribution.</p>",
+    "files": [
+      [
+        "NOTICE",
+        "https://zenodo.org/api/records/23647893/files/NOTICE/content"
+      ],
+      [
+        "An-upper-bound-for-four-uniform-three-sunflower-free-families-original.html",
+        "https://zenodo.org/api/records/23647893/files/An-upper-bound-for-four-uniform-three-sunflower-free-families-original.html/content"
+      ],
+      [
+        "01_sunflower67_report.pdf",
+        "https://zenodo.org/api/records/23647893/files/01_sunflower67_report.pdf/content"
+      ],
+      [
+        "LICENSE-Apache-2.0.txt",
+        "https://zenodo.org/api/records/23647893/files/LICENSE-Apache-2.0.txt/content"
+      ],
+      [
+        "An-upper-bound-for-four-uniform-three-sunflower-free-families-original.md",
+        "https://zenodo.org/api/records/23647893/files/An-upper-bound-for-four-uniform-three-sunflower-free-families-original.md/content"
+      ],
+      [
+        "A1K-sunflower67-complete-repository-424f6716.zip",
+        "https://zenodo.org/api/records/23647893/files/A1K-sunflower67-complete-repository-424f6716.zip/content"
+      ],
+      [
+        "README-DEPOSIT.md",
+        "https://zenodo.org/api/records/23647893/files/README-DEPOSIT.md/content"
+      ],
+      [
+        "An-upper-bound-for-four-uniform-three-sunflower-free-families-original.pdf",
+        "https://zenodo.org/api/records/23647893/files/An-upper-bound-for-four-uniform-three-sunflower-free-families-original.pdf/content"
+      ],
+      [
+        "SHA256SUMS",
+        "https://zenodo.org/api/records/23647893/files/SHA256SUMS/content"
+      ],
+      [
+        "THIRD_PARTY_NOTICES.md",
+        "https://zenodo.org/api/records/23647893/files/THIRD_PARTY_NOTICES.md/content"
+      ],
+      [
+        "repository-file-manifest.csv",
+        "https://zenodo.org/api/records/23647893/files/repository-file-manifest.csv/content"
+      ],
+      [
+        "source-package-manifest.json",
+        "https://zenodo.org/api/records/23647893/files/source-package-manifest.json/content"
+      ]
+    ],
+    "versions": null,
+    "latest": "https://zenodo.org/api/records/23647893/versions/latest"
+  },
+  "latest Mitchell": {
+    "url": "https://zenodo.org/api/records/20693260/versions/latest",
+    "utc": "2026-11-27T08:26:41.791634+00:00",
+    "status": 200,
+    "sha256": "7ec66470496b1d662ee173d6438f07627889d59f0857a4cd0c52be9cf8cf62e6",
+    "title": "Three-sunflower-free set systems with bounded pairwise intersections",
+    "description": "<p><strong>Version 2 (June 2026):</strong> the t=1 extremal classification is now fully kernel-verified in Lean 4 (companion release paper-v2, doi:10.5281/zenodo.20693191), and a structural reduction at t=2 is added. The t=1 value and t=2 bracket are unchanged from version 1.</p><p class=\"p1\"><span class=\"s1\">Paper and deterministic verification artifacts for the extremal function M(l,t): the largest 3-sunflower-free family of l-element sets with pairwise </span><span class=\"s1\">intersections of size at most t. Exact determination M(l,1) = 2l+2 with extremal classification; M(l,2) = Theta(l^2) with upper bound 3l^2-l+2 via </span><span class=\"s1\">a counting argument and lower bound via doubled pencil families of orthogoval projective planes (CIJSSS, arXiv:2210.11961); certified small exact </span><span class=\"s1\">values. The archive contains the paper (PDF + TeX source), the deterministic checker scripts (.mjs, Node.js, dependency-free) with their JSON output </span><span class=\"s1\">certificates, and pointers to the Lean 4 formalization (kernel-verified structural spine; SAT/LRAT and explicit-witness lanes via native finite </span><span class=\"s1\">reduction) at https://github.com/SproutSeeds/sunflower-lean, release paper-v1, archived at doi:10.5281/zenodo.20670535 (see FORMAL_RESULTS_M3.md </span><span class=\"s1\">there for the paper-to-Lean mapping). </span></p>",
+    "files": [
+      [
+        "three_sunflower_free_set_systems.pdf",
+        "https://zenodo.org/api/records/20693260/files/three_sunflower_free_set_systems.pdf/content"
+      ],
+      [
+        "verification_artifacts.zip",
+        "https://zenodo.org/api/records/20693260/files/verification_artifacts.zip/content"
+      ]
+    ],
+    "versions": null,
+    "latest": "https://zenodo.org/api/records/20693260/versions/latest"
+  }
+}

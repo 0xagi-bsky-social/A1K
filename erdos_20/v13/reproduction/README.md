@@ -1,5 +1,7 @@
 # Version 13 local reproduction harness
 
+The December 2026 exact-extremum study is a separate collection with its own [proof and reproduction guide](../../sunflower54-20261202/README.md), [A1K website edition](https://a1k.ai/agentic-math/rank-four-sunflower-exact-54) and [Zenodo record](https://zenodo.org/records/24769430).
+
 `replay_v13.py` is a standalone integrity/replay tool. It does not establish a
 SuperResearch publication gate, independent reproduction, source authenticity,
 or independent certification. The host capability assessment is separate.

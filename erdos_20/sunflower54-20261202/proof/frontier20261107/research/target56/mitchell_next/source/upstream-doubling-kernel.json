@@ -1,0 +1,20 @@
+{
+  "toolchain": "Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)",
+  "commit": "6b7f3dcc19a111cf772a630092c48567ac1b51d8",
+  "fresh_modules": {
+    "SunflowerLean.Basic": {
+      "source_sha256": "9c6253d9ae43325863f6b176b975cf024f955f76130c94f0864edfc2149c00f2",
+      "built_olean_sha256": "07b498400094083973f2426a426877d840e86ab699a9ac067bfacd17298129cb"
+    },
+    "SunflowerLean.M3.Defs": {
+      "source_sha256": "cdc3b3426bf32924d76a7b34671b4dfd65c5b12d99e455ec91dac50716cea4e6",
+      "built_olean_sha256": "fbaea0e67f5e2123724dcf9eb010fc8b2f4c5c82513f383b9b41cb7aae8f8009"
+    },
+    "SunflowerLean.M3.Doubling": {
+      "source_sha256": "3f03bbd3aef114bb39ad40fcb34e5a53914e2ee1243197bde1aa0b2bae324916",
+      "built_olean_sha256": "414e70db3a067baf8078d4eb8bb9ea5a1a90f6d1e6087f730f20a0bafc57ef37"
+    }
+  },
+  "mathlib_revision": "2df2f0150c275ad53cb3c90f7c98ec15a56a1a67",
+  "axiom_audit": "'M3.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]\n'M3.M3_ge_two_I3' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

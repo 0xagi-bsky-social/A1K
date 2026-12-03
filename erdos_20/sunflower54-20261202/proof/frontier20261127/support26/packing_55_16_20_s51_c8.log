@@ -1,0 +1,17 @@
+oriented high-corner token fields 600 different low-row patterns 9801
+physical roots 42540 admissible marker selections 404788 unique grouped bounds 12853
+/home/user/Documents/Codex/2026-10-09/https-github-com-openai-math-blob/work/frontier20261127/support26/pack_sector.py:108: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  fit = linprog(obj, A_ub=constraints, b_ub=-np.r_[bs,br]/SCALE, bounds=box,
+low 0 star patterns 1228 row patterns 1175 numerator -371123715 strict True
+low 1 star patterns 4124 row patterns 1502 numerator 57427024 strict True
+low 2 star patterns 6756 row patterns 1502 numerator 512220643 strict True
+low 3 star patterns 9110 row patterns 1502 numerator 957350133 strict True
+low 4 star patterns 10809 row patterns 1502 numerator 1361851838 strict True
+low 5 star patterns 11764 row patterns 1502 numerator 1730507946 strict True
+low 6 star patterns 12096 row patterns 1502 numerator 1925918529 strict True
+low 7 star patterns 11864 row patterns 1502 numerator 1970941538 strict True
+low 8 star patterns 10951 row patterns 1502 numerator 1313765652 strict True
+low 9 star patterns 9209 row patterns 1502 numerator -2686234348 strict True
+low 10 star patterns 6668 row patterns 1502 numerator -6923423995 strict True
+low 11 star patterns 3823 row patterns 1502 numerator -12794838379 strict True
+passing low counts []

@@ -1,0 +1,4 @@
+'HereditaryCharge.allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HereditaryCharge.total' depends on axioms: [propext, Quot.sound]
+'HereditaryCharge.extendRow' depends on axioms: [propext, Quot.sound]
+'HereditaryCharge.extendPair' depends on axioms: [propext, Quot.sound]

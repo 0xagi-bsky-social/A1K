@@ -1,0 +1,6 @@
+frame 2 actual 467433 relaxed nine 30425 price constraints 157
+/home/user/Documents/Codex/2026-10-09/https-github-com-openai-math-blob/work/frontier20261127/one14/degree2/price_exterior.py:55: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  ids=np.array(sorted(selection));res=linprog(b,A_ub=-A[:,ids].T,b_ub=np.zeros(len(ids)),bounds=[(-1,1)]*eq+[(0,1)]*(len(b)-eq),method='highs-ds',options={'threads':1,'time_limit':90})
+iteration 0 exact margin -9616082 selected 3500
+iteration 1 exact margin 11564753 selected 5022
+exact margin 11564753

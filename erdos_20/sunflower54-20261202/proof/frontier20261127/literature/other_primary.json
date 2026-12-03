@@ -1,0 +1,40 @@
+{
+  "zenodo_capacity.json": {
+    "url": "https://zenodo.org/api/records/24405687",
+    "utc": "2026-11-27T08:28:20.917150+00:00",
+    "status": 200,
+    "bytes": 6122,
+    "sha256": "817d91c821fdba707219b1489807ab509200cbba94af167772781ecbf48b68d9"
+  },
+  "zenodo_french.json": {
+    "url": "https://zenodo.org/api/records/21767039",
+    "utc": "2026-11-27T08:28:20.922119+00:00",
+    "status": 200,
+    "bytes": 7345,
+    "sha256": "8a9bfa3939b778499686869bbb04c06b20547d63d7ec08eb5e44afa7b665589a"
+  },
+  "zenodo_symbolic.json": {
+    "url": "https://zenodo.org/api/records/15830414",
+    "utc": "2026-11-27T08:28:20.930111+00:00",
+    "status": 200,
+    "bytes": 5762,
+    "sha256": "e724d60e5161e8612bc7db3a1fe9819e0ced1ef070b3fd49c475a3ae586a50f1"
+  },
+  "zenodo_flow.json": {
+    "url": "https://zenodo.org/api/records/19752002",
+    "utc": "2026-11-27T08:28:20.937141+00:00",
+    "status": 200,
+    "bytes": 6106,
+    "sha256": "f81c9bd97321c6e529257043fb1677b154bb2839bd64740019deefe2b963be6d"
+  },
+  "ahs_pdf_endpoint": {
+    "url": "https://api.elsevier.com/content/article/pii/0097316572901033?httpAccept=application/pdf",
+    "utc": "2026-11-27T08:28:22.001298+00:00",
+    "error": "HTTP Error 406: Not Acceptable"
+  },
+  "ahs_alt_pdf": {
+    "url": "https://www.sciencedirect.com/science/article/pii/0097316572901033/pdfft?isDTMRedir=true&download=true",
+    "utc": "2026-11-27T08:28:22.020787+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  }
+}

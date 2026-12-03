@@ -1,0 +1,22 @@
+block sizes 4 4 root (7, 11, 13, 112, 176, 208, 224) nodes 10 extensions 0
+block sizes 4 5 root (7, 11, 13, 112, 176, 208, 352) nodes 10 extensions 0
+block sizes 4 5 root (7, 11, 13, 112, 176, 336, 400) nodes 10 extensions 0
+block sizes 4 5 root (7, 11, 13, 112, 176, 336, 416) nodes 10 extensions 0
+block sizes 4 6 root (7, 11, 13, 112, 176, 208, 784) nodes 1349 extensions 0
+block sizes 4 6 root (7, 11, 13, 112, 176, 336, 608) nodes 1430 extensions 0
+block sizes 4 6 root (7, 11, 13, 112, 176, 336, 656) nodes 1032 extensions 0
+block sizes 4 6 root (7, 11, 13, 112, 176, 336, 704) nodes 10 extensions 0
+block sizes 4 6 root (7, 11, 13, 112, 176, 448, 704) nodes 10 extensions 0
+block sizes 4 6 root (7, 11, 13, 112, 176, 448, 784) nodes 10 extensions 0
+block sizes 4 6 root (7, 11, 13, 112, 400, 672, 832) nodes 10 extensions 0
+block sizes 5 4 root (7, 11, 21, 224, 352, 416, 448) nodes 10 extensions 0
+block sizes 5 4 root (7, 11, 28, 224, 352, 416, 448) nodes 10 extensions 0
+block sizes 5 5 root (7, 11, 21, 224, 352, 416, 704) nodes 1144 extensions 0
+block sizes 5 5 root (7, 11, 21, 224, 352, 672, 800) nodes 19764 extensions 0
+block sizes 5 5 root (7, 11, 21, 224, 352, 672, 832) nodes 1248 extensions 0
+block sizes 5 5 root (7, 11, 28, 224, 352, 416, 704) nodes 10 extensions 0
+block sizes 5 5 root (7, 11, 28, 224, 352, 672, 800) nodes 5581 extensions 0
+block sizes 5 5 root (7, 11, 28, 224, 352, 672, 832) nodes 35 extensions 0
+block sizes 6 4 root (7, 11, 49, 448, 704, 832, 896) nodes 10 extensions 0
+block sizes 6 4 root (7, 25, 42, 448, 704, 832, 896) nodes 10 extensions 0
+independent root census {(4, 4): 1, (4, 5): 3, (4, 6): 7, (5, 4): 2, (5, 5): 6, (6, 4): 2} total 21 degree-conditioned searches 210 recursive systems 31713 extensions 0

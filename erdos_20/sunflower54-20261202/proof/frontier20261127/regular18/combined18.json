@@ -1,0 +1,184 @@
+{
+  "cases": {
+    "22": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "bank_lp/inv22_w741.verified"
+    },
+    "39": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "lattice/inv39_w741.verified"
+    },
+    "41": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "lattice/inv41_w741.verified"
+    },
+    "51": {
+      "bank": "floor545/case51_w741.txt",
+      "certificate": "all possible unique degree-7 stars",
+      "root_proofs": {
+        "78": "anchor_51_741_7/d7_i78.verified",
+        "462": "anchor_51_741_7/d7_i462.verified",
+        "465": "anchor_51_741_7/d7_i465.verified",
+        "467": "anchor_51_741_7/d7_i467.verified",
+        "469": "anchor_51_741_7/d7_i469.verified",
+        "649": "anchor_51_741_7/d7_i649.verified",
+        "1557": "anchor_51_741_7/d7_i1557.verified",
+        "2347": "anchor_51_741_7/d7_i2347.verified"
+      }
+    },
+    "57": {
+      "bank": "floor545/case57_w741.txt",
+      "certificate": "all possible unique degree-7 stars",
+      "root_proofs": {
+        "467": "anchor_57_741_7/d7_i467.verified",
+        "469": "anchor_57_741_7/d7_i469.verified",
+        "2347": "anchor_57_741_7/d7_i2347.verified"
+      }
+    },
+    "58": {
+      "bank": "floor545/case58_w741.txt",
+      "certificate": "all possible unique degree-7 stars",
+      "root_proofs": {
+        "467": "literal_58_741_7/467.verified",
+        "469": "literal_58_741_7/469.verified",
+        "2347": "literal_58_741_7/2347.verified"
+      }
+    },
+    "59": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "lattice/inv59_w741.verified"
+    },
+    "61": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "lattice/inv61_w741.verified"
+    },
+    "72": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "lattice/inv72_w741.verified"
+    },
+    "75": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "lattice/inv75_w741.verified"
+    },
+    "85": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "lattice/inv85_w741.verified"
+    },
+    "87": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "bank_lp/inv87_w741.verified"
+    },
+    "88": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "bank_lp/inv88_w741.verified"
+    },
+    "91": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "bank_lp/inv91_w741.verified"
+    },
+    "95": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "bank_lp/inv95_w741.verified"
+    },
+    "103": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "bank_lp/inv103_w741.verified"
+    },
+    "107": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "bank_lp/inv107_w741.verified"
+    },
+    "117": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "bank_lp/inv117_w741.verified"
+    },
+    "120": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "graph_lp/inv120_w741.verified"
+    },
+    "122": {
+      "certificate": "whole-inventory six-graph price",
+      "proof": "bank_lp/inv122_w741.verified"
+    }
+  },
+  "corollary_using_17_and_inherited_support_reduction": "The maximum size of an ordinary three-sunflower-free four-set family of maximum point degree at most 13 is exactly 54.",
+  "disjoint_graph_edge_upper": 545,
+  "domain_count": 20,
+  "evidence_sha256": {
+    "anchor_51_741_7/d7_i1557.json": "588537ebd3806c60e21c7778d0ab414ecb9e84a9cd4c55abea11f5706462d34f",
+    "anchor_51_741_7/d7_i1557.verified": "a8870b9d3a20ab1b390aaf303fa95bd28615fbf360892b12ba17ac3fd26a8a29",
+    "anchor_51_741_7/d7_i2347.json": "47f03e1b046a6d5bcffeeae6de3d520a128e50259333101b64c85d6e3198a8f3",
+    "anchor_51_741_7/d7_i2347.verified": "e3118f9c867791293f0033cef6f7fab43c9553d29801d5c38335489bc1fe3df7",
+    "anchor_51_741_7/d7_i462.json": "b6390eb2381ae3ad4400b104fdc9bd325364879d2d617d3f8af42ed10a8e12be",
+    "anchor_51_741_7/d7_i462.verified": "0c33686708486b326a4eeae6ae028aa5e8e1d1c37fb6114b1cd6c4eb58d4fdd9",
+    "anchor_51_741_7/d7_i465.json": "80413ccdc3474cd69267e009760d5c3751d75b4fe32f90bbb32d9c2b1d9fc3ed",
+    "anchor_51_741_7/d7_i465.verified": "5491c44d7bfde4de4b97f72869fcb615152c04893389276a18ebdeb433946976",
+    "anchor_51_741_7/d7_i467.json": "3a9217ea88300cd99dcc874263dc33bfa1c76e9a6ff5d4d84bd7e2a826bb51cc",
+    "anchor_51_741_7/d7_i467.verified": "9ce4b880aaa12c326e87e25c689765d946065851752599ecdb80f22811fa9c3a",
+    "anchor_51_741_7/d7_i469.json": "7bd53b313064c177000e27891411c0cfa6ede7c5cf85b1f4e9ffe7cde1922b62",
+    "anchor_51_741_7/d7_i469.verified": "2fddef8610888e5844686f39d30517224feb4c26b27a49691fefc2f434c3bac8",
+    "anchor_51_741_7/d7_i649.json": "14f506512f746955fd77d8b53bad9566e5ce95c111df076e77b10188eb519905",
+    "anchor_51_741_7/d7_i649.verified": "4366414946e0925cbb737bfa53b3f6d0dfb9cd0036babfecab70f001d45ab082",
+    "anchor_51_741_7/d7_i78.json": "a716b248583eedf63289b93a2ecf761ede2a2fdd1a46cb1c2b952ccba7801df2",
+    "anchor_51_741_7/d7_i78.verified": "4e6f645077f8bede88f496e8c345482b2e81b967cdd4a3b8bf64a7b64e7d5979",
+    "anchor_57_741_7/d7_i2347.json": "06b8102778b9716237231f2d83e0abfed112a969857071dad7a23210c9d121c6",
+    "anchor_57_741_7/d7_i2347.verified": "e58faccc306cb619885aaf09aa5d169946c850196202bbd4293eeaf154c76821",
+    "anchor_57_741_7/d7_i467.json": "3fa2f8bea55912d03b5652f88b7696754bd63f681406a5218bdbe00eef03f956",
+    "anchor_57_741_7/d7_i467.verified": "4a8760165930c978fca0220f1d43b4a698b026241819e91593e73edc239cee1f",
+    "anchor_57_741_7/d7_i469.json": "701843f1798fec33ca37c33cd679bff2b6e62c1ea9d87e24ceac847f2ab03e52",
+    "anchor_57_741_7/d7_i469.verified": "0a4367def5d851e0765b4ee1f17844edf53cd1f0fb4da32c769fa30ab8c7db38",
+    "bank_lp/inv103_w741.json": "475d16d9a097946dc1e31f1ad0c4af0ab75771304e8370afec6dfa305e2f2ffb",
+    "bank_lp/inv103_w741.verified": "99994e03da2e2f548f0cabcbe01fa95c763f815206e2e0cc30e117d1499270f5",
+    "bank_lp/inv107_w741.json": "1da15cfeb183b225cd4703cbe8bd2fa9962aea048d91d80b44107b2ba04a0102",
+    "bank_lp/inv107_w741.verified": "e1a925fcbe3813af192ba112c57299c8580cec2972f0753986ca224a250e2444",
+    "bank_lp/inv117_w741.json": "09c70a90baf9c8d008c8e4f54b7e55d9aaf31ab838a58b527ef96768c5ef4fb7",
+    "bank_lp/inv117_w741.verified": "6225f285e210fc699de01949c2f1ef08a6e83089d6719c5a7bd83237b3eb647e",
+    "bank_lp/inv122_w741.json": "f256265063b97765839c66e62af6c705bf1e9bc7beeae2c0d737bc1c1756c5d8",
+    "bank_lp/inv122_w741.verified": "1d85a01c88e4619d2994d8a8eb8ff62f4ea61a0e7f445fe5ef2e4965989c5644",
+    "bank_lp/inv22_w741.json": "755b34d206081a321aa81527f99e96f2224867bb32f0d714b550ccbc6a937534",
+    "bank_lp/inv22_w741.verified": "536a1733c92e5eb9976f490ba0a91b12bb1208eaf23b3e332089a591e28bc71d",
+    "bank_lp/inv87_w741.json": "8159a2c919260c32a6c3b65e1491e6017ac41f42899cff835a21932f906eeef2",
+    "bank_lp/inv87_w741.verified": "f0b2d13df7546b00ce65c5d7035f9bd16d72bae5cd5ad7284937ef87a66302e0",
+    "bank_lp/inv88_w741.json": "ff1b92f621b344fc316f60da58dcb982502cc711834864b0841d9341ed47de81",
+    "bank_lp/inv88_w741.verified": "803a4183136360bc311dc33a19d45e207a83b9ce339df5683a16f0cd801aa229",
+    "bank_lp/inv91_w741.json": "53c89cc856d2b52a3d21a6cc1a753aeae5de198fefcd98d4e11f4c8de0116a9f",
+    "bank_lp/inv91_w741.verified": "43957d58b8c9d562cbac5cb03292cc30f177ea90b428d09a47c062c7c6d800bd",
+    "bank_lp/inv95_w741.json": "d40a437a6efa172128de8ddb670050d6a521644913d319f4f1fc08b82cf78d09",
+    "bank_lp/inv95_w741.verified": "cc701a34c245ec1d15b6dbc45e8859bed27e7c6dcc16570b4d1beff23781dd38",
+    "floor545/case51_w741.txt": "b10946356498b07c95ba8565512b457760cfc9e47b822b884a873daf46543af1",
+    "floor545/case57_w741.txt": "005900c4249d7f4a8c8c360b169e8a246954bfd11b4d63603ea444b10bc11911",
+    "floor545/case58_w741.txt": "5a5a6ecffb8428226a2cea05729058ad1e560bf5adbd21811a0f871efec0a6f4",
+    "graph_lp/inv120_w741.json": "15d29cb2f0ad8df5da3629f6b4e5d24ab29b5f2de79f342753c40bae542348ef",
+    "graph_lp/inv120_w741.verified": "8b20da65c48e1dc0a62a1fd3d4c2324be4a463b20280c768cc13cd803c71c8b4",
+    "lattice/inv39_w741.json": "206efcc046372cc41d167d0797e89838e4816a9cc6f9a3aeceb2c316b58b1490",
+    "lattice/inv39_w741.verified": "e36425f1a62b0d64638cd30f8eb5bd1555ad07fed107e7205293867f444bddaa",
+    "lattice/inv41_w741.json": "52b5adb9679ceeb098d091a5f959fbf1710e2401a84600a7afa17ddd1872188d",
+    "lattice/inv41_w741.verified": "66b517dccd80ac118544e8a8b0432c15f98bb324ddbf8b29d32967ef9dff442e",
+    "lattice/inv59_w741.json": "e76f8956c82e387a7d86501f51e79a7a74f98fcad80c8af64dec379530990637",
+    "lattice/inv59_w741.verified": "9400f1807bfef5d0526e2272a3ca84509c86f3281aed7d90543a1fc244fdf26d",
+    "lattice/inv61_w741.json": "f8ca79658ed5eebf05852cf46cd0fa66ca21797ad47c317ea5c732ab1c9a5ccd",
+    "lattice/inv61_w741.verified": "e3e7ab419248756d9623b9c4c8760b5092b760a0decb4fd3bf7adaf8e91cc309",
+    "lattice/inv72_w741.json": "4cb72a1041eb977066fc28bf531bbe8048ef6f3d137220528f9c4fda51e8a28f",
+    "lattice/inv72_w741.verified": "f1ab81c6230fb847c0d0ab6a6f4d1f8185f822cb938a9ff928323de47d497363",
+    "lattice/inv75_w741.json": "b74161e63ccfbc425ef3930465d2ae1969d822e50fe083b3ca4fd1635cb07aa3",
+    "lattice/inv75_w741.verified": "aa64ec3d3d38b5d97045dadd31b73ca0224012497a7eb028b011509b504842fb",
+    "lattice/inv85_w741.json": "4e999595738ae079de06b25b992b74022fc6dd5b846a633ca9e6588ee784714d",
+    "lattice/inv85_w741.verified": "ac378669fa04e268258dfabb4172c65a1748a134870b1951fc607f094f2340bb",
+    "literal_58_741_7/2347.json": "354bf2eb4d3bce90567838bb2e265aca6437088de39d586cad56493b1ac2505c",
+    "literal_58_741_7/2347.verified": "8be59f3f3cd8de481d782316fea8b8acd17d50b96ac3e1ee139316dc9877b074",
+    "literal_58_741_7/467.json": "fde1e7da4e99f59f0c21009649a2bcd65b4da8b2ac02b081986c03d72692eeed",
+    "literal_58_741_7/467.verified": "2fc0fcf40e00b31daef3b107621116ad5c46901d965cc00aba2e715158232f16",
+    "literal_58_741_7/469.json": "9deb5b8871f9761c921aac12ed755378d7145f8a54dff32f4bc48b3a2b2f0c54",
+    "literal_58_741_7/469.verified": "1069fb4151e7ac4998987d6442895ba832c5ecf780b87c4c7e6d3b4c9b3bd290"
+  },
+  "excluded_count": 20,
+  "literal_lower_construction": {
+    "cardinality": 54,
+    "checked_distinct_triples": 24804,
+    "point_degree": 12,
+    "sha256": "8dbce538ac32063160a4d7e0c94e47c47238b91301449be2df2e8403f7706091",
+    "used_points": 18
+  },
+  "point_weight_floor": 11940,
+  "remaining": {}
+}

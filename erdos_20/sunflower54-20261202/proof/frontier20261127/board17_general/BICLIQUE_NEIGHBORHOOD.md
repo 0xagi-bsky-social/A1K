@@ -1,0 +1,21 @@
+# Complete disjointness between two families meeting a row
+
+Let a sunflower-free family of at least 55 distinct four-element sets have intersecting-subfamily cap 20. Fix one member R and let its full disjoint neighborhood H have size g. Among the members meeting R, take two nonempty disjoint collections X and Y such that each member of X is disjoint from every member of Y. Then
+
+\[
+                |X|+|Y|+g\le 40.
+\]
+
+Any two rows of X intersect, since a row of Y completes an empty-core sunflower if they are disjoint. Likewise Y intersects pairwise, and H intersects pairwise using R. Any T in H that does not hit all of X misses some x in X. It must hit every y in Y, since x, y and T would otherwise be pairwise disjoint. Partition H by placing the rows that hit all X on the X side and the others on the Y side. Each side together with its fixed collection forms an intersecting subfamily of size at most 20. The rows of X and Y meet R, so the combinations do not count any row of H twice. Adding yields the inequality.
+
+The argument works for all triangle-free disjointness graphs with an arbitrary independence cap k, with right side 2k. In particular, if one whole singleton cell A of a four-set has residual support disjoint from the supports of two other singleton cells B,C, then g+|A|+|B|+|C|≤40. Every pair across A and B∪C is disjoint after restoring the distinct corners. For instance, when g=20 and the three cells have sizes 10,8,6, such a support pattern is impossible.
+
+For any fixed list of rows meeting R the maximum may be computed from common disjoint-neighbor masks Y. For each nonempty Y that occurs as an intersection of one or more neighborhoods, count all fixed rows disjoint from all of Y as X. Every complete disjoint bipartite subgraph lies in one of the resulting closed pairs, with disjoint shores. [Finite obstruction used with the trace checker](global_biclique.cpp) · [Intersecting-subfamily cap](../../frontier20261107/research/target56/intersecting_cap/INTERSECTING_21.md)
+
+## Bounds for the whole family outside the two shores
+
+Write s=|X|+|Y| for any two shores disjoint across the two families. An arbitrary intersecting collection J outside X and Y has size at most 40−s by the same partition proof. Its members need not be neighbors of a single root. The full outside family has a triangle-free disjointness graph of independence number at most q=40−s. The elementary Ramsey recurrence gives R(3,3)≤6, R(3,4)≤9, R(3,5)≤14, R(3,6)≤20. For the second inequality, a triangle-free graph on nine vertices with independence number at most three would have all degrees at most three. Each vertex would have at most five nonneighbors by R(3,3)≤6. Every degree would therefore be exactly three, contradicting the even sum of degrees. The other recurrences follow by considering the neighbors and nonneighbors of a vertex. Hence for q=0,1,2,3,4,5 the outside-family size is at most 0,2,5,8,13,19 respectively. If s≥35, the total size is at most 54. Thus s≤34 whenever the family has at least 55 members.
+
+For a stronger restriction when the sides are fairly balanced, assign all outside rows that hit every member of X to P and the others to Q. All Q hit every member of Y. The induced independence numbers on P and Q are bounded by 20−|X| and 20−|Y| respectively. Apply the preceding Ramsey bounds separately. A shore of size 16,17,18,19,20 can account, with its assigned rows, for at most 29,25,23,21,20 total rows respectively. In particular two completely disjoint shores of sizes at least 16 and 17 are impossible in a family of at least 55. With two shores each of size at least 18 the entire family can contain at most 46 rows.
+
+By [the classification of three heavy singleton cells](NINE_CELL_RIGIDITY.md), four singleton cells with at least nine rows each form two completely disjoint shores of size at least eighteen each. Therefore every member of a family of at least 55 rows has at least one singleton cell of size at most eight. With three singleton cells each of size at least nine, two of them are supported by the same design and the other is disjoint. Their alone forming shores of sizes at least eighteen and nine gives g≤13 for the row anchoring these cells.

@@ -1,0 +1,46 @@
+{
+  "degree_14_link_weights": {
+    "152": 820,
+    "178": 820,
+    "195": 802,
+    "130": 820
+  },
+  "physical_root_receipts": {
+    "130": {
+      "threshold": 4,
+      "alignments": 8912,
+      "pruned": 1668385,
+      "leaves": 648125,
+      "colored": 33609,
+      "open": 0
+    },
+    "152": {
+      "threshold": 3,
+      "alignments": 57668,
+      "pruned": 950533,
+      "leaves": 365708,
+      "colored": 240148,
+      "open": 0
+    },
+    "178": {
+      "threshold": 3,
+      "alignments": 57668,
+      "pruned": 582543,
+      "leaves": 285143,
+      "colored": 198555,
+      "open": 0
+    },
+    "195": {
+      "threshold": 4,
+      "alignments": 6640,
+      "pruned": 235994,
+      "leaves": 70646,
+      "colored": 3362,
+      "open": 0
+    }
+  },
+  "remaining_size_profiles_before_board": {
+    "17 sites; three of degree fourteen and fourteen of degree thirteen": 155
+  },
+  "open_cases": 0
+}

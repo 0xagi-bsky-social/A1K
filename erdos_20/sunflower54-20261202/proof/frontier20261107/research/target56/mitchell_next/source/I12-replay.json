@@ -1,0 +1,90 @@
+{
+  "adhoc": true,
+  "l": 4,
+  "t": 2,
+  "mode": "I3_intersecting",
+  "max": 12,
+  "complete": true,
+  "claim": "exact_by_exhaustion",
+  "nodes": 36329094,
+  "candidates": 3666077395,
+  "nodeCap": 36329095,
+  "maxSupportSeen": 16,
+  "maxSequenceCount": 24448,
+  "witness": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      4,
+      5,
+      6
+    ],
+    [
+      0,
+      4,
+      7,
+      8
+    ],
+    [
+      1,
+      2,
+      4,
+      9
+    ],
+    [
+      1,
+      3,
+      4,
+      5
+    ],
+    [
+      1,
+      5,
+      7,
+      8
+    ],
+    [
+      1,
+      6,
+      7,
+      9
+    ],
+    [
+      2,
+      3,
+      6,
+      7
+    ],
+    [
+      2,
+      4,
+      6,
+      8
+    ],
+    [
+      2,
+      5,
+      8,
+      9
+    ],
+    [
+      3,
+      4,
+      7,
+      9
+    ],
+    [
+      3,
+      6,
+      8,
+      9
+    ]
+  ],
+  "witnessCertified": true,
+  "runtimeMs": 3793862
+}

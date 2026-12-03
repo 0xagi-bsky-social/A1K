@@ -1,0 +1,31 @@
+{
+  "commit": "daee186ad4f28b7ee6006cdca1749c5b76534dad",
+  "source_manifest": "../literature/direct/falk-source/source-manifest.json",
+  "source_status": "primary-source inspected; no local Coq/Lean replay",
+  "literal_descent_theorem": "Theorem descent_21 :\n  IotaAtMost 4 27 -> CensusL classes21 21 -> LinkDescent 4 21 54.\nProof. intros Hi Hc; exact (descent_of_censusL Hi classes21 21 ltac:(lia) classes21_checked Hc). Qed.",
+  "literal_linkdescent_definition": "Definition LinkDescent (b N M : nat) : Prop :=\n  forall (F : Family) (R : list nat),\n    Uniform b F -> Distinct F -> ~ ContainsKSunflower 3 F -> In R F ->\n    N <= length (DisjointFrom R F) -> length F <= M.",
+  "literal_census_definition": "Definition CensusL (L : list Family) (lo : nat) : Prop :=\n  forall D : Family,\n    Uniform 4 D -> Distinct D -> Intersecting D -> ~ ContainsKSunflower 3 D ->\n    lo <= length D -> exists Dk, In Dk L /\\ Covered D Dk.",
+  "literal_covered_definition": "Definition Covered (D Dk : Family) : Prop :=\n  exists g h : nat -> nat,\n    (forall x, h (g x) = x) /\\ (forall x, g (h x) = x) /\\\n    SubFamilySetEq D (rmapF g Dk) /\\ SubFamilySetEq (rmapF g Dk) D.",
+  "literal_checkedclass_definition": "Definition CheckedClass (D : Family) : Prop :=\n  Uniform 4 D /\\ SetNoDup D /\\ exists tr, lpclass D tr = true.",
+  "literal_generic_descent": "Theorem descent_of_censusL :\n  IotaAtMost 4 27 ->\n  forall (L : list Family) (lo : nat), 1 <= lo ->\n    (forall Dk, In Dk L -> CheckedClass Dk) ->\n    CensusL L lo -> LinkDescent 4 lo 54.\nProof.\n  intros Hiota L lo Hlo1 Hchk Hcen F R HU HD Hno HR Hlo.\n  assert (HFne : F <> []) by (intro E; rewrite E in HR; inversion HR).\n  destruct (exists_max_link F HFne) as [R0 [HR0 Hmax]].\n  set (D := DisjointFrom R0 F).\n  assert (HDlo : lo <= length D) by (unfold D; pose proof (Hmax R HR); lia).\n  assert (HDU : Uniform 4 D).\n  { apply (Uniform_sublist HU); intros C HC; apply in_DisjointFrom in HC; tauto. }\n  assert (HDD : Distinct D) by (unfold D, DisjointFrom; apply SetNoDup_filter; exact HD).\n  assert (HDI : Intersecting D) by (apply DisjointFrom_Intersecting; assumption).\n  assert (HDno : ~ ContainsKSunflower 3 D).\n  { intro Hc; apply Hno; eapply ContainsKSunflower_SubFamilySetEq; [exact Hc |].\n    apply SubFamilySetEq_incl; intros C HC; apply in_DisjointFrom in HC; tauto. }\n  destruct (Hcen D HDU HDD HDI HDno HDlo) as [Dk [Hin [g [h [Hgh [Hhg [H1 H2]]]]]]].\n  destruct (Hchk Dk Hin) as [HUk [HDk [tr Hck]]].\n  exact (lpclass_bound Hiota Dk tr HUk HDk Hck F R0 g h Hgh Hhg HU HD Hno HR0 Hmax H1 H2).\nQed.",
+  "literal_iota_from_census": "Theorem iota_of_census : CensusL classes21 21 -> IotaAtMost 4 27.\nProof.\n  intros Hc H HU HD HI Hno.\n  destruct (le_lt_dec (length H) 27) as [Hl | Hl]; [exact Hl | exfalso].\n  destruct (Hc H HU HD HI Hno ltac:(lia)) as [Dk [Hin Hcov]].\n  destruct (classes21_checked Dk Hin) as [_ [HDk _]].\n  pose proof (Covered_length H Dk HD HDk Hcov) as E.\n  pose proof classes21_at_most_27 as Hs. rewrite forallb_forall in Hs.\n  specialize (Hs Dk Hin). apply Nat.leb_le in Hs. lia.\nQed.",
+  "explicit_descent_premises": [
+    "IotaAtMost 4 27",
+    "CensusL classes21 21"
+  ],
+  "minimal_external_census_premise": "CensusL classes21 21 (using CensusIota.iota_of_census first)",
+  "requires_meetingbound_56": false,
+  "derived_ordinary_corollary": {
+    "premises": [
+      "same-convention SF4 family F",
+      "|F|>54",
+      "CensusL classes21 21 and source theorem chain accepted"
+    ],
+    "for_all_actual_members_R": "|D_F(R)|<=20, where D_F(R)={S in F: S intersects R = empty}",
+    "meeting_bound": "|N_F[R]|>=|F|-20",
+    "n67": 47,
+    "convention": "closed meeting neighborhood includes R; open neighborhood would be at least46 at n67"
+  },
+  "novelty": "Prior public theorem and immediate contrapositive, not a new contribution.",
+  "qualification": "The census is an arbitrary-support mathematical completeness statement, not merely that the displayed representatives and certificates pass. It is not proved by retrieving data. Source signatures do not by themselves audit all imported compiled assumptions."
+}

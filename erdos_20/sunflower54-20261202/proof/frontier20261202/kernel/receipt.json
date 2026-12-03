@@ -1,0 +1,30 @@
+{
+  "version": "Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)",
+  "lock": "f0c543e40596add0813e435fe99b635003e3de52d198d749bc5c410d58d7d05c",
+  "source": "741cc643597a8341fe22c67c471f2b6dcbf251f9f0e36d9198bb7abc8d152190",
+  "command": [
+    "/home/user/Documents/Codex/2026-08-18/mission-autonomous-mathematical-reverse-engineering-formal/work/erdos20/toolchains/elan/toolchains/leanprover--lean4---v4.26.0/bin/lean",
+    "-o",
+    "Extension.olean",
+    "Extension.lean"
+  ],
+  "output": "d27d733595aac9eb711429b610ded44816227267c34eea387e6268d282cb9eca",
+  "axioms": {
+    "insert_free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outside_blocked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "competing_extensions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "upper55": "explicit theorem parameter"
+}

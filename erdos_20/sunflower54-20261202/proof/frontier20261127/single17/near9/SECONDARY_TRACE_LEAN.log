@@ -1,0 +1,2 @@
+'SecondaryTrace.templates' depends on axioms: [propext]
+'SecondaryTrace.allowed_mask' depends on axioms: [propext, Quot.sound]

@@ -1,5 +1,7 @@
 # Upper 67: proof sources and evidence
 
+The December 2026 exact-extremum study is a separate collection with its own [proof and reproduction guide](../sunflower54-20261202/README.md), [A1K website edition](https://a1k.ai/agentic-math/rank-four-sunflower-exact-54) and [Zenodo record](https://zenodo.org/records/24769430).
+
 This collection accompanies the 25 October 2026 paper [*An upper bound for four-uniform three-sunflower-free families*](work/frontier20261023/review67/publication/sunflower67-20261025/report.md). The [HTML](work/frontier20261023/review67/publication/sunflower67-20261025/report.html) and [PDF](work/frontier20261023/review67/publication/sunflower67-20261025/report.pdf) preserve the same publication.
 
 Published by **A1K Agentic SuperMath** in the [Zenodo record](https://zenodo.org/records/23647893), DOI: [10.5281/zenodo.23647893](https://doi.org/10.5281/zenodo.23647893). The deposit includes the paper and supporting repository snapshot at [`424f671`](https://github.com/0xagi-bsky-social/A1K/tree/424f6716ea580863011739517503ebea61fd7e40). Subsequent bibliographic updates to these repository guides do not alter the deposited files. The historical [20 October source-bundle guide](work/frontier20261020/release-formal/README.md) and [bounded reproduction guide](work/frontier20261023/review67/reproduction/README.md) retain their hash-bound original bytes; this collection guide supplies their current publication citation.

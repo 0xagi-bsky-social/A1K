@@ -1,0 +1,24 @@
+corner 55 16 20 51 moment multiplier 195548 E lower None
+corner 56 14 18 51 moment multiplier 185460 E lower 542
+corner 56 15 18 51 moment multiplier 174216 E lower 522
+corner 56 16 18 51 moment multiplier 173816 E lower 516
+corner 56 17 18 52 moment multiplier 211864 E lower 522
+corner 55 15 19 51 moment multiplier 196029 E lower 519
+corner 55 14 19 51 moment multiplier 211864 E lower None
+corner 55 17 19 52 moment multiplier 211864 E lower 536
+corner 55 16 19 53 moment multiplier 159500 E lower 536
+corner 55 15 19 53 moment multiplier 159500 E lower 538
+corner 55 17 19 54 moment multiplier 166914 E lower None
+corner 56 14 18 53 moment multiplier 167224 E lower 552
+corner 56 15 18 53 moment multiplier 154711 E lower 534
+corner 56 16 18 53 moment multiplier 142764 E lower 530
+corner 56 17 18 54 moment multiplier 167224 E lower 544
+marked 56 14 18 51 9 complete True E lower at each feasible low count {0: 552, 1: 0, 2: 0, 3: 0, 4: 0} combined 0
+marked 56 15 18 51 9 complete True E lower at each feasible low count {0: 538, 1: 534, 2: 529, 3: 525, 4: 517, 5: 439} combined 439
+marked 56 16 18 51 9 complete True E lower at each feasible low count {0: 529, 1: 525, 2: 522, 3: 519, 4: 516, 5: 514, 6: 0} combined 0
+marked 56 17 18 52 9 complete True E lower at each feasible low count {0: 545, 1: 541, 2: 369, 3: 0, 4: 0, 5: 0} combined 0
+marked 55 15 19 53 8 complete True E lower at each feasible low count {3: 542, 4: 540, 5: 539, 6: 544} combined 539
+marked 55 15 19 55 8 complete True E lower at each feasible low count {3: 543, 4: 540, 5: 542} combined 540
+marked 55 16 19 53 8 complete True E lower at each feasible low count {2: 543, 3: 539, 4: 536, 5: 536, 6: 539} combined 536
+marked 55 16 19 55 8 complete True E lower at each feasible low count {2: 544, 3: 539, 4: 537, 5: 536, 6: 539} combined 536
+marked 55 17 19 54 8 complete True E lower at each feasible low count {} combined None

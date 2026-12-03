@@ -1,0 +1,3 @@
+'ThresholdDegrees.atThreshold' depends on axioms: [propext, Quot.sound]
+'ThresholdDegrees.oneLarger' depends on axioms: [propext, Quot.sound]
+'ThresholdDegrees.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]

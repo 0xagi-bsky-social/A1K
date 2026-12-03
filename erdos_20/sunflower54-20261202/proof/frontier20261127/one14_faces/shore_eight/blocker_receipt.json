@@ -1,0 +1,18 @@
+{
+  "version": "Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)",
+  "base_sha256": "7fe8ad8780334122e17ab7271771fed12bdc9dc351e5a89266f49f6d5a9d5586",
+  "source_sha256": "e43d3cce43b6760777351be39ae84fe2bcdee428cceff1353876181c5dece835",
+  "mathlib_lock_sha256": "f0c543e40596add0813e435fe99b635003e3de52d198d749bc5c410d58d7d05c",
+  "declarations": {
+    "TournamentRows.block_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TournamentRows.block_singletons": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

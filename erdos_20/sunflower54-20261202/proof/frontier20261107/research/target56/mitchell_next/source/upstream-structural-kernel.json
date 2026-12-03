@@ -1,0 +1,84 @@
+{
+  "git": "6b7f3dcc19a111cf772a630092c48567ac1b51d8",
+  "toolchain": "Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)",
+  "sha256_manifest": "f0c543e40596add0813e435fe99b635003e3de52d198d749bc5c410d58d7d05c",
+  "compiled": [
+    {
+      "module": "SunflowerLean.Basic",
+      "git_source_sha256": "9c6253d9ae43325863f6b176b975cf024f955f76130c94f0864edfc2149c00f2",
+      "olean_sha256": "07b498400094083973f2426a426877d840e86ab699a9ac067bfacd17298129cb"
+    },
+    {
+      "module": "SunflowerLean.M3.Defs",
+      "git_source_sha256": "cdc3b3426bf32924d76a7b34671b4dfd65c5b12d99e455ec91dac50716cea4e6",
+      "olean_sha256": "fbaea0e67f5e2123724dcf9eb010fc8b2f4c5c82513f383b9b41cb7aae8f8009"
+    },
+    {
+      "module": "SunflowerLean.M3.Doubling",
+      "git_source_sha256": "3f03bbd3aef114bb39ad40fcb34e5a53914e2ee1243197bde1aa0b2bae324916",
+      "olean_sha256": "414e70db3a067baf8078d4eb8bb9ea5a1a90f6d1e6087f730f20a0bafc57ef37"
+    },
+    {
+      "module": "SunflowerLean.SmallCases",
+      "git_source_sha256": "e07dc6f4c51bcd87fe7d560efe7f27cd35e02947bac57ff0e587ef7e5e41e3f3",
+      "olean_sha256": "c4f13b97e8c983c6e7edd26c7232c3116134f2679c1c648a094c6c4651b8788a"
+    },
+    {
+      "module": "SunflowerLean.M3.T1Exact",
+      "git_source_sha256": "b6aa97139f187b684f0a08aa4925a178fadc31941427debadf3b44fbdb5dfd44",
+      "olean_sha256": "b152f228cdde21046c173e3171837d80896b1b00e8ccec51487ed622a28305f0"
+    },
+    {
+      "module": "SunflowerLean.M3.T1Rigidity",
+      "git_source_sha256": "1cad75b9f89bf69fc047d453127ae049fb48e97bd0b2a9b8076b1a143e7d42a9",
+      "olean_sha256": "adaa798ca6fcc29102926800f4cd2385b75315f407b59604ba772f9d3705d044"
+    },
+    {
+      "module": "SunflowerLean.M3.LinkRecursion",
+      "git_source_sha256": "a44286fedf2bf6734638f10e08c9c187c74789d415cfa0701d8a1e3be069e6e2",
+      "olean_sha256": "7b65d3029af80d0377299355f8ec60b74e6cd7477d5698a5ff54deb3e1eb54aa"
+    },
+    {
+      "module": "SunflowerLean.M3.T2Counting",
+      "git_source_sha256": "eb79ee318331d2532c2b837b0c9a57e772e03d05228c68d2d8ccf2d791a0686a",
+      "olean_sha256": "35eeb54f4ca4c2e630fad0df3f17bfb6a5309c198eede6d52f9da9323337399e"
+    },
+    {
+      "module": "SunflowerLean.M3.T1MSide",
+      "git_source_sha256": "8b7db0bc48bf8de5ef937f07b5d4ae1c1fabc9a45db69930de47b637e306f2ef",
+      "olean_sha256": "2875f59b42a338d3d506060829200516e690636ec12f1d509ec08221a37aa837"
+    },
+    {
+      "module": "SunflowerLean.M3.T2MantelReduction",
+      "git_source_sha256": "90096786aecc0002873fbe3ffdfeabac440f8f30db003a4040bf52241744abf2",
+      "olean_sha256": "9403350618fa6bf0e2c10b59b16426755dc6ec18b74b4475e179915ce25115b4"
+    },
+    {
+      "module": "SunflowerLean.M3.Relabel",
+      "git_source_sha256": "55338d4b1afa6b28e7606c7215c8fdf13ad842af05f7a7e171b6e49fe5c52041",
+      "olean_sha256": "5d2c04413f227a86cbd01c5869b4ab7d7879ea58f95eaa74ecd5f03c0474e456"
+    }
+  ],
+  "slice": {
+    "module": "SunflowerLean.SmallCases",
+    "retained": [
+      "IsSunflowerC",
+      "IsSFreeC",
+      "instDecidableIsSunflowerC",
+      "instDecidableIsSFreeC",
+      "isSunflowerC_iff",
+      "isSFreeC_iff"
+    ],
+    "sha256": "6d411ed377383dddd6a9a065630a840f19d19e06e85c7f0ea20268addbb79bcb"
+  },
+  "statements": [
+    "M3.M3_extremal_classification",
+    "M3.M3_mantel_tight_reduction",
+    "M3.M3_card_le_t2_sharp",
+    "M3.M3_ge_two_I3",
+    "M3.link_recursion",
+    "M3.M3_one_exact",
+    "M3.I3_one_exact"
+  ],
+  "axioms": "'M3.M3_extremal_classification' depends on axioms: [propext, Classical.choice, Quot.sound]\n'M3.M3_mantel_tight_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'M3.M3_card_le_t2_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'M3.M3_ge_two_I3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'M3.link_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'M3.M3_one_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'M3.I3_one_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

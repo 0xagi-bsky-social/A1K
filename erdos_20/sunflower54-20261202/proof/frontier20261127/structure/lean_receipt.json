@@ -1,0 +1,129 @@
+{
+  "tool": "/home/user/Documents/Codex/2026-08-18/mission-autonomous-mathematical-reverse-engineering-formal/work/erdos20/toolchains/elan/toolchains/leanprover--lean4---v4.26.0/bin/lean",
+  "version": "Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)",
+  "project_lock": "f0c543e40596add0813e435fe99b635003e3de52d198d749bc5c410d58d7d05c",
+  "allow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "files": {
+    "Replacement": {
+      "sha256": "0a54ce64c657ffa6750a40ddc786c39ad036de37b38bea2bd9ef7b6839bae8e8",
+      "axioms": {
+        "SunflowerReplacement.intersections": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SunflowerReplacement.substitution": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SunflowerReplacement.row_injective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SunflowerReplacement.row_size": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SunflowerReplacement.family_size": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "compiler_output": "'SunflowerReplacement.intersections' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SunflowerReplacement.substitution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SunflowerReplacement.row_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SunflowerReplacement.row_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SunflowerReplacement.family_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "SeparatorCounts": {
+      "sha256": "1211804a8fdfbfdc0432494afb94f5ab91e237af0a0ff9f3d702bd6b694eae8f",
+      "axioms": {
+        "SunflowerSeparator.no_two_site_cut": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SunflowerSeparator.complement_of_two": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "compiler_output": "'SunflowerSeparator.no_two_site_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SunflowerSeparator.complement_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PrivatePair": {
+      "sha256": "092e36e5b6a6efe01194681f20830ace8851cd56bcb94cf72370cb01a36e76f9",
+      "axioms": {
+        "SunflowerReplacement.expand_private_pair": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "compiler_output": "PrivatePair.lean:6:0: warning: automatically included section variable(s) unused in theorem `SunflowerReplacement.erase_private`:\n  [Fintype \u03b9]\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype \u03b9] [DecidableEq \u03b9] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nPrivatePair.lean:22:8: warning: automatically included section variable(s) unused in theorem `_private.PrivatePair.0.SunflowerReplacement.eq_one`:\n  [Fintype \u03b9]\n  [DecidableEq \u03b9]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype \u03b9] [DecidableEq \u03b9] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nPrivatePair.lean:34:8: warning: automatically included section variable(s) unused in theorem `_private.PrivatePair.0.SunflowerReplacement.tri_guard`:\n  [DecidableEq \u03b1]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq \u03b1] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n'SunflowerReplacement.expand_private_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "FiniteSlots": {
+      "sha256": "fc41105addb29905e83163a1f17b736d4017544aecaf98f61bcf43989db9bb9a",
+      "axioms": {
+        "SunflowerReplacement.two_slot_masks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SunflowerReplacement.board_iff_slots": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "compiler_output": "'SunflowerReplacement.two_slot_masks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SunflowerReplacement.board_iff_slots' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PrivateBlocker": {
+      "sha256": "b672115a02b00edba87720a508864b9421de593a42b5c246478dd7dccd0cde82",
+      "axioms": {
+        "SunflowerReplacement.private_relabel_blocker": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "compiler_output": "'SunflowerReplacement.private_relabel_blocker' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Identify": {
+      "sha256": "0a7b26f55a04cbd08dd0dd95512e0ff2d674ba3b4200ea447f0c0a9713898f81",
+      "axioms": {
+        "SunflowerReplacement.identify_free_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SunflowerReplacement.identify_injective_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "compiler_output": "'SunflowerReplacement.identify_free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SunflowerReplacement.identify_injective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PrivateMate": {
+      "sha256": "b45f9c1852333158f1b1ce70a14c7dbbacd423e0279c30c72386f254d51436d0",
+      "axioms": {
+        "SunflowerReplacement.privatize_mate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SunflowerReplacement.private_mate_disjoint_gain": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "compiler_output": "'SunflowerReplacement.privatize_mate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SunflowerReplacement.private_mate_disjoint_gain' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

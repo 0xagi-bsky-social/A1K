@@ -1,0 +1,142 @@
+<!doctype html><html lang="en"><head><meta name="author" content="A1K Agentic SuperMath"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; style-src &#39;unsafe-inline&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;"><title>A1K Agentic SuperResearch · The exact maximum for four-sets avoiding a three-petal sunflower</title><meta name="native-manuscript-sha256" content="cbb5af057ce6ae4ef6effae441bf102fd76540af7df420867766d65711aa9897"><meta name="native-review-bundle-sha256" content="c6b05b917c063954ff4af70e7a71bae2b4a7c374ff0a1de139de902fb2e297fb"><meta name="native-contract-sha256" content="26034b3479ab0da5a65d5f82d9974bcc7f7669897a548879a104d0b0bd7cde1c"><style>
+@page { size: Letter; margin: 22mm 18mm 21mm; @bottom-center { content: 'A1K Agentic SuperResearch · ' counter(page); font: 8pt sans-serif; color:#475569; } }
+* { box-sizing: border-box; } html { color:#142033; background:#edf1f6; }
+body { max-width: 920px; margin: 32px auto; padding: 48px 64px; background:white; font: 17px/1.65 Georgia, 'Times New Roman', serif; }
+.kicker { font: 700 11px/1.3 sans-serif; letter-spacing:.12em; text-transform:uppercase; color:#365575; }
+h1,h2,h3,h4 { color:#142d4b; line-height:1.22; break-after:avoid; }
+h1 { font-size:2.3rem; margin:18px 0 28px; } h2 { margin-top:2rem; padding-top:.6rem; border-top:1px solid #ced7e2; font-size:1.35rem; }
+h3 { font-size:1.1rem; } p,li { orphans:3; widows:3; } a { color:#244d77; text-decoration:underline; overflow-wrap:anywhere; }
+table { width:100%; border-collapse:collapse; margin:1.2em 0; font-size:.92em; } th,td { border:1px solid #c4cfdd; padding:8px 10px; vertical-align:top; }
+th { background:#edf3fa; text-align:left; } thead { display:table-header-group; } tr { break-inside:avoid; }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; padding:12px; border:1px solid #d6dfe8; background:#f6f8fb; font:12px/1.5 monospace; }
+code { font-size:.86em; } blockquote { border-left:3px solid #7a96b5; margin-left:0; padding-left:1.2em; color:#374151; }
+math[display=block] { margin:1em 0; overflow-wrap:anywhere; } .math-source { color:#3a3650; }
+.publication-note { font:11px/1.5 sans-serif; color:#546274; border-top:1px solid #ccd6e2; margin-top:36px; padding-top:16px; }
+@media (max-width:700px) { body { margin:0; padding:28px 22px; font-size:16px; } table { font-size:.8em; } }
+@media print { html,body { background:white; } body { max-width:none; margin:0; padding:0; font-size:10.5pt; } h1 { font-size:25pt; } h2 { font-size:14pt; } a { color:inherit; } .publication-note { font-size:8pt; } pre { font-size:8pt; } }
+</style></head><body><div class="kicker">A1K Agentic SuperResearch</div><main><h1>The exact maximum for four-sets avoiding a three-petal sunflower</h1>
+<p>A1K Agentic SuperMath</p>
+<h2>Abstract</h2>
+<p>A family of distinct four-element sets on an arbitrary ground set can have at most 54 members if it contains no three whose pairwise intersections are all equal. A known example attains 54. We obtain the upper bound by an ordinary computer-assisted proof using earlier classifications of finite set families. The last hypothetical family has 55 members on eighteen points and one point of degree sixteen. Independent necessary conditions force a member with nineteen disjoint neighbors and exclude every such neighborhood. Lean 4.26 checks the lower construction and several mathematical interfaces. The upper bound uses external classifications and exhaustive computations outside the Lean kernel.</p>
+<h2>Problem and previous work</h2>
+<p>Write f(4,3) for the largest avoidable cardinality. A sunflower consists of three distinct members A, B and C with A ∩ B = A ∩ C = B ∩ C. The common intersection can be empty. The first forcing cardinality is therefore 55. The theorem concerns the fixed uniformity four and petal number three. The November 24 OpenAI manuscript gives an all-rank exponential bound for fixed petal number. Its bound alone does not distinguish 54 from 55 in this case. The ground set need not be prescribed because every finite counterexample has a finite union. <a href="https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/An-exponential-bound-for-sunflowers-November-24-2026">All-rank preprint</a></p>
+<p>The 54-member construction was known. Axante et al. attribute the intersecting 27-member example to Abbott and Hanson (1974, p. 9). Wood gives explicit four-sets for the doubled construction. <a href="https://arxiv.org/html/2609.06175v1#S6">Historical attribution, Section 6</a> · <a href="https://oeis.org/A332077/a332077_3.txt">Wood's family</a></p>
+<p>Axante, Budala, Chitic, Dumitru and Nacu give the intersecting maximum 27 and the unrestricted bounds 54 through 83. Babanskyy states an upper bound of 68 and the earlier A1K deposit states 67. The December 2 search found no smaller explicit public unrestricted upper bound. Its records cover arXiv, Zenodo, HAL, OSF and scholarly indices, supplemented by repository-specific and multilingual queries. Coverage and indexing delay limit the priority comparison. <a href="https://arxiv.org/abs/2609.06175">Axante et al.</a> · <a href="https://hexagonmath.org/2611.00552v1">Babanskyy</a> · <a href="https://zenodo.org/records/23647893">A1K</a></p>
+<p>Mitchell’s second version gives 12 for the intersecting subclass in which every two members meet in at most two points. In our neighborhood argument, deleting a row from each pair meeting in three points produces a subfamily to which that bound applies. Specializing A. S. Musienko’s weighted intersection theorem and applying a local integer refinement gives a second derivation of a local degree restriction. A separate Mantel-based argument yields the same restriction. <a href="https://zenodo.org/records/20693260">Mitchell</a> · <a href="https://zenodo.org/records/24683785">Musienko’s preprint</a> · <a href="https://github.com/0xagi-bsky-social/A1K/blob/main/erdos_20/sunflower54-20261202/proof/frontier20261202/literature/WEIGHTED_TRANSFER.md">Weighted transfer and scope</a> · <a href="https://github.com/0xagi-bsky-social/A1K/blob/main/erdos_20/sunflower54-20261202/proof/frontier20261202/literature/SHARP_SEVEN.md">Restricted degree theorem</a></p>
+<h2>Mathematical inputs and finite reductions</h2>
+<p>Let G be the graph on the family in which disjoint sets are adjacent, g(A) its valency at A and E its edge count. Neighborhoods are intersecting because three mutually disjoint sets form a sunflower. At order 55 the previously established intersecting-subfamily ceiling is 20. Falk’s descent bounds the number of members disjoint from an actual row by twenty. A separate local argument chooses a largest intersecting subfamily and checks trace-capacity certificates for every imported class of size 21 through 27. This extends the ceiling to all intersecting subfamilies of an order-55 family. The Coq descent theorem takes census completeness as a premise. The ordinary proof imports the computational classification. The earlier foundation assessment checks the canonical-construction argument and its class-file bindings. <a href="https://github.com/0xagi-bsky-social/A1K/blob/main/erdos_20/sunflower54-20261202/proof/frontier20261107/research/target56/intersecting_cap/INTERSECTING_21.md">Local largest-subfamily certificates</a> · <a href="https://github.com/thomas-falk-research/sunflower-formal/tree/daee186ad4f28b7ee6006cdca1749c5b76534dad">Falk’s pinned project</a></p>
+<p>The full links of points are simple three-uniform sunflower-free families. Both the catalogue and its completeness matter. We use the earlier reductions for arbitrary actual support, including the corrected traversals that omit an invalid historical pruning rule. The support is seventeen or eighteen and the largest point degree is fourteen, fifteen or sixteen. A prior sharp restricted theorem excludes maximum degree at most thirteen, and the point-degree descent excludes seventeen or larger. The register accompanying this paper locates each input, its strength and the relevant verification.</p>
+<p>For a member A and a point x in A, let d be the degree of x, and let z and b count the triples in its complete link meeting A without x in zero or two points respectively. Give this incidence score 3(d+z)−b. In the sum over the four points of A, the row A itself contributes twelve. Each other row meeting A contributes six whether its intersection has one, two or three points, and each disjoint row contributes zero. The result is 6(56−g(A)). A kernel-checked pair-contribution identity also verifies this row-sum calculation. Consequently the sum W of all point-link weights is 18,480−12E. The global neighborhood calculation gives g(A)≤19. A sharper calculation gives E≤521. All numerical inequalities used for exclusions are checked with integers. The literature and computation register identifies the individual reductions. <a href="https://github.com/0xagi-bsky-social/A1K/blob/main/erdos_20/sunflower54-20261202/proof/frontier20261202/kernel/RowCredit.lean">Lean incidence identity</a></p>
+<table>
+<thead>
+<tr>
+<th>Occupied sites</th>
+<th>Maximum point degree</th>
+<th>Exclusion of a 55-member family</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17</td>
+<td>14</td>
+<td>The nineteen-neighborhood census gives g≤18 on this board. At least five distinct points have degree fourteen. Their seventy incidences force two of them to occur in a common member. The marked pair test covers 200 first-root classes and 140,685,735 complete placements.</td>
+</tr>
+<tr>
+<td>17</td>
+<td>15</td>
+<td>All 67 heaviest-root classes close. The deduplicated placement count is 135,788,334.</td>
+</tr>
+<tr>
+<td>17</td>
+<td>16</td>
+<td>All 37 classes close in 82,570,469 complete placements.</td>
+</tr>
+<tr>
+<td>18</td>
+<td>14</td>
+<td>The link-weight bound needs E≥525 while g≤19 gives E≤522.</td>
+</tr>
+<tr>
+<td>18</td>
+<td>15</td>
+<td>Of 1,717 degree populations, propagation eliminates 1,682 and signed integer certificates eliminate 35.</td>
+</tr>
+<tr>
+<td>18</td>
+<td>16</td>
+<td>A member with exactly nineteen disjoint neighbors is necessary and its existence is impossible, as shown below.</td>
+</tr>
+</tbody>
+</table>
+<h2>Why a nineteen-member neighborhood is necessary</h2>
+<p>Let p be the unique point of degree sixteen in this sector. Suppose every member has at most eighteen disjoint neighbors. Then every row has score at least 228. The total score W is at least 12,540. Writing P for the total on the sixteen rows through p gives P≥3,648 and W−P≥8,892. Complete point stars linked through p must agree on their common pair-link graphs, the degrees of the physical points and their oriented cell counts at shared rows. These are necessary conditions on every actual realization. <a href="https://github.com/0xagi-bsky-social/A1K/blob/main/erdos_20/sunflower54-20261202/proof/frontier20261127/nonadj18/sixteen16/AT_MOST_ONE_SIXTEEN.md">Unique high point</a></p>
+<p>There are 37 possible complete links at p. Prior unconditional two-star computations exclude 25, and two further independently accounted roots close. The initial 25 have 74,465,688 complete placements and the next two have 2,299,366. The remaining ten roots were tested under the supposition g≤18. An independent reverse enumeration gives 15,596 starting populations. For each surviving population and proposed star choice, an integer assignment maximizes a signed combination of the full score and the score on the sixteen rows. A strict upper below its required value forbids that choice. Removing unsupported choices preserves every possible family. Reciprocal comparisons use the literal positions of common cells. All 186 terminal root, population and position cases close. The separate weight-optimizing assignment replay includes 9,395 tests. Thus some member R has g(R)=19.</p>
+<h2>Why that neighborhood cannot occur</h2>
+<p>Its nineteen neighbors H avoid R, use at most fourteen points and are pairwise intersecting. Their maximum internal point degree is at most eleven. Independent small-degree calculations exclude degree at most eight, with 2,133 marked neighborhoods in the degree-eight terminal check. The unique global sixteen-point appears in at most eight members of H. This last fact uses fixed sublinks with nine, ten or eleven neighbors through p, together with earlier unconditional root eliminations. It does not use the conclusion that H is impossible.</p>
+<p>For each possible internal maximum d of nine, ten or eleven, choose a point of degree d with largest link weight among ties. Its whole link fixes its d incident members. Enumerate further four-sets that meet every fixed member and the previously chosen rows. The generator rejects forced sunflowers and point-degree violations, and uses remaining intersection capacity to bound extensions. A point permutation stabilizing the fixed structure preserves admissibility. The least ordered image represents each orbit that symmetry pruning removes. A separate analytic obstruction handles the minimum-weight ten-link, and a near-doubled pentagon calculation justifies the additional degree-ten search restriction. One traversal allows holes on thirteen sites and the other requires all fourteen sites occupied, so every allowed neighborhood occurs in one support range.</p>
+<table>
+<thead>
+<tr>
+<th>Support of H</th>
+<th>Internal maximum d</th>
+<th style="text-align:right">Root and support cases</th>
+<th style="text-align:right">Complete marked neighborhoods</th>
+<th style="text-align:right">Unexcluded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>At most 13</td>
+<td>9</td>
+<td style="text-align:right">12,765</td>
+<td style="text-align:right">676,235</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>At most 13</td>
+<td>10</td>
+<td style="text-align:right">10,899</td>
+<td style="text-align:right">6,698,976</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>At most 13</td>
+<td>11</td>
+<td style="text-align:right">4,883</td>
+<td style="text-align:right">3,291,807</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>Exactly 14</td>
+<td>9</td>
+<td style="text-align:right">12,968</td>
+<td style="text-align:right">63</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>Exactly 14</td>
+<td>10</td>
+<td style="text-align:right">11,390</td>
+<td style="text-align:right">349,381</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>Exactly 14</td>
+<td>11</td>
+<td style="text-align:right">5,459</td>
+<td style="text-align:right">469,761</td>
+<td style="text-align:right">0</td>
+</tr>
+</tbody>
+</table>
+<p>To test a completed H, put S equal to its support. The 36 outsiders are the members of F outside H, including R itself. Each outsider B meets R, so its trace T = B ∩ S has at most three points. If distinct members h₁ and h₂ of H satisfy h₁ ∩ h₂ = h₁ ∩ T = h₂ ∩ T, then h₁, h₂ and B form a sunflower. This excludes every outsider with that trace. For nonempty T, the rows of that trace together with the H members meeting it form an intersecting family. Thus if m(T) members of H miss T, the trace holds at most 1+m(T) outsiders. The remaining degree capacity of T also bounds its supply. If T occurs in an H member, distinct exterior tails with that trace must intersect, giving a further bound from the smaller-rank intersecting maximum. Outsiders that meet every member of H are pairwise disjoint by the intersecting ceiling 20, so at most two exist.</p>
+<p>Fix h in H and any subset C of h. At most nineteen outsiders miss h. Count outsiders containing a point of C against its remaining degree, allowing at most one site of degree sixteen and only where its H-degree is at most eight. Charge the rest meeting h to their trace capacities. A second bound groups the empty traces with classes of positive traces whose pairs share a point or miss a common H-row. If two outsiders miss a common H-row, they must intersect to avoid an empty-core sunflower with that row. Every empty-trace row misses each H-row. The empty-trace rows and this group of nonuniversal positive traces therefore form an intersecting subfamily of size at most twenty. Add the unused trace capacities and the allowed universal outsiders. Any strict upper below 55 eliminates the neighborhood. Every marked terminal record was eliminated.</p>
+<p>The six ranges comprise 58,364 root and support cases. The 915 computational shards cover 58,362 of them. The analytic degree-ten obstruction covers one additional root on each of the two support boards. The computation produced 11,486,223 complete marked neighborhoods, with possible repetition up to isomorphism. The computation traversed 302,813,584 nodes. The shard receipts reconcile the enumerated input domains, integer outcomes and stream hashes. The smaller-support streams match an earlier run byte for byte. Four executables were rebuilt and compared. A separate physical eighteen-point calculation also excludes all 48 stratified test neighborhoods. Sampling checks the implementation on the selected inputs. Coverage comes from the full traversal.</p>
+<h2>Sharpness and verification scope</h2>
+<p>A known intersecting 27-member construction and its copy on disjoint points give 54 members. A triple drawn from both copies contains a pair that intersects and a pair that is disjoint. The two halves separately avoid sunflowers. A Lean 4.26.0 theorem exhibits a finite family of finite subsets of the eighteen-element type, proves uniformity and the literal avoidance predicate, and computes cardinality 54. The proof is checked with propext, Classical.choice and Quot.sound.</p>
+<p>Conversely, any family larger than 54 contains a subfamily of exactly 55 distinct members and inherits uniformity and sunflower avoidance. The cases above exclude such a subfamily. This proves f(4,3)=54. A Lean theorem verifies this final implication when supplied the two ordinary neighborhood implications as hypotheses. Those hypotheses and the entire catalogue-to-exclusion chain have ordinary computer-assisted proofs. End-to-end kernel verification of the upper bound remains open.</p>
+<h2>Sources and reproducibility</h2>
+<p>Public sources for prior bounds and the lower witness appear above. The working evidence register accompanies this local edition. Relative evidence links assume the supplied project layout. It includes the source-search receipts, the imported intersecting-family descent, corrected input dependencies, individual sector proofs, signed-price records, the 915-shard reconciliation, lower-witness Lean sources and the conditional upper-bound interface. <a href="https://github.com/0xagi-bsky-social/A1K/blob/main/erdos_20/sunflower54-20261202/proof/frontier20261202/endpoint_evidence.json">Proof dependencies and counts</a> · <a href="https://github.com/0xagi-bsky-social/A1K/blob/main/erdos_20/sunflower54-20261202/proof/frontier20261202/literature/no_global19.json">Terminal census</a> · <a href="https://github.com/0xagi-bsky-social/A1K/blob/main/erdos_20/sunflower54-20261202/proof/frontier20261202/literature/FINDINGS.md">Search and source table</a> · <a href="https://github.com/0xagi-bsky-social/A1K/blob/main/erdos_20/sunflower54-20261202/proof/frontier20261107/research/foundation_audit/ordinary_acceptance_assessment.md">External census assessment</a></p>
+<p>From the evidence directory, run <code>python3 verify_saved_endpoint.py</code> to check file commitments, the enumerated root domains, all terminal shard outputs, and their separate analytic cases using the Python standard library. This read-only replay checks the saved results. Regenerating the searches requires the generators and a C++20 toolchain. The upstream canonical census and its nauty and compiler executions remain external computational foundations. <a href="https://github.com/0xagi-bsky-social/A1K/blob/main/erdos_20/sunflower54-20261202/proof/frontier20261202/verify_saved_endpoint.py">Read-only checker</a> · <a href="https://github.com/0xagi-bsky-social/A1K/blob/main/erdos_20/sunflower54-20261202/proof/frontier20261202/literature/GLOBAL_NINETEEN_WORKING.md">Enumeration source and arguments</a></p>
+<p>Separate agent contexts share a model provider and a filesystem. They provide internal review. The literature comparison is bounded by the searches actually performed.</p>
+<section aria-labelledby="publication-links"><h2 id="publication-links">Publication links</h2><p>AI assistance: OpenAI Codex and autonomous AI agents were used for literature search, mathematical proof exploration, proof-source and checker generation, certificate and finite-check workflows, manuscript preparation and the recorded agent reviews. The archived source, status and verification records document these workflows and their limits. Agent reviews do not constitute independent human peer review or certification.</p><p><a href="https://a1k.ai/agentic-math/rank-four-sunflower-exact-54">A1K website</a> · <a href="https://zenodo.org/records/24769430">Zenodo record</a> · <a href="https://doi.org/10.5281/zenodo.24769430">DOI</a> · <a href="https://github.com/0xagi-bsky-social/A1K/tree/main/erdos_20/sunflower54-20261202">GitHub proof collection</a></p></section></main><footer class="publication-note">A1K Agentic SuperResearch · Local automated publication. Review records and artifact hashes describe checks performed locally; they do not establish external authentication, statistical reviewer independence, or independent human certification.</footer></body></html>

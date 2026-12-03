@@ -1,0 +1,9 @@
+/home/user/Documents/Codex/2026-10-09/https-github-com-openai-math-blob/work/frontier20261127/support26/corner_support.py:136: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  s=linprog(b.astype(float),A_ub=-M.T,b_ub=-obj,bounds=[(-30,30)]*eq+[(0,30)]*(len(b)-eq),
+corner_55_16_8_0_19_s53 all row shapes 335154 physical star and low-row columns 40958 positive residual maxima 845 1 support upper 1916785577 / 100000000 floor 19
+corner_55_15_8_0_19_s53 all row shapes 233325 physical star and low-row columns 33080 positive residual maxima 744 1 support upper 1912085671 / 100000000 floor 19
+corner_55_17_8_0_19_s54 all row shapes 116124 physical star and low-row columns 34124 positive residual maxima 78 0 support upper 1880156542 / 100000000 floor 18
+corner_56_14_9_0_18_s53 all row shapes 35526 physical star and low-row columns 5460 positive residual maxima 0 1 support upper 1806689944 / 100000000 floor 18
+corner_56_15_9_0_18_s53 all row shapes 106232 physical star and low-row columns 19751 positive residual maxima 208 1 support upper 1839114596 / 100000000 floor 18
+corner_56_16_9_0_18_s53 all row shapes 162764 physical star and low-row columns 28939 positive residual maxima 0 6 support upper 1843854061 / 100000000 floor 18
+corner_56_17_9_0_18_s54 all row shapes 50873 physical star and low-row columns 22307 positive residual maxima 0 1 support upper 1822994292 / 100000000 floor 18

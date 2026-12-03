@@ -1,0 +1,11 @@
+# The 132 surviving flagged support-28 systems
+
+Suppose a family of at least 55 four-sets contains $T\cup\{u\}$ and $T\cup\{v\}$, where (|T|=3) and (u,v) have global degree one. For any two points $p,q\in T$, the two shared rows contribute the edges (cu,cv) to their common link graph, where $c$ is the third point of $T$. In the marked cases used here these edges form a connected three-vertex path.
+
+For each placement of the two full point links, enumerate the path components with this shape. Designate both endpoints of one component as (u,v). Discard the designation if either endpoint is present in a row of either exclusive star. Every outside row then has named trace disjoint from those two endpoints. The membership of other outside sites remains unrestricted.
+
+Physical types are numbered in the workspace's rank-three catalogue. The additional tested pairs consist of the nine combinations of degree-16 types 0, 1, 2 with degree-15 types 0, 4, 10, the two combinations of degree-16 types 0, 1 with degree-14 type 1, and eight degree-15 pairs recorded in [domains_low.py](domains_low.py). The presence of a degree-16 root implies that every site has degree at most 16 by the established high-degree theorem. The purely degree-15 branches allow any external point to have degree 20.
+
+The chart and certificate replays account for all 28 surviving marked roles, 396,432 relative placements, and 63,913 integer covers. The sets of physical types attached to a transport summary are reconstructed from the complete flagged center data. Each system is tested for every possible assignment of those physical types. After the previous degree-16 pair exclusion, each remaining assignment contains at least one of the additional excluded pairs. All 132 open systems of the supplied 1,724-system transport catalogue are covered. The result depends on the upstream reduction to that catalogue and its separately replayed 1,592 strict inequalities.
+
+The [summary](systems_132.log) and [row-by-row assignments](systems_132.jsonl) preserve the join. [The checker](check_private.py) proves coverage of possible central overlap placements from their labeled multiplicities and verifies the integer costs via the independent C++ trace projection. The exposed result is an ordinary finite computer-assisted exclusion.

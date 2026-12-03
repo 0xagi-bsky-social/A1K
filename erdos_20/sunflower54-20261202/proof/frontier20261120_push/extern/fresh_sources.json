@@ -1,0 +1,938 @@
+{
+ "datacite67": {
+  "url": "https://api.datacite.org/dois/10.5281/zenodo.23647893",
+  "utc": "2026-11-20T13:55:28.095276+00:00",
+  "status": 200,
+  "sha256": "6bd696f29250791b3714d0c00266e7449f279283b01f0429836f8d002b21929a",
+  "entries": [
+   [
+    "10.5281/zenodo.23647893",
+    "An upper bound for four-uniform three-sunflower-free families",
+    [
+     {
+      "description": "This research report by A1K Agentic SuperMath presents an ordinary computer-assisted proof that every finite simple four-uniform family with no three-sunflower has at most 67 members. The common core may be empty. With M(4, 3) denoting the maximum number of members, the result is 54 ≤ M(4, 3) ≤ 67; the known lower bound 54 is unchanged. Equivalently, every such family with at least 68 members contains a three-sunflower.\n\nThe argument excludes every possible maximum point degree. Its new low-degree ingredient proves that every sunflower-free family of fifteen triples has a member disjoint from at least seven others. The proof combines arbitrary-support reductions, structural arguments, exact integer certificates, acyclic coverage records, deletion-cover checks and graph-fibre reconstructions.\n\nThe result imports the established intersecting bound H27, Jin’s graph theorem and specified prior structural results. The complete historical H27 computation has not been replayed locally. Lean sources and audit receipts support the component results identified in the companion; the full upper-67 theorem is not an end-to-end Lean formalization. The general Erdős–Rado sunflower conjecture remains outside the claim.\n\nAI assistance: OpenAI Codex and autonomous AI agents were used for literature search, mathematical proof exploration, proof-source and checker generation, certificate and finite-check workflows, manuscript preparation and the recorded agent reviews. The archived source, status and verification records document these workflows and their limits. Agent reviews do not constitute independent human peer review or certification.\n\nThe main PDF adds a bibliographic cover to the unchanged original manuscript. The original PDF, HTML and Markdown are also supplied, together with a frozen GitHub repository snapshot containing the accompanying proof sources, mathematical certificates, verification scripts, evidence, status records and indexes. The README and SHA-256 manifest identify the archived files and source revision. Historical drafts and negative controls retain their recorded status. Third-party sources without established redistribution permission remain external references with pinned identifiers and hashes.\n\nThis work is published by A1K. Repository: https://github.com/0xagi-bsky-social/A1K. Archived source revision: 424f6716ea580863011739517503ebea61fd7e40. Copyright © 2026 A1K. A1K contributions retain the repository’s Apache-2.0 license; third-party components retain their own licenses, notices and attribution.",
+      "descriptionType": "Abstract"
+     }
+    ]
+   ]
+  ]
+ },
+ "mitchell": {
+  "url": "https://zenodo.org/api/records/20693260",
+  "utc": "2026-11-20T13:55:28.098184+00:00",
+  "status": 200,
+  "sha256": "d23ca071e1d024478fa611b9758d05dcfc71cba847298a6821b58311315b24f2",
+  "title": "Three-sunflower-free set systems with bounded pairwise intersections",
+  "description": "<p><strong>Version 2 (June 2026):</strong> the t=1 extremal classification is now fully kernel-verified in Lean 4 (companion release paper-v2, doi:10.5281/zenodo.20693191), and a structural reduction at t=2 is added. The t=1 value and t=2 bracket are unchanged from version 1.</p><p class=\"p1\"><span class=\"s1\">Paper and deterministic verification artifacts for the extremal function M(l,t): the largest 3-sunflower-free family of l-element sets with pairwise </span><span class=\"s1\">intersections of size at most t. Exact determination M(l,1) = 2l+2 with extremal classification; M(l,2) = Theta(l^2) with upper bound 3l^2-l+2 via </span><span class=\"s1\">a counting argument and lower bound via doubled pencil families of orthogoval projective planes (CIJSSS, arXiv:2210.11961); certified small exact </span><span class=\"s1\">values. The archive contains the paper (PDF + TeX source), the deterministic checker scripts (.mjs, Node.js, dependency-free) with their JSON output </span><span class=\"s1\">certificates, and pointers to the Lean 4 formalization (kernel-verified structural spine; SAT/LRAT and explicit-witness lanes via native finite </span><span class=\"s1\">reduction) at https://github.com/SproutSeeds/sunflower-lean, release paper-v1, archived at doi:10.5281/zenodo.20670535 (see FORMAL_RESULTS_M3.md </span><span class=\"s1\">there for the paper-to-Lean mapping). </span></p>",
+  "files": [
+   [
+    "three_sunflower_free_set_systems.pdf",
+    "https://zenodo.org/api/records/20693260/files/three_sunflower_free_set_systems.pdf/content"
+   ],
+   [
+    "verification_artifacts.zip",
+    "https://zenodo.org/api/records/20693260/files/verification_artifacts.zip/content"
+   ]
+  ],
+  "versions": null,
+  "latest": "https://zenodo.org/api/records/20693260/versions/latest"
+ },
+ "zenodo67": {
+  "url": "https://zenodo.org/api/records/23647893",
+  "utc": "2026-11-20T13:55:28.100429+00:00",
+  "status": 200,
+  "sha256": "e2a0e7e29af7054e0a9d1d56e89c46d3b4fcbb3df3aa054778fc2c9319b63a62",
+  "title": "An upper bound for four-uniform three-sunflower-free families",
+  "description": "<p>This research report by A1K Agentic SuperMath presents an ordinary computer-assisted proof that every finite simple four-uniform family with no three-sunflower has at most 67 members. The common core may be empty. With M(4, 3) denoting the maximum number of members, the result is 54 &le; M(4, 3) &le; 67; the known lower bound 54 is unchanged. Equivalently, every such family with at least 68 members contains a three-sunflower.</p>\n<p>The argument excludes every possible maximum point degree. Its new low-degree ingredient proves that every sunflower-free family of fifteen triples has a member disjoint from at least seven others. The proof combines arbitrary-support reductions, structural arguments, exact integer certificates, acyclic coverage records, deletion-cover checks and graph-fibre reconstructions.</p>\n<p>The result imports the established intersecting bound H27, Jin&rsquo;s graph theorem and specified prior structural results. The complete historical H27 computation has not been replayed locally. Lean sources and audit receipts support the component results identified in the companion; the full upper-67 theorem is not an end-to-end Lean formalization. The general Erdős&ndash;Rado sunflower conjecture remains outside the claim.</p>\n<p><strong>AI assistance:</strong> OpenAI Codex and autonomous AI agents were used for literature search, mathematical proof exploration, proof-source and checker generation, certificate and finite-check workflows, manuscript preparation and the recorded agent reviews. The archived source, status and verification records document these workflows and their limits. Agent reviews do not constitute independent human peer review or certification.</p>\n<p>The main PDF adds a bibliographic cover to the unchanged original manuscript. The original PDF, HTML and Markdown are also supplied, together with a frozen GitHub repository snapshot containing the accompanying proof sources, mathematical certificates, verification scripts, evidence, status records and indexes. The README and SHA-256 manifest identify the archived files and source revision. Historical drafts and negative controls retain their recorded status. Third-party sources without established redistribution permission remain external references with pinned identifiers and hashes.</p>\n<p>This work is published by <a href=\"https://a1k.ai\">A1K</a>. Repository: <a href=\"https://github.com/0xagi-bsky-social/A1K\">https://github.com/0xagi-bsky-social/A1K</a>. Archived source revision: <a href=\"https://github.com/0xagi-bsky-social/A1K/commit/424f6716ea580863011739517503ebea61fd7e40\">424f6716ea580863011739517503ebea61fd7e40</a>. Copyright &copy; 2026 A1K. A1K contributions retain the repository&rsquo;s Apache-2.0 license; third-party components retain their own licenses, notices and attribution.</p>",
+  "files": [
+   [
+    "NOTICE",
+    "https://zenodo.org/api/records/23647893/files/NOTICE/content"
+   ],
+   [
+    "An-upper-bound-for-four-uniform-three-sunflower-free-families-original.html",
+    "https://zenodo.org/api/records/23647893/files/An-upper-bound-for-four-uniform-three-sunflower-free-families-original.html/content"
+   ],
+   [
+    "01_sunflower67_report.pdf",
+    "https://zenodo.org/api/records/23647893/files/01_sunflower67_report.pdf/content"
+   ],
+   [
+    "LICENSE-Apache-2.0.txt",
+    "https://zenodo.org/api/records/23647893/files/LICENSE-Apache-2.0.txt/content"
+   ],
+   [
+    "An-upper-bound-for-four-uniform-three-sunflower-free-families-original.md",
+    "https://zenodo.org/api/records/23647893/files/An-upper-bound-for-four-uniform-three-sunflower-free-families-original.md/content"
+   ],
+   [
+    "A1K-sunflower67-complete-repository-424f6716.zip",
+    "https://zenodo.org/api/records/23647893/files/A1K-sunflower67-complete-repository-424f6716.zip/content"
+   ],
+   [
+    "README-DEPOSIT.md",
+    "https://zenodo.org/api/records/23647893/files/README-DEPOSIT.md/content"
+   ],
+   [
+    "An-upper-bound-for-four-uniform-three-sunflower-free-families-original.pdf",
+    "https://zenodo.org/api/records/23647893/files/An-upper-bound-for-four-uniform-three-sunflower-free-families-original.pdf/content"
+   ],
+   [
+    "SHA256SUMS",
+    "https://zenodo.org/api/records/23647893/files/SHA256SUMS/content"
+   ],
+   [
+    "THIRD_PARTY_NOTICES.md",
+    "https://zenodo.org/api/records/23647893/files/THIRD_PARTY_NOTICES.md/content"
+   ],
+   [
+    "repository-file-manifest.csv",
+    "https://zenodo.org/api/records/23647893/files/repository-file-manifest.csv/content"
+   ],
+   [
+    "source-package-manifest.json",
+    "https://zenodo.org/api/records/23647893/files/source-package-manifest.json/content"
+   ]
+  ],
+  "versions": null,
+  "latest": "https://zenodo.org/api/records/23647893/versions/latest"
+ },
+ "arxiv": {
+  "url": "https://export.arxiv.org/api/query?search_query=ti%3Asunflower+AND+cat%3Amath.CO&sortBy=submittedDate&sortOrder=descending&max_results=50",
+  "utc": "2026-11-20T13:55:28.102204+00:00",
+  "status": 200,
+  "sha256": "e90894a57548f8566e9a964e39a94f899d6adf7daea66d69ca19e9a623fab8b0",
+  "entries": [
+   [
+    "http://arxiv.org/abs/2611.23109v1",
+    "Derandomized Sunflowers and Radical Lower Bounds"
+   ],
+   [
+    "http://arxiv.org/abs/2611.13495v1",
+    "The Largest Ground Set for Sunflower-Free Systems"
+   ],
+   [
+    "http://arxiv.org/abs/2610.26686v1",
+    "Proof of the Erdős-Szemerédi sunflower conjecture"
+   ],
+   [
+    "http://arxiv.org/abs/2609.33512v1",
+    "Sunflowers of Reed--Solomon Codes"
+   ],
+   [
+    "http://arxiv.org/abs/2609.06175v1",
+    "Sunflower-Free Uniform Families: Recursive Constructions and Explicit Bounds"
+   ],
+   [
+    "http://arxiv.org/abs/2609.18995v1",
+    "Bounded VC-dimension implies the Erdős--Rado sunflower conjecture"
+   ],
+   [
+    "http://arxiv.org/abs/2606.30593v1",
+    "A Polynomial Improvement of Naslund--Sawin Bound for Sunflower-Free Families Using Triangular Tensors"
+   ],
+   [
+    "http://arxiv.org/abs/2606.13656v1",
+    "On the sunflower property and the galah property"
+   ],
+   [
+    "http://arxiv.org/abs/2606.02667v2",
+    "Erdős Rado Sunflower Theorem for Shifted Families"
+   ],
+   [
+    "http://arxiv.org/abs/2605.12232v2",
+    "On set-like sunflower-free families of subspaces over finite fields"
+   ],
+   [
+    "http://arxiv.org/abs/2604.21855v2",
+    "Counting sunflowers with restricted matching number"
+   ],
+   [
+    "http://arxiv.org/abs/2604.19183v2",
+    "Counting sunflowers in hypergraphs with bounded matching number and Erdős Matching Conjecture in the $(t,k)$-norm"
+   ],
+   [
+    "http://arxiv.org/abs/2602.04610v2",
+    "Structured sunflowers and canonical Ramsey properties"
+   ],
+   [
+    "http://arxiv.org/abs/2512.20055v1",
+    "Harmonic LCM patterns and sunflower-free capacity"
+   ],
+   [
+    "http://arxiv.org/abs/2511.17142v1",
+    "Exact results and the structure of extremal families for the Duke--Erdős forbidden sunflower problem"
+   ],
+   [
+    "http://arxiv.org/abs/2510.19037v2",
+    "Sunflower Bound with a Sub-Logarithmic Base"
+   ],
+   [
+    "http://arxiv.org/abs/2509.16355v1",
+    "The Sunflower-Free Process"
+   ],
+   [
+    "http://arxiv.org/abs/2509.14790v1",
+    "The Story of Sunflowers"
+   ],
+   [
+    "http://arxiv.org/abs/2507.20381v1",
+    "Structured Sunflowers"
+   ],
+   [
+    "http://arxiv.org/abs/2506.17628v1",
+    "The characteristic polynomial of sunflowers"
+   ],
+   [
+    "http://arxiv.org/abs/2505.03671v2",
+    "The Erdős-Rado Sunflower Problem for Vector Spaces"
+   ],
+   [
+    "http://arxiv.org/abs/2504.15264v2",
+    "Sunflowers and Ramsey problems for restricted intersections"
+   ],
+   [
+    "http://arxiv.org/abs/2410.06156v3",
+    "Linear dependencies, polynomial factors in the Duke--Erd\\H os forbidden sunflower problem"
+   ],
+   [
+    "http://arxiv.org/abs/2408.04165v2",
+    "Sunflowers in set systems with small VC-dimension"
+   ],
+   [
+    "http://arxiv.org/abs/2406.18437v2",
+    "Towards odd-sunflowers: temperate families and lightnings"
+   ],
+   [
+    "http://arxiv.org/abs/2311.12705v1",
+    "Computability of Countable Sunflowers"
+   ],
+   [
+    "http://arxiv.org/abs/2310.16701v2",
+    "Odd-Sunflowers"
+   ],
+   [
+    "http://arxiv.org/abs/2310.15527v1",
+    "Algebraic Sunflowers"
+   ],
+   [
+    "http://arxiv.org/abs/2308.07101v1",
+    "Small sunflowers and the structure of slice rank decompositions"
+   ],
+   [
+    "http://arxiv.org/abs/2307.01374v2",
+    "On Restricted Intersections and the Sunflower Problem"
+   ],
+   [
+    "http://arxiv.org/abs/2301.04219v2",
+    "Extensions of a Family for Sunflowers"
+   ],
+   [
+    "http://arxiv.org/abs/2212.13609v3",
+    "The Sunflower Conjecture Proven"
+   ],
+   [
+    "http://arxiv.org/abs/2202.13198v5",
+    "Calculating eigenvectors in max-algebra by mutation-sunflower method"
+   ],
+   [
+    "http://arxiv.org/abs/2110.11319v2",
+    "Turán numbers of sunflowers"
+   ],
+   [
+    "http://arxiv.org/abs/2103.10497v2",
+    "Sunflowers in set systems of bounded dimension"
+   ],
+   [
+    "http://arxiv.org/abs/2010.05992v1",
+    "Near-sunflowers and focal families"
+   ],
+   [
+    "http://arxiv.org/abs/2009.09327v2",
+    "Note on Sunflowers"
+   ],
+   [
+    "http://arxiv.org/abs/2008.06372v2",
+    "On the sunflower bound for $k$-spaces, pairwise intersecting in a point"
+   ],
+   [
+    "http://arxiv.org/abs/1909.04774v2",
+    "Coding for Sunflowers"
+   ],
+   [
+    "http://arxiv.org/abs/1908.08483v3",
+    "Improved bounds for the sunflower lemma"
+   ],
+   [
+    "http://arxiv.org/abs/1903.00580v2",
+    "From DNF compression to sunflower theorems via regularity"
+   ],
+   [
+    "http://arxiv.org/abs/1810.03741v2",
+    "Sunflowers of Convex Open Sets"
+   ],
+   [
+    "http://arxiv.org/abs/1809.10318v3",
+    "Improved Bound on Sets Including No Sunflower with Three Petals"
+   ],
+   [
+    "http://arxiv.org/abs/1804.10050v2",
+    "About sunflowers"
+   ],
+   [
+    "http://arxiv.org/abs/1702.02831v2",
+    "A new upper bound for the size of a sunflower-free family"
+   ],
+   [
+    "http://arxiv.org/abs/1606.09575v1",
+    "Upper bounds for sunflower-free sets"
+   ],
+   [
+    "http://arxiv.org/abs/1601.04897v1",
+    "Sunflowers and $L$-intersecting families"
+   ],
+   [
+    "http://arxiv.org/abs/1512.00525v2",
+    "Multicolor Sunflowers"
+   ],
+   [
+    "http://arxiv.org/abs/1505.05170v1",
+    "A sunflower anti-Ramsey theorem and its applications"
+   ],
+   [
+    "http://arxiv.org/abs/1411.4692v1",
+    "Sunflowers and Testing Triangle-Freeness of Functions"
+   ]
+  ]
+ },
+ "datacite": {
+  "url": "https://api.datacite.org/dois?query=titles.title%3A%28sunflower+AND+%28uniform+OR+extremal+OR+intersections%29%29&sort=-created&page%5Bsize%5D=100",
+  "utc": "2026-11-20T13:55:28.105650+00:00",
+  "status": 200,
+  "sha256": "5b94e0869d3f9fc350aafcb8c975105868928f66538918e9f04d6f0b41489eb4",
+  "entries": [
+   [
+    "10.5281/zenodo.23647893",
+    "An upper bound for four-uniform three-sunflower-free families",
+    ""
+   ],
+   [
+    "10.5281/zenodo.23647892",
+    "An upper bound for four-uniform three-sunflower-free families",
+    ""
+   ],
+   [
+    "10.48550/arxiv.2609.06175",
+    "Sunflower-Free Uniform Families: Recursive Constructions and Explicit Bounds",
+    ""
+   ],
+   [
+    "10.5281/zenodo.20693260",
+    "Three-sunflower-free set systems with bounded pairwise intersections",
+    ""
+   ],
+   [
+    "10.5281/zenodo.20670576",
+    "Three-sunflower-free set systems with bounded pairwise intersections",
+    ""
+   ],
+   [
+    "10.5281/zenodo.20670577",
+    "Three-sunflower-free set systems with bounded pairwise intersections — paper and certified computational artifacts",
+    ""
+   ],
+   [
+    "10.5281/zenodo.20670535",
+    "SproutSeeds/sunflower-lean: paper-v1 — companion to \"Three-sunflower-free set systems with bounded pairwise intersections\"",
+    ""
+   ],
+   [
+    "10.48550/arxiv.2511.17142",
+    "Exact results and the structure of extremal families for the Duke--Erdős forbidden sunflower problem",
+    ""
+   ],
+   [
+    "10.48550/arxiv.2307.01374",
+    "On Restricted Intersections and the Sunflower Problem",
+    ""
+   ]
+  ]
+ },
+ "falk": {
+  "url": "https://api.github.com/repos/thomas-falk-research/sunflower-formal/commits?per_page=1",
+  "utc": "2026-11-20T13:55:29.178037+00:00",
+  "status": 200,
+  "sha256": "5baa957bfded66706d9619012418719b35986c199b2ec644c8f75cc95ef6b337",
+  "head": [
+   "daee186ad4f28b7ee6006cdca1749c5b76534dad",
+   "2026-11-02T05:34:55Z",
+   "Merge pull request #27 from thomas-falk-research/claude/adoring-hypatia-wj43ts\n\nAdd the Zenodo concept DOI to CITATION.cff and a DOI badge to the README"
+  ]
+ },
+ "axioms": {
+  "url": "https://api.github.com/repos/bogdan27182/sunflower-paper/commits?per_page=1",
+  "utc": "2026-11-20T13:55:29.307393+00:00",
+  "status": 200,
+  "sha256": "ce27576b3cb099d0ab70334c14d3335d05471b06fccd4586a482e0e58cd0e82b",
+  "head": [
+   "d4d5723267c662291efdadfa6e7061d919e76fa9",
+   "2026-09-05T08:11:54Z",
+   "computational artifacts and Lean proofs for sunflower bounds"
+  ]
+ },
+ "babanskyy": {
+  "url": "https://api.github.com/repos/aconsciousfractal/Four-Uniform-Three-Sunflower-Bound/commits?per_page=1",
+  "utc": "2026-11-20T13:55:29.459233+00:00",
+  "status": 200,
+  "sha256": "64b9d5cf70c65740a0b737db3561c6eb1aefb68ce1642f3604d82883c1b54116",
+  "head": [
+   "90c03c79bcf44eb8f61dff1b86091b822cc4cd3c",
+   "2026-10-08T23:25:44Z",
+   "Add bound-68 manuscript and verified computational companion"
+  ]
+ },
+ "openalex": {
+  "url": "https://api.openalex.org/works?filter=title.search%3Asunflower%2Cfrom_publication_date%3A2026-01-01&search=sunflower-free+families&per_page=60",
+  "utc": "2026-11-20T13:55:29.670660+00:00",
+  "status": 200,
+  "sha256": "13adfe582d3b9c20a92407f2b3699d1202b713d9e37074711b37267ac53d9b9c",
+  "entries": [
+   [
+    "https://openalex.org/W7161058084",
+    "On set-like sunflower-free families of subspaces over finite fields"
+   ],
+   [
+    "https://openalex.org/W7223566980",
+    "An upper bound for four-uniform three-sunflower-free families"
+   ],
+   [
+    "https://openalex.org/W7124300928",
+    "Frequency Flow Theory: An Exploratory Entropy Framework for Sunflower-Free Families"
+   ],
+   [
+    "https://openalex.org/W7166711211",
+    "A Polynomial Improvement of Naslund--Sawin Bound for Sunflower-Free Families Using Triangular Tensors"
+   ],
+   [
+    "https://openalex.org/W7124161646",
+    "Exact Values and a Conjectured Formula for Maximum Sunflower-Free Families"
+   ],
+   [
+    "https://openalex.org/W7212068068",
+    "Sunflower-Free Uniform Families: Recursive Constructions and Explicit Bounds"
+   ],
+   [
+    "https://openalex.org/W7164587029",
+    "Three-sunflower-free set systems with bounded pairwise intersections"
+   ],
+   [
+    "https://openalex.org/W7225042758",
+    "Sunflower-Formal: a machine-checked Coq account of the Erdős–Rado sunflower problem"
+   ],
+   [
+    "https://openalex.org/W7164546795",
+    "SproutSeeds/sunflower-lean: paper-v2"
+   ],
+   [
+    "https://openalex.org/W7163346497",
+    "Erdős Rado Sunflower Theorem for Shifted Families"
+   ],
+   [
+    "https://openalex.org/W7167613368",
+    "The AASC–Combinatorics Sunflower Endpoint Bridge"
+   ],
+   [
+    "https://openalex.org/W7214778990",
+    "Sunflowers of Reed--Solomon Codes"
+   ],
+   [
+    "https://openalex.org/W7221145669",
+    "Screening of sunflower genotypes against sunflower leaf curl disease under field conditions"
+   ],
+   [
+    "https://openalex.org/W7202156070",
+    "Sunflowers and Ramsey Problems for Restricted Intersections"
+   ],
+   [
+    "https://openalex.org/W7223013679",
+    "Proof of the Erdős-Szemerédi sunflower conjecture"
+   ],
+   [
+    "https://openalex.org/W7155527902",
+    "Counting sunflowers with restricted matching number"
+   ],
+   [
+    "https://openalex.org/W7128016200",
+    "Structured sunflowers and canonical Ramsey properties"
+   ],
+   [
+    "https://openalex.org/W7155603262",
+    "PHYTOCHEMICAL AND PHYSICOCHEMICAL ANALYSIS OF SUNFLOWER OIL"
+   ],
+   [
+    "https://openalex.org/W7134868251",
+    "Sunflower Cut Flower Production in Utah"
+   ],
+   [
+    "https://openalex.org/W7134164926",
+    "Small sunflowers and the structure of slice rank decompositions"
+   ],
+   [
+    "https://openalex.org/W7221772802",
+    "Transmission of viruses associated with sunflower in South Africa"
+   ],
+   [
+    "https://openalex.org/W4414037676",
+    "Spectroscopic response of carotenoids in chromoplasts in sunflower inflorescence"
+   ],
+   [
+    "https://openalex.org/W7229069994",
+    "Sunflower syndrome associated with a SYNGAP1 variant: A clinical vignette"
+   ],
+   [
+    "https://openalex.org/W7128623456",
+    "(Paper014)The Boolean Lock Classical Sunflower Conjecture via Coprimality on the Boolean Lattice"
+   ],
+   [
+    "https://openalex.org/W7171417093",
+    "Sunflower-Derived Pectin Oligogalacturonides Promote Defecation in Mice"
+   ],
+   [
+    "https://openalex.org/W7213020700",
+    "Linear dependencies, polynomial factors in the Duke–Erdős forbidden sunflower problem"
+   ],
+   [
+    "https://openalex.org/W7220649488",
+    "Survey and symptomatology of sunflower leaf curl disease in northern Karnataka"
+   ],
+   [
+    "https://openalex.org/W7127934136",
+    "Integrated weed management in rabi sunflower (Helianthus annuus L.)"
+   ],
+   [
+    "https://openalex.org/W7204883441",
+    "Purdue HortCalculator: A Financial Tool for Sunflower Cut Flower Growers"
+   ],
+   [
+    "https://openalex.org/W7225561924",
+    "SDS_PAGE Analysis for Protein Characterization in Sunflower Helianthus annuus L."
+   ],
+   [
+    "https://openalex.org/W7213972352",
+    "Biobased Sunflower Stalk Matrix for Lipase Stabilization via Physical Adsorption"
+   ],
+   [
+    "https://openalex.org/W7165655522",
+    "Investigation of Sunflower Lignin for Sustainable Corrosion Inhibition of Aluminium in Hydrochloric Acid"
+   ],
+   [
+    "https://openalex.org/W7202171682",
+    "Stability of Phytochemicals in Pumpkin Seeds and Sunflower Seeds Using Ethanol Extraction"
+   ],
+   [
+    "https://openalex.org/W7212247409",
+    "Gut dysbiosis induced by sunflower oil-based sucrose-free high-fat diet leads to steatohepatitis"
+   ],
+   [
+    "https://openalex.org/W7151385252",
+    "Efficacy of integrated weed management practices in rabi sunflower (Helianthus annuus. L)"
+   ],
+   [
+    "https://openalex.org/W7154024864",
+    "Genome-wide bioinformatics analysis of the MATE gene family for abiotic stress tolerance in sunflower (Helianthus annuus L.)"
+   ],
+   [
+    "https://openalex.org/W7163741396",
+    "Digestibility and microbiota modulation by nuts and sunflower seeds in cystic fibrosis: an in vitro approach"
+   ],
+   [
+    "https://openalex.org/W7225297907",
+    "Unlocking the role of melatonin to alleviate nickel phytotoxicity in sunflower (Helianthus annuus L.)"
+   ],
+   [
+    "https://openalex.org/W7214057810",
+    "Nanobiofertilizers as a sustainable strategy to alleviate environmental stresses in sunflower (Helianthus annuus L.)"
+   ],
+   [
+    "https://openalex.org/W7171693202",
+    "Functional diversity of sunflower DGAT1 and DGAT2 enzymes underlying seed triacylglycerol biosynthesis"
+   ],
+   [
+    "https://openalex.org/W7220841875",
+    "Pan-genome analysis of the sunflower LOX gene family: evolution, expression, and salt stress-responsive candidate genes"
+   ],
+   [
+    "https://openalex.org/W7133220608",
+    "Physicochemical Quality Assessment of Commercial Sunflower Oil Brands Sold in the Lahan Market, Nepal"
+   ],
+   [
+    "https://openalex.org/W7133350043",
+    "Incidence and Distribution of Charcoal Rot Disease in Major Sunflower Growing Areas of Khyber Pakhtunkhwa"
+   ],
+   [
+    "https://openalex.org/W7130818457",
+    "Palatability of sunflower oil-based vs aqueous verum formulations of molidustat in healthy cats"
+   ],
+   [
+    "https://openalex.org/W7221042091",
+    "Data-driven prediction of heavy metal bioconcentration factors in sunflower: A multifactor modeling study"
+   ],
+   [
+    "https://openalex.org/W7213891188",
+    "BIOACTIVE PROFILE OF SUNFLOWER (Helianthus annuus L.)GENOTYPES IN LAFIA, NASARAWA STATE, NIGERIA"
+   ],
+   [
+    "https://openalex.org/W7202353060",
+    "Enhancing sunflower growth and defense against Sclerotinia sclerotiorum stress with cyanogenic bacterial endophytes"
+   ],
+   [
+    "https://openalex.org/W7214087295",
+    "Effect of pre-emergence herbicides on weed management and economics of kharif sunflower (Helianthus annuus L.)"
+   ],
+   [
+    "https://openalex.org/W7155175468",
+    "Counting sunflowers in hypergraphs with bounded matching number and Erdős Matching Conjecture in the $(t,k)$-norm"
+   ],
+   [
+    "https://openalex.org/W7167802475",
+    "Sunflower Citizens? Resilience as Lived Negotiation among Mental Health Professionals in Zero-COVID China"
+   ],
+   [
+    "https://openalex.org/W7140101169",
+    "Wild genes to the rescue: high-throughput genomics reveals the wild source of broomrape resistance in sunflower"
+   ],
+   [
+    "https://openalex.org/W7212547255",
+    "Optimizing In Vitro Organogenesis in Sunflower (Helianthus annuus L.) Using Cotyledon and Root Node Explants"
+   ],
+   [
+    "https://openalex.org/W7204880462",
+    "Drought and salinity recruit largely distinct lncRNAs in sunflower, converging on a compact dual-responsive core"
+   ],
+   [
+    "https://openalex.org/W7161561607",
+    "SUNFLOWER (HELIANTHUS ANNUUS L.) RESPONSE TO DROUGHT STRESS CONDITIONS AND NANOPARTICLES THROUGH PHYSIOLOGICAL TRAITS"
+   ],
+   [
+    "https://openalex.org/W7214320673",
+    "Sunflower oil-loaded lycopene protects intestinal barrier integrity following traumatic brain injury"
+   ],
+   [
+    "https://openalex.org/W7171828006",
+    "Design of sunflower trypsin inhibitor 1 derived probes targeting the LDLR and evaluation of their brain delivery"
+   ],
+   [
+    "https://openalex.org/W7172201394",
+    "Quality Evaluation of Sunflower Seeds Resulted in Irradiated Seeds Cultivation by Gamma Radiation of Cesium (Cs137)"
+   ],
+   [
+    "https://openalex.org/W7171225977",
+    "Beneficial effects of turmeric oil and sunflower seed oil in the rapid kindling rat model of epileptogenesis"
+   ],
+   [
+    "https://openalex.org/W7163639634",
+    "Economic efficiency of postemergence herbicides application in sunflower crops depends on the consumption rate of the working solution"
+   ],
+   [
+    "https://openalex.org/W7235309337",
+    "A robust and interpretable hybrid SunAFNet framework for sunflower classification with adversarial resilience and mIoU-validated explainability"
+   ]
+  ]
+ },
+ "crossref": {
+  "url": "https://api.crossref.org/works?query.bibliographic=four-uniform+three-sunflower-free+extremal+families&rows=40&select=title%2CDOI%2Cpublished",
+  "utc": "2026-11-20T13:55:29.796768+00:00",
+  "status": 200,
+  "sha256": "01a1fff5b6fa9143db8ccbc6dd0783b567c49d8ad614cf4d8e92c09bc186c8ab",
+  "entries": [
+   [
+    "10.1007/3-7643-7605-8_2",
+    [
+     "Three classical families of functions"
+    ]
+   ],
+   [
+    "10.1515/9780824840242-006",
+    [
+     "THREE. Four Families"
+    ]
+   ],
+   [
+    "10.21136/cmj.1980.101705",
+    [
+     "Several extremal coreflective classes in uniform spaces"
+    ]
+   ],
+   [
+    "10.1016/b978-0-12-814058-1.00007-2",
+    [
+     "Extremal Trajectories in a Uniform Gravity Field"
+    ]
+   ],
+   [
+    "10.21236/ada212653",
+    [
+     "Analysis of Three- and Four-Sided Uniform Waveguides With Unusual Cross-Section/Boundary Conditions"
+    ]
+   ],
+   [
+    "10.1016/j.dam.2022.03.006",
+    [
+     "Extremal families of redundantly rigid graphs in three dimensions"
+    ]
+   ],
+   [
+    "10.1016/j.disc.2026.115414",
+    [
+     "Spectral extremal results for triangle-free graphs with chromatic number at least four"
+    ]
+   ],
+   [
+    "10.1515/9783110926033-004",
+    [
+     "Chapter 1. SIMPLEST EXTREMAL PROBLEMS"
+    ]
+   ],
+   [
+    "10.3934/amc.2026.101093",
+    [
+     "On set-like sunflower-free families of subspaces over finite fields"
+    ]
+   ],
+   [
+    "10.37236/9703",
+    [
+     "Extremal Overlap-Free and Extremal $\\beta$-Free Binary Words"
+    ]
+   ],
+   [
+    "10.3366/edinburgh/9781399500418.003.0031",
+    [
+     "‘Three or four families in a RPG’: Gaming and Jane Austen"
+    ]
+   ],
+   [
+    "10.1017/9781009585835.017",
+    [
+     "Intersecting Families"
+    ]
+   ],
+   [
+    "10.3390/su151612309",
+    [
+     "Consumer’s Awareness and Willingness to Pay for Aflatoxin-Free Sunflower Oil from Four Selected Regions in Tanzania"
+    ]
+   ],
+   [
+    "10.2139/ssrn.6915847",
+    [
+     "A Generalized Formulation To Obtain Families of Hole-Free Sparse Linear Arrays By Repositioning K Sensors of an Uniform Linear Array"
+    ]
+   ],
+   [
+    "10.1515/udt-2016-0012",
+    [
+     "An Extremal Problem in Uniform Distribution Theory"
+    ]
+   ],
+   [
+    "10.1002/jgt.3190170511",
+    [
+     "Extremal graphs without three‐cycles or four‐cycles"
+    ]
+   ],
+   [
+    "10.1016/0097-3165(95)90020-9",
+    [
+     "Uniform intersecting families with covering number four"
+    ]
+   ],
+   [
+    "10.1090/conm/560/11098",
+    [
+     "Turn graphs and extremal surfaces in free groups"
+    ]
+   ],
+   [
+    "10.1007/978-3-0348-9158-5_17",
+    [
+     "On Weighted Extremal Length of Families of Curves"
+    ]
+   ],
+   [
+    "10.2307/1190096",
+    [
+     "Innovations in Articles Three and Four of the Uniform Commercial Code"
+    ]
+   ],
+   [
+    "10.2307/jj.30347440.19",
+    [
+     "Four Men in Uniform"
+    ]
+   ],
+   [
+    "10.2996/kmj/1111588041",
+    [
+     "Extremal disks and extremal surfaces of genus three"
+    ]
+   ],
+   [
+    "10.2139/ssrn.5288566",
+    [
+     "On the Free Trade Agreement Among Three Countries in a Four-Country Model"
+    ]
+   ],
+   [
+    "10.1016/s0012-365x(99)00192-2",
+    [
+     "Extremal bi-Helly families"
+    ]
+   ],
+   [
+    "10.1093/owc/9780198803744.003.0048",
+    [
+     "The Gem of the Four Families"
+    ]
+   ],
+   [
+    "10.3836/tjm/1342701352",
+    [
+     "Covers in 4-uniform Intersecting Families with Covering Number Three"
+    ]
+   ],
+   [
+    "10.1007/978-1-4612-1023-8",
+    [
+     "Extremal Families and Systems of Sufficient Statistics"
+    ]
+   ],
+   [
+    "10.1002/jgt.21991",
+    [
+     "Extremal<i>C</i><sub>4</sub>-Free/<i>C</i><sub>5</sub>-Free Planar Graphs"
+    ]
+   ],
+   [
+    "10.1515/9781399500425-035",
+    [
+     "31 ‘Three or four families in a RPG’: Gaming and Jane Austen"
+    ]
+   ],
+   [
+    "10.2996/kmj/1404393899",
+    [
+     "Corrections to \"Extremal disks and extremal surfaces of genus three\""
+    ]
+   ],
+   [
+    "10.1109/cdc.2006.376833",
+    [
+     "Extremal solutions and extremal norms of linear differential inclusions of order three"
+    ]
+   ],
+   [
+    "10.1002/1520-6610(2001)9:1<28::aid-jcd3>3.0.co;2-i",
+    [
+     "Uniform frames with block size four and index one or three"
+    ]
+   ],
+   [
+    "10.64628/ab.hkqwp5df3",
+    [
+     "Four ways Brexit and the loss of free movement have made life harder for mixed British-European families"
+    ]
+   ],
+   [
+    "10.1070/im2007v071n06abeh002388",
+    [
+     "Extremal problems for colourings of uniform hypergraphs"
+    ]
+   ],
+   [
+    "10.12775/llp.2024.019",
+    [
+     "Uniform Cut-Free Bisequent Calculi for Three-Valued Logics"
+    ]
+   ],
+   [
+    "10.12968/nuwa.2010.27.7.1094919",
+    [
+     "Editor's View - free entitlement for three- and four-year-olds"
+    ]
+   ],
+   [
+    "10.1017/cbo9780511613357.031",
+    [
+     "Properties of the\n                    <i>G</i>\n                    -closure and extremal families of composites"
+    ]
+   ],
+   [
+    "10.1112/jlms/jdn062",
+    [
+     "Extremal <i>t</i>\n-intersecting sub-families of hereditary families"
+    ]
+   ],
+   [
+    "10.1063/1.1137480",
+    [
+     "Uniform magnetic field produced by three, four, and five square coils"
+    ]
+   ],
+   [
+    "10.37099/mtu.dc.etdr/983",
+    [
+     "UNIFORM THREE-CLASS REGULAR PARTIAL STEINER TRIPLE SYSTEMS WITH UNIFORM DEGREES"
+    ]
+   ]
+  ]
+ },
+ "hal": {
+  "url": "https://api.archives-ouvertes.fr/search/?q=title_t%3Asunflower%2A+AND+%28domain_s%3Amath%2A+OR+title_t%3Afamil%2A%29&fl=title_s%2Curi_s&rows=60&wt=json",
+  "utc": "2026-11-20T13:55:29.884473+00:00",
+  "status": 200,
+  "sha256": "b5357f4a0450d94326113cb09b5fcca249451e9fa8b029448c35bd55038235b7",
+  "entries": [
+   [
+    "https://hal.inrae.fr/hal-02683985v1",
+    [
+     "Cloning and mRNA transcription analysis of five developmentally regulated cDNA families in sunflower immature embryos"
+    ]
+   ],
+   [
+    "https://hal.science/hal-01190883v1",
+    [
+     "Transcripts of sunflower antioxidant scavengers of the SOD and GPX families accumulate differentially in response to downy mildew infection, phytohormones, reactive oxygen species, nitric oxide, protein kinase and phosphatase inhibitors"
+    ]
+   ],
+   [
+    "https://hal.inrae.fr/hal-02773268v1",
+    [
+     "Expression of five developmentally regulated gene families in sunflower immature embryos"
+    ]
+   ],
+   [
+    "https://hal.science/hal-03433722v1",
+    [
+     "An esterase neosynthesized in post-germinated sunflower seeds is related to a new family of lipolytic enzymes."
+    ]
+   ]
+  ]
+ },
+ "osf": {
+  "url": "https://api.osf.io/v2/preprints/?filter%5Btitle%5D%5Bicontains%5D=sunflower&page%5Bsize%5D=100",
+  "utc": "2026-11-20T13:55:29.929621+00:00",
+  "status": 200,
+  "sha256": "da7862a7d7aa0836ba4fff1ff4d02a8f0f849b30b19175a11d1ba704410c796c",
+  "entries": [
+   [
+    "q6ywp_v1",
+    "How much energy storage can we afford? On the need for a sunflower society, aligning demand with renewable supply"
+   ],
+   [
+    "mvjhf_v1",
+    "Turing's Sunflowers: Public research and the role of museums"
+   ]
+  ]
+ }
+}

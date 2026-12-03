@@ -1,0 +1,30 @@
+{
+  "version": "Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)",
+  "source": "9b946dbdbddddfcc79091b419bf5d374d08165ce7a3762dd894d737192a5372d",
+  "project_lock": "f0c543e40596add0813e435fe99b635003e3de52d198d749bc5c410d58d7d05c",
+  "axioms": {
+    "uniform": [
+      "Quot.sound",
+      "propext"
+    ],
+    "distinct_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "intersecting": [
+      "Quot.sound",
+      "propext"
+    ],
+    "point_degree_le_seven": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sunflower_free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

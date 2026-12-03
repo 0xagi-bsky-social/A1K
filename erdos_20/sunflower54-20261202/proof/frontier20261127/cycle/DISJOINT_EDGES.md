@@ -1,0 +1,39 @@
+# An upper bound on disjoint pairs on arbitrary support
+
+In a finite family of 55 distinct four-sets avoiding three-petal sunflowers, at most 546 unordered pairs are disjoint. In a family of 56 the bound is 557. The common sunflower core is allowed to be empty. These bounds use the [ambient intersecting cap 20](../../frontier20261107/research/target56/intersecting_cap/INTERSECTING_21.md), the [local multiplicity cap 12 in a 19- or 20-member disjoint neighborhood](../../frontier20261120_push/n56_shores/HIGH_SHORE_DEGREES.md), and the [catalogued point moment ceilings](../../frontier20261120_push/next/DEGREE_FOURTEEN.md).
+
+Write G for the graph on the N rows with an edge for disjointness. It is triangle-free and has independence number at most 20. Add edges to G to form any maximal triangle-free graph H on the same vertices. Every neighborhood in H is independent in G, so every degree in H is at most 20. Define the deficit of a graph J on these vertices by D(J)=20N−2e(J). Suppose D(G)≤6 when N=55, or D(G)≤4 when N=56. Then D(H)≤D(G). Put t=60−N.
+
+## Structure of the saturated graph
+
+H has property D4 of Łuczak, Polcyn and Reiher. For completeness, take a sequence of 3m vertices with multiplicities, where 1≤m≤4. If a vertex occurs more than m times, any of its neighbors witnesses the property. All vertices have positive degree by the deficit bound. If v occurs exactly m times, either some other listed vertex x is a nonneighbor of v, in which case maximality gives a common neighbor of v and x, or all 2m remaining entries are neighbors of v. In either case some neighborhood contains at least m+1 entries. Otherwise every multiplicity is at most m−1. The sum of the degrees of the entries, counting repetitions, is at least 60m−(m−1)D(H)>Nm for both numerical ranges above. Some neighborhood again contains more than m entries.
+
+The finite maximal triangle-free graph theorem (Theorem 1.2, with the two cases in Theorem 1.3) now makes H a proper blow-up of an Andrásfai or Vega graph. Proper here means that every class has at least one vertex. [Strong Brandt–Thomassé theorems](https://arxiv.org/pdf/2406.10745) · [Andrásfai and Vega graphs in Ramsey–Turán theory](https://arxiv.org/pdf/2002.01498)
+
+For a base graph with positive class sizes b_i, let e_i=20−deg_H(i). Thus D(H)=Σ b_i e_i. A regularizing integer base weight ω with total 3k−1 and neighborhood sum k satisfies Σ ω_i e_i=tk−20 by exchanging the order of summation. The Vega graphs have i≥2, k=9i−(6+μ+ν)≥9i−8, and max ω≤3i−2. See equations (4.1)–(4.5) of the second source. Consequently tk−20≤(3i−2)D(H). This contradicts 5(9i−8)−20>6(3i−2) for N=55, and 4(9i−8)−20>4(3i−2) for N=56. Both inequalities hold for every i≥2.
+
+For the Andrásfai base Γ_k on 3k−1 classes the regularizing weight is one, so 0≤tk−20=Σ e_i≤D(H). At N=55 the only k are 4,5, and at N=56 they are 5,6. Index classes cyclically so that the neighbors of class j are the k consecutive classes starting at j+k. Three such intervals starting at i,i+k,i+2k cover the circle and count class i twice. Hence
+
+    b_i = t−e_(i−k)−e_i−e_(i+k).
+
+At the larger candidate k the sum of the e_i is t. Enumerating its weak compositions into 3k−1 parts, retaining positive b_i and checking all neighborhood degrees, gives minimum D(H)=8 at (55,5) and 6 at (56,6). These exceed the budgets. At the smaller k the sum of the nonnegative e_i is zero. Thus H is the regular balanced blow-up, with class size t, equal to 5 or 4 respectively. [Exact integer enumeration](defects.py) · [Counts and minimizing arrays](defects.log)
+
+## Returning to the actual four-sets
+
+Let h=e(H)−e(G)=D(G)/2, so h≤3 when N=55 and h≤2 when N=56. Every independent vertex set in H lies in the neighborhood of an entire class. Indeed its occupied residues on the cycle have pairwise circular distance at most k−1. Taking an occupied residue as zero, the largest clockwise and counterclockwise distances a,b up to k−1 must have a+b≤k−1, since a+b≤2k−2 and the opposite distance then exceeds k−1 whenever a+b>k−1. Thus the residues lie in k consecutive positions, which form a class neighborhood. At most h vertices in any one class are incident with the h added edges, since there are no edges within a class. Each class has t>h vertices. In every class one can choose an untouched row whose actual disjoint neighborhood in G still consists of all twenty prescribed vertices.
+
+For a ground point p, write S_p for its incident rows. Its induced H-edges are all added edges. Deleting at most one endpoint per such edge makes S_p independent in H. By the previous paragraph and the multiplicity cap in an actual twenty-neighborhood, the resulting set has at most twelve rows. In particular d(p)−12 is at most the number of added edges whose endpoints both contain p.
+
+Each added edge uv can count for at most one point of degree ≥13. The two H-neighborhoods of u,v are disjoint, each of size twenty, so there are N−40 vertices outside their union. All actual rows containing any point of u∩v belong to those N−40 vertices, to u,v, or to an endpoint of a different added edge incident with u or v. This last allowance counts at most h−1 more vertices. If p,q∈u∩v were distinct points of degree ≥13, their two stars would have union size at most N−40+2+h−1 and common size at most six by the sunflower-free rank-two bound. Their degrees would sum to at most N−33+h≤25, a contradiction. Thus
+
+    Σ_p max(0,d(p)−12) ≤ h.
+
+The point moments satisfy W(d)≤53d for d≤12. At degrees 13,14,15 the respective excess ceilings W(d)−53d are 52,116,186. For a total of at most three excess degrees, the additional moment is at most max(186,116+52,3·52)=186. At a total of at most two it is at most 116. Consequently ΣW≤53·220+186=11846 at N=55, and ΣW≤53·224+116=11988 at N=56. Both contradict the ordinary disjoint-degree cap twenty, which gives ΣW≥11880 and 12432 respectively. The deficit is even. Therefore e(G)≤546 and e(G)≤557 respectively. The resulting moment floors are 11928 and 12468.
+
+This is an ordinary theorem importing the named graph classification, sunflower catalogue and local results. The strengthened moment floors constrain any ground set. They alone leave the cardinality alternatives 54, 55 and 56.
+
+## A high point forces a row with at most eighteen disjoint mates
+
+In a 55-member family, if any point has degree at least fifteen, some member has at most eighteen disjoint mates. Suppose instead that every vertex of G has degree at least nineteen and saturate G as above. The minimum degree of H exceeds 55/3, giving D4 directly by counting each test sequence. It also exceeds 10·55/29. The theorem of Jin gives three-colorability in this latter range. Alternatively, a Vega base of parameter k≥10 would satisfy 55k=Σω_i deg_H(i)≥19(3k−1), giving k≤9. Hence H is an Andrásfai blow-up with k≤9 by the same identity using unit weights. The added edges form a matching because the permitted degree interval in G and H is [19,20].
+
+Fix a ground point and let S be its incident rows. The induced edges of H on S form a matching. If there are two such edges they occupy four distinct base classes, since identical classes have identical neighborhoods. No other S row can be adjacent in H to any of these four vertices. For every k≤9 the union of the four class neighborhoods of an induced pair of disjoint edges with no cross edges is the full base. [Literal finite calculation](matching.py) · [All nine cases](matching.log) Thus whenever |S|≥5 it contains at most one induced edge of H. Deleting at most one row from S makes it H-independent and contained in an H-neighborhood. The corresponding actual G-neighborhood has nineteen or twenty rows, and differs by at most one row. At least |S|−2 of the point's rows occur in that actual neighborhood, so the imported multiplicity bound of twelve gives |S|≤14. This proves the implication for arbitrary support.

@@ -1,0 +1,12 @@
+within-budget triples 1821 distinct central systems 1786
+/home/user/Documents/Codex/2026-10-09/https-github-com-openai-math-blob/work/frontier20261127/private27/two_transport.py:38: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  sol=linprog(b.astype(float),A_ub=-A,b_ub=np.zeros(len(A)),bounds=[(-1,1)]*eq+[(0,1)]*(len(b)-eq),method='highs-ds',options={'threads':1,'time_limit':10})
+0 / 1786 {'strict': 1}
+250 / 1786 {'strict': 240, 'open': 11}
+500 / 1786 {'strict': 467, 'open': 34}
+750 / 1786 {'strict': 705, 'open': 46}
+1000 / 1786 {'strict': 942, 'open': 59}
+1250 / 1786 {'strict': 1168, 'open': 83}
+1500 / 1786 {'strict': 1360, 'open': 141}
+1750 / 1786 {'strict': 1505, 'open': 246}
+complete range 0 1786 {'strict': 1513, 'open': 273}

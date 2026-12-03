@@ -1,0 +1,15 @@
+source 78 row subset (0, 1, 2) covered True selected 180 stats {'nodes': 20, 'covered': 17} sizes {20: 10, 160: 3, 0: 4}
+source 84 row subset (0, 3, 4) covered True selected 180 stats {'nodes': 20, 'covered': 17} sizes {160: 3, 0: 4, 20: 10}
+source 462 row subset (0, 1, 2) covered False selected 62 stats {'nodes': 134, 'covered': 106, 'uncovered': 1} sizes {6: 8, 24: 24, 32: 39, 8: 27, 0: 8}
+source 462 row subset (3, 4, 5, 6) covered True selected 74 stats {'nodes': 14, 'covered': 9} sizes {0: 2, 8: 3, 2: 1, 20: 2, 36: 1}
+source 469 row subset (0, 1, 2) covered False selected 62 stats {'nodes': 134, 'covered': 106, 'uncovered': 1} sizes {6: 8, 24: 24, 32: 39, 8: 27, 0: 8}
+source 469 row subset (3, 4, 5, 6) covered True selected 42 stats {'nodes': 544, 'impossible': 166, 'covered': 143} sizes {0: 35, 12: 49, 24: 13, 6: 46}
+source 515 row subset (0, 1, 2, 3, 4, 5, 6) covered True selected 44 stats {'nodes': 17, 'covered': 9} sizes {8: 6, 0: 2, 36: 1}
+source 519 row subset (0, 1, 2, 3, 4, 5, 6) covered True selected 28 stats {'nodes': 6, 'covered': 2} sizes {8: 1, 20: 1}
+source 747 row subset (0, 5, 6) covered True selected 10 stats {'nodes': 9, 'covered': 4} sizes {10: 4}
+source 798 row subset (0, 1, 2, 3, 4, 5, 6) covered True selected 20 stats {'nodes': 9, 'covered': 5} sizes {20: 1, 0: 4}
+source 818 row subset (0, 1, 2, 3, 4, 5, 6) covered True selected 10 stats {'nodes': 9, 'covered': 2} sizes {10: 2}
+source 824 row subset (0, 1, 2, 3, 4, 5, 6) covered True selected 20 stats {'nodes': 8, 'covered': 2} sizes {20: 2}
+source 1018 row subset (0, 1, 2, 3, 4, 5, 6) covered True selected 20 stats {'nodes': 5, 'impossible': 1, 'covered': 1} sizes {20: 1}
+source 2347 row subset (0, 5, 6) covered True selected 10 stats {'nodes': 9, 'covered': 4} sizes {10: 4}
+source catalogue 3157 admitted seven links 12 whole-row inputs 369

@@ -1,0 +1,145 @@
+{
+  "kind": "reconciliation of ordinary computer-assisted proof; Lean endpoint combination is conditional",
+  "case_checks": {
+    "17/14": {
+      "coincident_peak_roots": 200,
+      "degree14_pair_placements": 140685735,
+      "nineteen_shore_completions": 10669151
+    },
+    "17/15": {
+      "roots": 67,
+      "placements": 135788334
+    },
+    "17/16": {
+      "roots": 37,
+      "placements": 82570469
+    },
+    "18/14": {
+      "minimum_disjoint_pairs": 525,
+      "upper_disjoint_pairs": 522
+    },
+    "18/15": {
+      "populations": 1717,
+      "signed_certificates": 35
+    },
+    "18/16/all-neighborhoods-at-most-18": {
+      "physical_root_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        22,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        36
+      ],
+      "additional_no19_root_ids": [
+        17,
+        20,
+        21,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    "18/16/a-neighborhood-of-size-19": {
+      "13_d9": {
+        "domain": 12765,
+        "covered": 12765,
+        "marked": 676235,
+        "open": 0,
+        "commitment_sha256": "069d6c303a7039114379c69b23d43b94c2514c120612adea75727fd91778e090"
+      },
+      "13_d10": {
+        "domain": 10899,
+        "covered": 10899,
+        "marked": 6698976,
+        "open": 0,
+        "commitment_sha256": "475f998dd8984f8633d34aef2898082504bd8155e78989e7e526e4b8407176e1"
+      },
+      "13_d11": {
+        "domain": 4883,
+        "covered": 4883,
+        "marked": 3291807,
+        "open": 0,
+        "commitment_sha256": "0d07c83d3a9acb39e3870a80d4ec38f7044349b6b549e12e2666ad855380960f"
+      },
+      "14_d9": {
+        "domain": 12968,
+        "covered": 12968,
+        "marked": 63,
+        "open": 0,
+        "commitment_sha256": "0aefe0e04f2e20da24120774658420adadad35464cd44d0e288a309d594d60eb"
+      },
+      "14_d10": {
+        "domain": 11390,
+        "covered": 11390,
+        "marked": 349381,
+        "open": 0,
+        "commitment_sha256": "0cdee86c3552f9aa4f546ab6073a6944d69de8a1358c235bbc009689f62e0f42"
+      },
+      "14_d11": {
+        "domain": 5459,
+        "covered": 5459,
+        "marked": 469761,
+        "open": 0,
+        "commitment_sha256": "81aedf86aaa92687c6e280894c1e2234bc900d84bf99abe8807a4092fcf556de"
+      }
+    }
+  },
+  "dependencies": {
+    "../frontier20261127/regular18/ROW_COMPATIBILITY.md": "bcec6971d338c3608c4660eda9a28dd165972593dc2f8a1b0fd08a2768085692",
+    "../frontier20261127/regular18/combined18.json": "7f192408061e89052ce0e615b4ef7f8b1343ed173c8887eddffc2adf83395d60",
+    "../frontier20261127/regular17/branch_receipt.json": "87b21f6a3081cb730252ee28b28101d6742e2e23f0cc69594115c3ed96337f98",
+    "../frontier20261127/support26/ACTUAL18_AT55.md": "defa372832aa11bce44e4652976dde966b8aca872aebdc5d7657b5167f10959c",
+    "../frontier20261127/single17/NO_SEVENTEEN_55.md": "defef2eb66cc7e0b4f39cc261b653c2ab2decaf723ace29886775bd1a61f98e8",
+    "../frontier20261107/research/target56/intersecting_cap/INTERSECTING_21.md": "352f81f1b6c118e708ba418b36dbd8503b0131d71fb0c5b174435faa27a21cc2",
+    "../frontier20261107/research/target56/lower/LowerInput.lean": "c00e7ca1dd6ca6c93a08e261e7c8bf448d745cd9640c52e7f94f9c2a5f750e76",
+    "../frontier20261107/research/target56/lower/LowerMeaning.lean": "bc294121ef3e24f08507ff9a35b5e662ff2b01d1d03bf7547ba95d5f0c26e696",
+    "UPPER55.md": "a71fa8f2da09ebf102682be4bd68a3d9504bd4a388aa97d3be4fbce84b73a38a",
+    "fourteen/BOARD_SEVENTEEN_55.md": "93303ce479fbb6c17c49b715960a028b179456e24a29efa57a90e692c8d28d80",
+    "fourteen/pairs17_receipt.json": "7e603dad9b7c7b1d37b1b3ae173a7850b82b6aaf9d79b8e6d87c755ffc17a06b",
+    "literature/nineteen13_complete.json": "a36e9887c487d29658468d84bd788ce9bf28a323ad80b061bc5cf97dad028eda",
+    "fifteen/BOARD_SEVENTEEN_55.md": "48b7a47879273725c77422fc617187ca3fe2a9b5ba7d43eee620a16c32c07660",
+    "fifteen/BOARD_EIGHTEEN_55.md": "b9ba370143635da243a3ad9dc28a9854681c38e14688bb8fbea9f483bc94fe98",
+    "fifteen/BOARD17_SHA256": "e953e7c7c6a00dcb6e542a7927f0a11460421f2254941d2bfdc1376181ad0f0b",
+    "sixteen/coverage.log": "99c02ed2624219ef66f1162e9ffc8a3f9f3e0c580bad761ca3460d6721ac7999",
+    "literature/NO_TWENTY_AT55.md": "dde5b2f5db85bf3d5db0913b5ab5f98a13b4e7669f409ba13269b34b64a57b9b",
+    "literature/GLOBAL_NEAR_DOUBLE19.md": "d62e772aa77458f7cee05bb5f99d1f7735e273b89482bac7bbc3560283748613",
+    "sixteen/ROOTED_NINETEEN.md": "4e4d62213d16b353e62671f4daa986c249abbb1f8cd7083d0305c84c6298e52a",
+    "sixteen/FROZEN_ROOT_DEPENDENCIES.md": "05a6d364279f03603affe8ab1cf4ddf1b81ff1f092deb9be9bfb2e5e6567e06d",
+    "sixteen/frozen_pre19_receipts.json": "24965e83b6f8f20740d4b82560991cf320d4a3871bec0cff75251ade4f410772",
+    "literature/NO_NINETEEN_55.md": "96bbcb8f6344a0b714c1a95792fe1478d2f358fedb48b1a635291c9fd3d65385",
+    "literature/no_global19.json": "aa2bb7b8a0ddb9ee8d4c14b45bda890cd32d011186bae0505ca3e374599db8b2",
+    "sixteen/REQUIRED_NINETEEN_55.md": "8b82803de92762cf325f232f8c73cf5f586400d2a84f90cea8dcfdf9f74ae8ef",
+    "sixteen/no19_receipt.json": "56febb2565664c8c2c249b1e4a320d2f495fdd100895d138e7b7678c681e6675",
+    "literature/global19_full_stage.json": "0811bd9172e84c62577c4c6e0afb235d5f2cd64040a55e3d1317c78350515714",
+    "kernel/endpoint_receipt.json": "919ad19876445c526a9052e16d7450f6466760a41b6463565fd06c3ecf12b6a1",
+    "fifteen/lower54/Lower54.lean": "97841a4368c87191110f0f8ddd9dfdb579129e1c7f33b54347d9e6cec985426e",
+    "fifteen/lower54/receipt.json": "e705dd02bdb6dbb5142d3339010d0cb64be170d1621142774faee099013ea5f3",
+    "endpoint_evidence.py": "9ed17716a1fff7f4f549b4e71af9d4da7f4882a5f996697a5491309bf0b33ead"
+  }
+}

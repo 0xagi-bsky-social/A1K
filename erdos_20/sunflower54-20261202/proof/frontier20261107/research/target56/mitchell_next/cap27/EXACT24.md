@@ -1,0 +1,27 @@
+# Fourteen points, 24 members and minimum degree six
+
+Use the four-uniform cap-two conventions of [the 27 upper bound](proof27.md). Three additional extremal statements follow.
+
+* The smallest support for a 24-member family is **14**.
+* On at most 19 points, the largest family containing two co-occurring degree-eight points has **24** members.
+* The largest attainable minimum degree on the used points of any nonempty family, on arbitrary finite support, is **six**.
+
+## Construction and small-support exclusion
+
+[The literal 24 masks](n27/witness14.txt) use exactly 14 points, six of degree eight and eight of degree six. The first two points co-occur. [Lean 4.26.0](Witness14.lean) checks 24 distinct four-sets, the pair-intersection cap, sunflower avoidance, full support, both marked degrees and the entire degree sequence. [Observed result](witness14_lean.log). This family also witnesses the second and third lower bounds.
+
+On at most 13 sites, a 24-row example has 96 incidences. With at most one degree-eight point, the capacity would be at most 8+12·7=92. The eight members of any degree-eight star use precisely 13 points, and its central site co-occurs with every other used point. Hence two degree-eight sites co-occur, and the [paired-star enumeration](proof27.md) applies on 13 sites. It gives 255 possible labelled second stars, in 19 orbits. All 19 close at target 24 using their actual board, even with the universal disjoint-neighborhood cap of 12. [Orbit count](n27/pairs13.summary) · [target-24 replay](n27/adj13_24.summary). The upper 24 in the second statement comes from the padded-19 enumeration at target 25. Heredity preserves both full stars when retaining the union of their 14 rows and selecting an arbitrary 11 further rows.
+
+## A low-degree point in every nonempty family
+
+Assume that every used point has degree at least seven. All degrees are seven or eight by the local point bound. In the residual triples through any point, the meeting graph is the disjoint union of cliques of sizes 3 and 4 or 4 and 4. Split its incidence coordinate into two, one for each clique. Two original rows sharing one real point now share no split coordinate. Two original rows sharing two real points retain both split coordinates. Thus rows in the split representation have even pair intersections, always zero or two. Let J join rows meeting in two coordinates.
+
+Each J-component uses seven or eight split coordinates. For completeness, start with three rows through a coordinate x in a local clique. Each two share one additional coordinate, these three pair labels are distinct, and the three private labels are also distinct, giving seven labels in total. Every row has even intersection with all three seed rows. Of the traces of size at most four on these seven labels, the allowed ones are the empty trace, seven triples and seven quadruples. The seven triples are pairwise one-intersecting. [Direct 128-subset check and original argument](../../degree57advance/EVEN_COMPONENTS.md). A row leaving these seven sites and meeting them must use a triple trace and a fresh label. Two such rows have distinct traces, otherwise they would meet in three sites. All their fresh labels coincide, as their pair intersection must be even. A row missing the seven cannot meet a triple-plus-fresh row in two coordinates. The component is therefore confined to seven or eight split labels.
+
+Each split coordinate has exactly six distinct companion real sites on its incident rows. In a four-row clique the six edge intersections are distinct. In a three-row clique the three pair intersections are distinct and the three residual private labels are distinct. Companion sets from the two halves of a real point are disjoint, since any additional shared real point would put those rows in the same clique. Thus both halves could not belong to the same component: they would need the two halves and at least twelve companion coordinates in it. Each component consequently uses seven or eight *distinct real* points. The graph of real pairs used inside that component has minimum degree at least six, so its missing pairs form a matching or an empty set.
+
+If two components used the same pair of real sites on respective rows, these rows would share two real points, giving an edge of J between the components. Hence two component supports share at most two sites: on three common sites every edge of a triangle would have to be missing in at least one component, which is impossible for two matchings. Every site's other half occurs in another component. To accommodate the at least seven sites of one component, four or more other components are necessary. Each component has at least ceil(3·7/4)=6 rows, since every one of its coordinates occurs on at least three rows. At least five components give at least 30 rows. This contradicts the [upper 27](proof27.md) (the previous upper 28 would also suffice). Therefore every nonempty family has a used point of degree at most six; the assertion applies to each of its nonempty subfamilies as well.
+
+## Replay
+
+In this directory build `pairs.cpp` and `independent.cpp` with C++20. Regenerate `n27/pairs13.in` via `python3 group.py 13`; the pair program takes `13 50000` and that file as stdin. Use its orbit rows as the fifth argument to the independent checker with first four arguments `24 12 13 100000`. The 19-site upper replay is documented in [the main proof](proof27.md). `Witness14.lean` imports `LowerMeaning` from ../../lower with the project's Lean 4.26.0 toolchain.

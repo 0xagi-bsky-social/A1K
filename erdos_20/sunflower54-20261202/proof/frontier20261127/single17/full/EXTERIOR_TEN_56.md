@@ -1,0 +1,15 @@
+# A point outside a full seventeen-star at order 56 has degree at least ten
+
+Let p have degree 17 in a 56-member sunflower-free family of four-sets. Its support has eighteen points, every point other than p has degree at most fourteen, and every used point has degree at least nine. If q shares no row with p then its triple link contains no intersecting eight. Suppose its degree is nine. For each other site z put δ(z)=14−d(z). The total deficit over the sixteen sites other than p,q is 26, since these sixteen degrees sum to 224−17−9=198. A neighbor of q has deficit at most four by the co-occurring point degree-sum bound 19. A nonneighbor has deficit at most five.
+
+Let F be the nine triples in the link at q. For a triple T define w(T) as the sum of its intersection sizes with the other eight triples. The four-corner identity together with H60 yields
+
+    ∑₍z∈T₎ δ(z) ≤ 5−w(T).
+
+There are 39 physical nine-links with w(T)≤5 throughout and no intersecting eight. At each used neighbor take as its individual upper bound the smaller of four and all 5−w(T) over containing triples. Give each of the other available sites its maximal deficit five. Only five physical links reach 26 by this relaxation. Enforcing the actual triple-sum inequalities gives maximum totals 23, 19, 24, 24 and 26. The single equality case has eleven neighbors and masks 70, 641, 1281, 26, 28, 104, 112, 1664 and 1792. [Deficit search](exterior_next.py) · [Independent vector enumeration](exterior_nine_replay.py) · [Complete five-case receipt](EXTERIOR_NINE_REPLAY.log)
+
+If w(T)=5, the deficit constraint forces all three sites of T to have degree fourteen. The four-corner identity saturates H60 and forces zero q-free members containing all of T. The singleton cells on T have size at most eight and at most one reaches eight, while (8,7,7;19) is excluded. Thus q∪T has g=20 disjoint neighbors and the three singleton cells sum to twenty. Of the 47 members avoiding q exactly seven meet T in two sites. Its three pair fibers have capacities three, hence each has size at least one.
+
+Site 3 of the equality case lies in three of these saturated triples. Match the known link section at q to each possible marked degree-fourteen link at site 3 with no intersecting nine. At each of the three distinguished rows the q-free part cannot contain both residual sites, and the two individual frequencies at these sites must both lie between one and three, with their sum between four and six. No marked fourteen-link meets these conditions. This last local incompatibility already excludes the sole equality case. [Second-source set-based checker](exterior_nine_replay.py) · [Local contradiction](EXTERIOR_NINE_REPLAY.log) · [Preceding minimum-nine theorem](PASCH_OBSTRUCTION.md)
+
+The separate replay regenerates the nine-link and fourteen-link catalogues from the alternative source files, enumerates the small deficit vectors literally, and uses ordinary finite sets to check the final compatibility. The complete statement is an ordinary computer-assisted theorem.

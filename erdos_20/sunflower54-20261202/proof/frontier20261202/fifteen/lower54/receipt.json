@@ -1,0 +1,25 @@
+{
+  "version": "Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)",
+  "project_lock_sha256": "f0c543e40596add0813e435fe99b635003e3de52d198d749bc5c410d58d7d05c",
+  "command": [
+    "/home/user/Documents/Codex/2026-08-18/mission-autonomous-mathematical-reverse-engineering-formal/work/erdos20/toolchains/elan/toolchains/leanprover--lean4---v4.26.0/bin/lean",
+    "-o",
+    "Lower54.olean",
+    "Lower54.lean"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "files": {
+    "frontier20261202/fifteen/lower54/Lower54.lean": "97841a4368c87191110f0f8ddd9dfdb579129e1c7f33b54347d9e6cec985426e",
+    "frontier20261202/fifteen/lower54/Lower54.olean": "72b859efa3a3e873169287741a203ba15d5f5e50698929ed651e86bf41fac808",
+    "frontier20261202/kernel/Extension.lean": "741cc643597a8341fe22c67c471f2b6dcbf251f9f0e36d9198bb7abc8d152190",
+    "frontier20261202/kernel/Extension.olean": "c0bf201458097a9e56b4aa6219676244231438fe13164dfb3fa51bdbf3a6b0a8",
+    "frontier20261107/research/target56/lower/LowerInput.lean": "c00e7ca1dd6ca6c93a08e261e7c8bf448d745cd9640c52e7f94f9c2a5f750e76",
+    "frontier20261107/research/target56/lower/LowerInput.olean": "9b8c10a35ac085a81208d5593f7f198f0056c8ceeeda8e20c7c395bcdcb448c4",
+    "frontier20261107/research/target56/lower/LowerMeaning.lean": "bc294121ef3e24f08507ff9a35b5e662ff2b01d1d03bf7547ba95d5f0c26e696",
+    "frontier20261107/research/target56/lower/LowerMeaning.olean": "21db0b7f9de940378238d668d6b8f31bb532661cf9df4bd8dd8780eff10ead5b"
+  }
+}

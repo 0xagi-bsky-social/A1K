@@ -1,0 +1,61 @@
+{
+  "claim": "No 55-member ordinary three-sunflower-free simple four-uniform family on exactly 17 used sites has maximum point degree 13.",
+  "point_degrees": {
+    "12": 1,
+    "13": 16
+  },
+  "edge_upper": 546,
+  "initial_root_count": 345,
+  "prior_completed": 100,
+  "new_completed": 244,
+  "global_weight_floor": 11928,
+  "corner_incidence_LP_used": false,
+  "coverage": [
+    "Original candidate domain: 345",
+    "Previous exhaustive roots: 100",
+    "Additional exhaustive roots: 244",
+    "Remaining literal roots covered by the E<=546 floor: 1",
+    "Additional covered by the W<=707 LP: 0",
+    "Remaining roots before optional stronger LP comparisons: 0",
+    "Open root counts per weight: {}",
+    "Unresolved root IDs: []"
+  ],
+  "raw_input_sha256": "6ca42a68862c035b72c2bf8e634f5171087e886bf6dda840ce95bd70c9cacc78",
+  "prior_jsonl_sha256": "a9b18a282fc96fc1d184cbc61b5d19bc0dc5d87e1c2041bc59f8fed51b552f13",
+  "new_results_sha256": "27451e032a891164836b0c6a63f0581eb5d58dd62782f4731d48881f567b782d",
+  "new_totals": {
+    "alignments": 465232,
+    "pruned": 106040213,
+    "leaves": 8687573,
+    "colored": 424328,
+    "open": 0
+  },
+  "additional_checks": {
+    "coflags_verification.log": [
+      "exact agreement: 9431520 ordered triples of marks, 115 marked-graph fingerprints",
+      "exact agreement: 154560 ordered triples of marks, 110 marked-graph fingerprints"
+    ],
+    "compact_verification.log": [
+      "3514 available-label sets across 14 marked physical links agree"
+    ],
+    "color_verification.log": [
+      "930930 exterior pairs agree with literal intersections"
+    ],
+    "mapped_verification.log": [
+      "100000 mapped graph pairs agree with the original two-mark fingerprint"
+    ],
+    "quota_verification.log": [
+      "direct subset comparisons 160, feasible 33, excluded 127, planted first choices 33"
+    ],
+    "w741-e546/role_verification.log": [
+      "physical links fitting 16 ordinary labels 2807 ordered two-label presentations 487908 exact and coarse maxima reconciled 7059",
+      "all presentations dominated, every Pareto triple witnessed, incomparable score triples 15927"
+    ],
+    "w741-e546/shared_verification.log": [
+      "exact agreement: 9431520 ordered triples of marks, 115 marked-graph fingerprints"
+    ],
+    "w741-e546/four_verification.log": [
+      "7059 signature/degree keys, 254124 integer price maxima agree"
+    ]
+  }
+}

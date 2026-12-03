@@ -1,0 +1,57 @@
+{
+  "degrees": {
+    "8": {
+      "domain": 8433,
+      "covered": 8433,
+      "open": 0,
+      "nodes": 15312682,
+      "completions": 2133,
+      "generation_sha256": "3c7313aeae2a1afc63d295789faece7bf4c79379f9f03e38238762171221cca3",
+      "price_sha256": "d1e5a5c057468129a8c65ff3006dc477f4b1c7637e7f66f01ae383c4947fbfff",
+      "broad_price_sha256": "d1e5a5c057468129a8c65ff3006dc477f4b1c7637e7f66f01ae383c4947fbfff"
+    },
+    "9": {
+      "domain": 12765,
+      "covered": 12765,
+      "open": 0,
+      "nodes": 83554830,
+      "completions": 676235,
+      "commitment": "6be27e05531ba64f0498fb7385a8df43e62e38a4498b70ef18cb6b9a1ae4b857"
+    },
+    "10": {
+      "domain": 10899,
+      "covered": 10899,
+      "open": 0,
+      "nodes": 55390180,
+      "completions": 6698976,
+      "commitment": "35fee32046700ad00c9533b831b4848e85333bb6aa7131a32b4c00b4f6183fcc"
+    },
+    "11": {
+      "domain": 4883,
+      "covered": 4883,
+      "open": 0,
+      "nodes": 12076641,
+      "completions": 3291807,
+      "commitment": "c6dfae3cffa7f0e0d0dc4786b54cbd1db34ec2ab49829e7fa47c8e245402b8b2"
+    }
+  },
+  "catalogue_sha256": "ebb6094e1a79dc960a52b77e18d3067393161f6bc00438f0523f27aa8e4cd8bd",
+  "sources": {
+    "coverage19.py": "15528830e474b06699a7b62beba36e9bbd7b89007722496d1c8dec9ba1952d4f",
+    "shore20_independent.cpp": "33cbca662054c0b5ed82a4f54af1e7e5024379a2da7085e0274b0e8c46e42e7a",
+    "build_nineteen13.py": "a9e3103e5a2e56d4c34a903f590a22489111e064a2d9e0b0a791061525865008",
+    "build_nineteen_fast.py": "91e4fb9b2353f3dc16e28f38b826261203c4c9e75a47e42209fb84714aecc8cf",
+    "price_nineteen.cpp": "40f6a661275b1aa5613dd0f27a34f8e25ba199e6f2702554cd6e7b41dcf92cf2",
+    "nineteen_shards.py": "7ae0b75738520fd3098547af74acc816989f65e83badb5a3406959d361b0a5fd",
+    "check_partial_p10.py": "555cb703bf59cbc1ea5fba421bd8044a8fe45db1ba03c211f0e44b3b529efbea",
+    "ten_dominance19.py": "773348b3165c43ab20922d6b8466a77b9e492e22276da7c3a6b6a4d0c4566f3e",
+    "check_partial_p10.log": "6eb26ba8e14edfd6bd0a059f2ced0fed584e5219a43601e5ae83cbc8c8c850fa",
+    "ten_dominance19.log": "d9404b82e97c7bb4942a88385f4c4aeb77acaaf81683fa925ade65f81736a2c5"
+  },
+  "executed_binaries": {
+    "d2gen13": "ed9c82829f7915e718d4285eefd9fd35ec2cced8a2b2856a82c8ac96820b6104",
+    "d2gen13n19": "b78706b0d5c54f8304ede5d0e16d9c136571d81dd3b4abaafda9c6237be59ed6",
+    "d2gen19-fast": "39094d0af9a6047539e26249ca9cd119e4829630cdc2037ea046efba09dd724e",
+    "d2-price-nineteen": "8f2b35a22463da9363647e4d0bbc1c6e43e2bb7571bc319cc40d9b93a504c5c5"
+  }
+}
