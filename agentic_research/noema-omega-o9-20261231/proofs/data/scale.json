@@ -1,0 +1,151 @@
+{
+ "dimension": 4194304,
+ "seed": 90417,
+ "batches": [
+  {
+   "law": "dense",
+   "slope": 0,
+   "count": 16384,
+   "request": 56268,
+   "replies": {
+    "exact": 4104,
+    "ties": 2418,
+    "direct": 26547,
+    "negative": 2420,
+    "forest": 4884
+   },
+   "submitted_total": 58686,
+   "mode": "ties",
+   "largest_abs_error": 64,
+   "compressed_int64_body": 52204
+  },
+  {
+   "law": "dense",
+   "slope": 1,
+   "count": 16384,
+   "request": 56268,
+   "replies": {
+    "exact": 4116,
+    "ties": 2527,
+    "direct": 32668,
+    "negative": 2529,
+    "forest": 5652
+   },
+   "submitted_total": 58795,
+   "mode": "ties",
+   "largest_abs_error": 64,
+   "compressed_int64_body": 52204
+  },
+  {
+   "law": "sparse",
+   "slope": 0,
+   "count": 16384,
+   "request": 56268,
+   "replies": {
+    "exact": 1046,
+    "ties": 1303,
+    "direct": 2063,
+    "negative": 3542,
+    "forest": 1814
+   },
+   "submitted_total": 57314,
+   "mode": "exact",
+   "largest_abs_error": 0,
+   "compressed_int64_body": 21735
+  },
+  {
+   "law": "sparse",
+   "slope": 1,
+   "count": 16384,
+   "request": 56268,
+   "replies": {
+    "exact": 4079,
+    "ties": 2321,
+    "direct": 32668,
+    "negative": 2323,
+    "forest": 5908
+   },
+   "submitted_total": 58589,
+   "mode": "ties",
+   "largest_abs_error": 64,
+   "compressed_int64_body": 21735
+  },
+  {
+   "law": "zero",
+   "slope": 0,
+   "count": 16384,
+   "request": 56268,
+   "replies": {
+    "exact": 22,
+    "ties": 2063,
+    "direct": 22,
+    "negative": 24,
+    "forest": 22
+   },
+   "submitted_total": 56290,
+   "mode": "exact",
+   "largest_abs_error": 0,
+   "compressed_int64_body": 149
+  },
+  {
+   "law": "zero",
+   "slope": 1,
+   "count": 16384,
+   "request": 56268,
+   "replies": {
+    "exact": 4079,
+    "ties": 2320,
+    "direct": 32668,
+    "negative": 2322,
+    "forest": 5908
+   },
+   "submitted_total": 58588,
+   "mode": "ties",
+   "largest_abs_error": 64,
+   "compressed_int64_body": 149
+  },
+  {
+   "law": "trend",
+   "slope": 0,
+   "count": 16384,
+   "request": 56268,
+   "replies": {
+    "exact": 1302,
+    "ties": 2238,
+    "direct": 2063,
+    "negative": 5127,
+    "forest": 1302
+   },
+   "submitted_total": 57570,
+   "mode": "exact",
+   "largest_abs_error": 0,
+   "compressed_int64_body": 15301
+  },
+  {
+   "law": "trend",
+   "slope": 1,
+   "count": 16384,
+   "request": 56268,
+   "replies": {
+    "exact": 4081,
+    "ties": 2320,
+    "direct": 32668,
+    "negative": 2322,
+    "forest": 5908
+   },
+   "submitted_total": 58588,
+   "mode": "ties",
+   "largest_abs_error": 64,
+   "compressed_int64_body": 15301
+  }
+ ],
+ "questions": 131072,
+ "distinct_pairs": 16323,
+ "payload_comparisons": 655360,
+ "downstream_majorities": 43688,
+ "expired_replies_rejected": 7,
+ "duplicates_rejected": 8,
+ "selected": 464420,
+ "exact": 472973,
+ "scope": "Five installed alternatives evaluated at the sender. One reply delivered locally. Arithmetic and headers included as declared. No claim about network latency, discovery or sustained throughput."
+}

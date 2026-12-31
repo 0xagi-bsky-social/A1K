@@ -1,0 +1,117 @@
+{
+  "report_sha256": "0a6b6f264a748058e4253e809ba242a8765f8a6346fdd86ef379eb2a18e6b905",
+  "archives": {
+    "Noema-Omega-O9-Implementation.zip": "968311912601941bab034a9b14149d4c9290d31716acc3b766891bc33700457b",
+    "Noema-Omega-O9-Evidence.zip": "55fb3b9545ba13898b32d337075cf726a170b62b03456e27d3fbf8d09a05d971",
+    "Noema-Omega-O8-Implementation.zip": "45e720befa94cd5e00847e547f45d26bf8f60cf92a37dd8b3f046f180d739421",
+    "Noema-Omega-O8-Evidence.zip": "f0626ef4542e466aeffe947378a1753aa22089f8f408c721ed9288c055990d97"
+  },
+  "files": {
+    "report/Prune.lean": {
+      "sha256": "3c2df4b258fe0ea16ae9f573a36a6cef33014b2ab2193a42cf8729bfbae9f47c",
+      "sources": {
+        "Noema-Omega-O9-Implementation.zip": "Noema-Omega-O9/work/o9release/fault/Prune.lean"
+      }
+    },
+    "report/Joint9.lean": {
+      "sha256": "e072688df6f686e754be7aefd1f2fc316ab06b42e51460600f1a2c6970974b00",
+      "sources": {
+        "Noema-Omega-O9-Implementation.zip": "Noema-Omega-O9/work/o9release/joint/Joint9.lean"
+      }
+    },
+    "report/Wire9.lean": {
+      "sha256": "4bf7c40f768565f34ccd081e037d9de371ee26bfde6b169ba289f5b77d49fde6",
+      "sources": {
+        "Noema-Omega-O9-Implementation.zip": "Noema-Omega-O9/work/o9release/wire/Wire9.lean"
+      }
+    },
+    "evidence/Guard.lean": {
+      "sha256": "62cd004cea831cef34b916e081a949ef055f1a375822021ae87011562bbbadf4",
+      "sources": {
+        "Noema-Omega-O9-Evidence.zip": "Noema-Omega-O9/work/o9/fault/formal/Guard.lean"
+      }
+    },
+    "evidence/Joint9.lean": {
+      "sha256": "5df8ca8248a37d6bd88021d94fc3526dce49a4ae739816f228414b36bf86755a",
+      "sources": {
+        "Noema-Omega-O9-Evidence.zip": "Noema-Omega-O9/work/o9/joint/Joint9.lean"
+      }
+    },
+    "evidence/Private9.lean": {
+      "sha256": "5d7fe97ca04f365cfeb177bc103be20d5737dec8e9f4e63072664fa6f6fc70c5",
+      "sources": {
+        "Noema-Omega-O9-Evidence.zip": "Noema-Omega-O9/work/o9/peer/Private9.lean"
+      }
+    },
+    "evidence/Wire9.lean": {
+      "sha256": "02cc271e9bfff53c796b4b395205d4d1649c5bd579c90ea63737afbfe32dcbf0",
+      "sources": {
+        "Noema-Omega-O9-Evidence.zip": "Noema-Omega-O9/work/o9/wire/Wire9.lean"
+      }
+    },
+    "baseline/Order.lean": {
+      "sha256": "5b4d1da82ac88568f286001ae40838339174fd69b1bbfacd6f9c55a42a992e24",
+      "sources": {
+        "Noema-Omega-O8-Implementation.zip": "Noema-Omega-O8/base/Order.lean",
+        "Noema-Omega-O8-Evidence.zip": "Noema-Omega-O8/Order.lean"
+      }
+    },
+    "baseline/Fibre.lean": {
+      "sha256": "746b86f81ae87c7943b68ed2f2d19d8f5314c5c0115a726e7e07b5e73a71fbba",
+      "sources": {
+        "Noema-Omega-O8-Implementation.zip": "Noema-Omega-O8/base/peers/Fibre.lean",
+        "Noema-Omega-O8-Evidence.zip": "Noema-Omega-O8/peers/Fibre.lean"
+      }
+    },
+    "baseline/Rank8.lean": {
+      "sha256": "bb0eea437656e87a2236b5d459284f3add0c5c22490ac05011d901f023402933",
+      "sources": {
+        "Noema-Omega-O8-Implementation.zip": "Noema-Omega-O8/core/Rank8.lean"
+      }
+    },
+    "baseline/Release8.lean": {
+      "sha256": "b7848c3a5f54f3b828fa9a7760ff039e78e012c9216d87ca12b2fe5b9a90feca",
+      "sources": {
+        "Noema-Omega-O8-Implementation.zip": "Noema-Omega-O8/core/Release8.lean"
+      }
+    }
+  },
+  "observations": {
+    "data/bridge.json": {
+      "sha256": "271d03646015cc860535e822cf23fd933ba8374c8688e6cb7f70259dd5206eb9",
+      "sources": {
+        "Noema-Omega-O9-Implementation.zip": "Noema-Omega-O9/work/o9/integrate/bridge.json"
+      }
+    },
+    "data/cross.json": {
+      "sha256": "9e3a4830e8ece108391f5458943bffa7e7d246e0f12494e90014d1e3601bfc78",
+      "sources": {
+        "Noema-Omega-O9-Implementation.zip": "Noema-Omega-O9/work/o9/integrate/cross.json"
+      }
+    },
+    "data/transfer.json": {
+      "sha256": "a5252e473abe817f1408678a8cee8b5587173bf60e843acaa0aa299bcd812296",
+      "sources": {
+        "Noema-Omega-O9-Implementation.zip": "Noema-Omega-O9/work/o9/integrate/transfer.json"
+      }
+    },
+    "data/scale.json": {
+      "sha256": "1f1326de923b7d84daf2388370f0c89e1e5f5439f3649cfae476bffe39baa4ca",
+      "sources": {
+        "Noema-Omega-O9-Implementation.zip": "Noema-Omega-O9/work/o9release/core/scale.json"
+      }
+    },
+    "data/alternatives.json": {
+      "sha256": "4b379b62f4313fb3d83e2b43a1397deac1683877b76bb4416f458ae67cd9ea0b",
+      "sources": {
+        "Noema-Omega-O9-Implementation.zip": "Noema-Omega-O9/work/o9release/integrate/alternatives.json"
+      }
+    },
+    "data/recovery.json": {
+      "sha256": "170b792fe142c07f91bf744fedbf2e9ed13152bbb67642d2a4abe5a15a1143b6",
+      "sources": {
+        "Noema-Omega-O9-Implementation.zip": "Noema-Omega-O9/work/o9release/integrate/recovery.json"
+      }
+    }
+  }
+}

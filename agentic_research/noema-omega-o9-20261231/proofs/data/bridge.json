@@ -1,0 +1,4654 @@
+{
+ "summary": {
+  "seed": 190925,
+  "episodes_per_task": 1024,
+  "comparator_slots": 240,
+  "radius": 0.1286678378381228,
+  "feasible": 114,
+  "excluded": [
+   "O8-RX-0719",
+   "O8-RX-0961",
+   "O8-RX-1104",
+   "O8-RX-1159",
+   "O8-RX-1225",
+   "O8-RX-1247"
+  ],
+  "passes": {
+   "cache": 69,
+   "nearest": 15
+  },
+  "both": 14,
+  "totals": {
+   "cache": 116672,
+   "nearest": 156555
+  },
+  "learner": 168906,
+  "predictions": 233472,
+  "labels_range": [
+   4,
+   32
+  ]
+ },
+ "rows": [
+  {
+   "index": 0,
+   "ref": "O8-RX-0004",
+   "name": "Strict sign",
+   "class_counts": [
+    15,
+    10
+   ],
+   "status": "simulated",
+   "labels": 25,
+   "correct": 2048,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 972,
+    "gain": 0.525390625,
+    "lower": 0.3967227871618772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     229,
+     514,
+     281
+    ]
+   },
+   "nearest": {
+    "correct": 1965,
+    "gain": 0.04052734375,
+    "lower": -0.0881404940881228,
+    "positive": false,
+    "histogram": [
+     0,
+     0,
+     941,
+     83,
+     0
+    ]
+   }
+  },
+  {
+   "index": 1,
+   "ref": "O8-RX-0015",
+   "name": "Dominance",
+   "class_counts": [
+    69,
+    48
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1015,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1057,
+    "gain": -0.0205078125,
+    "lower": -0.1491756503381228,
+    "positive": false,
+    "histogram": [
+     55,
+     257,
+     433,
+     233,
+     46
+    ]
+   },
+   "nearest": {
+    "correct": 1654,
+    "gain": -0.31201171875,
+    "lower": -0.4406795565881228,
+    "positive": false,
+    "histogram": [
+     120,
+     454,
+     397,
+     51,
+     2
+    ]
+   }
+  },
+  {
+   "index": 2,
+   "ref": "O8-RX-0026",
+   "name": "Vector projection",
+   "class_counts": [
+    376,
+    246
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1357,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1027,
+    "gain": 0.1611328125,
+    "lower": 0.0324649746618772,
+    "positive": true,
+    "histogram": [
+     28,
+     165,
+     392,
+     327,
+     112
+    ]
+   },
+   "nearest": {
+    "correct": 1520,
+    "gain": -0.07958984375,
+    "lower": -0.2082576815881228,
+    "positive": false,
+    "histogram": [
+     32,
+     293,
+     518,
+     168,
+     13
+    ]
+   }
+  },
+  {
+   "index": 3,
+   "ref": "O8-RX-0037",
+   "name": "Rotational order",
+   "class_counts": [
+    327,
+    247
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1306,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1067,
+    "gain": 0.11669921875,
+    "lower": -0.0119686190881228,
+    "positive": false,
+    "histogram": [
+     33,
+     195,
+     384,
+     324,
+     88
+    ]
+   },
+   "nearest": {
+    "correct": 1476,
+    "gain": -0.0830078125,
+    "lower": -0.2116756503381228,
+    "positive": false,
+    "histogram": [
+     34,
+     274,
+     555,
+     150,
+     11
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "ref": "O8-RX-0048",
+   "name": "Residual energy",
+   "class_counts": [
+    439,
+    903
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1668,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1014,
+    "gain": 0.3193359375,
+    "lower": 0.1906680996618772,
+    "positive": true,
+    "histogram": [
+     7,
+     85,
+     349,
+     413,
+     170
+    ]
+   },
+   "nearest": {
+    "correct": 1625,
+    "gain": 0.02099609375,
+    "lower": -0.1076717440881228,
+    "positive": false,
+    "histogram": [
+     8,
+     151,
+     668,
+     184,
+     13
+    ]
+   }
+  },
+  {
+   "index": 5,
+   "ref": "O8-RX-0059",
+   "name": "Sparse coincidence",
+   "class_counts": [
+    24,
+    56
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1834,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 981,
+    "gain": 0.41650390625,
+    "lower": 0.2878360684118772,
+    "positive": true,
+    "histogram": [
+     1,
+     51,
+     294,
+     450,
+     228
+    ]
+   },
+   "nearest": {
+    "correct": 1500,
+    "gain": 0.1630859375,
+    "lower": 0.0344180996618772,
+    "positive": true,
+    "histogram": [
+     0,
+     51,
+     622,
+     317,
+     34
+    ]
+   }
+  },
+  {
+   "index": 6,
+   "ref": "O8-RX-0070",
+   "name": "Signed cancellation",
+   "class_counts": [
+    646,
+    104
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1163,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1019,
+    "gain": 0.0703125,
+    "lower": -0.0583553378381228,
+    "positive": false,
+    "histogram": [
+     17,
+     214,
+     443,
+     308,
+     42
+    ]
+   },
+   "nearest": {
+    "correct": 1218,
+    "gain": -0.02685546875,
+    "lower": -0.1555233065881228,
+    "positive": false,
+    "histogram": [
+     13,
+     184,
+     677,
+     145,
+     5
+    ]
+   }
+  },
+  {
+   "index": 7,
+   "ref": "O8-RX-0081",
+   "name": "Clipped peak",
+   "class_counts": [
+    108,
+    642
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1179,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 984,
+    "gain": 0.09521484375,
+    "lower": -0.0334529940881228,
+    "positive": false,
+    "histogram": [
+     25,
+     216,
+     394,
+     317,
+     72
+    ]
+   },
+   "nearest": {
+    "correct": 1121,
+    "gain": 0.0283203125,
+    "lower": -0.1003475253381228,
+    "positive": false,
+    "histogram": [
+     5,
+     134,
+     694,
+     180,
+     11
+    ]
+   }
+  },
+  {
+   "index": 8,
+   "ref": "O8-RX-0092",
+   "name": "Winner stability",
+   "class_counts": [
+    700,
+    50
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1440,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 994,
+    "gain": 0.2177734375,
+    "lower": 0.0891055996618772,
+    "positive": true,
+    "histogram": [
+     4,
+     144,
+     387,
+     380,
+     109
+    ]
+   },
+   "nearest": {
+    "correct": 1299,
+    "gain": 0.06884765625,
+    "lower": -0.0598201815881228,
+    "positive": false,
+    "histogram": [
+     4,
+     81,
+     715,
+     218,
+     6
+    ]
+   }
+  },
+  {
+   "index": 9,
+   "ref": "O8-RX-0103",
+   "name": "Alternating contrast",
+   "class_counts": [
+    649,
+    431
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1706,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1047,
+    "gain": 0.32177734375,
+    "lower": 0.1931095059118772,
+    "positive": true,
+    "histogram": [
+     5,
+     92,
+     337,
+     419,
+     171
+    ]
+   },
+   "nearest": {
+    "correct": 1433,
+    "gain": 0.13330078125,
+    "lower": 0.0046329434118771995,
+    "positive": true,
+    "histogram": [
+     7,
+     102,
+     559,
+     323,
+     33
+    ]
+   }
+  },
+  {
+   "index": 10,
+   "ref": "O8-RX-0114",
+   "name": "Burst recognition",
+   "class_counts": [
+    160,
+    76
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1691,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1030,
+    "gain": 0.32275390625,
+    "lower": 0.1940860684118772,
+    "positive": true,
+    "histogram": [
+     6,
+     95,
+     337,
+     404,
+     182
+    ]
+   },
+   "nearest": {
+    "correct": 1630,
+    "gain": 0.02978515625,
+    "lower": -0.0988826815881228,
+    "positive": false,
+    "histogram": [
+     4,
+     142,
+     683,
+     179,
+     16
+    ]
+   }
+  },
+  {
+   "index": 11,
+   "ref": "O8-RX-0125",
+   "name": "Crossing direction",
+   "class_counts": [
+    219,
+    130
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1965,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1007,
+    "gain": 0.4677734375,
+    "lower": 0.3391055996618772,
+    "positive": true,
+    "histogram": [
+     0,
+     19,
+     263,
+     507,
+     235
+    ]
+   },
+   "nearest": {
+    "correct": 1547,
+    "gain": 0.2041015625,
+    "lower": 0.0754337246618772,
+    "positive": true,
+    "histogram": [
+     0,
+     30,
+     591,
+     358,
+     45
+    ]
+   }
+  },
+  {
+   "index": 12,
+   "ref": "O8-RX-0136",
+   "name": "Coincident onset",
+   "class_counts": [
+    119,
+    44
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1934,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 976,
+    "gain": 0.4677734375,
+    "lower": 0.3391055996618772,
+    "positive": true,
+    "histogram": [
+     0,
+     19,
+     291,
+     451,
+     263
+    ]
+   },
+   "nearest": {
+    "correct": 1685,
+    "gain": 0.12158203125,
+    "lower": -0.0070858065881228005,
+    "positive": false,
+    "histogram": [
+     0,
+     28,
+     733,
+     249,
+     14
+    ]
+   }
+  },
+  {
+   "index": 13,
+   "ref": "O8-RX-0147",
+   "name": "Pulse regularity",
+   "class_counts": [
+    683,
+    17
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1354,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1037,
+    "gain": 0.15478515625,
+    "lower": 0.0261173184118772,
+    "positive": true,
+    "histogram": [
+     1,
+     185,
+     422,
+     328,
+     88
+    ]
+   },
+   "nearest": {
+    "correct": 1194,
+    "gain": 0.078125,
+    "lower": -0.0505428378381228,
+    "positive": false,
+    "histogram": [
+     0,
+     41,
+     783,
+     199,
+     1
+    ]
+   }
+  },
+  {
+   "index": 14,
+   "ref": "O8-RX-0158",
+   "name": "Refractory check",
+   "class_counts": [
+    177,
+    54
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 2041,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1024,
+    "gain": 0.49658203125,
+    "lower": 0.3679141934118772,
+    "positive": true,
+    "histogram": [
+     0,
+     1,
+     256,
+     516,
+     251
+    ]
+   },
+   "nearest": {
+    "correct": 1725,
+    "gain": 0.154296875,
+    "lower": 0.0256290371618772,
+    "positive": true,
+    "histogram": [
+     0,
+     4,
+     718,
+     284,
+     18
+    ]
+   }
+  },
+  {
+   "index": 15,
+   "ref": "O8-RX-0169",
+   "name": "Phase complement",
+   "class_counts": [
+    10,
+    2
+   ],
+   "status": "simulated",
+   "labels": 12,
+   "correct": 1463,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1014,
+    "gain": 0.21923828125,
+    "lower": 0.0905704434118772,
+    "positive": true,
+    "histogram": [
+     0,
+     130,
+     425,
+     359,
+     110
+    ]
+   },
+   "nearest": {
+    "correct": 640,
+    "gain": 0.40185546875,
+    "lower": 0.2731876309118772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     444,
+     337,
+     243
+    ]
+   }
+  },
+  {
+   "index": 16,
+   "ref": "O8-RX-0180",
+   "name": "Level recovery",
+   "class_counts": [
+    243,
+    108
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1193,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1024,
+    "gain": 0.08251953125,
+    "lower": -0.0461483065881228,
+    "positive": false,
+    "histogram": [
+     36,
+     200,
+     417,
+     301,
+     70
+    ]
+   },
+   "nearest": {
+    "correct": 1270,
+    "gain": -0.03759765625,
+    "lower": -0.1662654940881228,
+    "positive": false,
+    "histogram": [
+     33,
+     232,
+     551,
+     195,
+     13
+    ]
+   }
+  },
+  {
+   "index": 17,
+   "ref": "O8-RX-0191",
+   "name": "Lag replication",
+   "class_counts": [
+    1026,
+    26
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1161,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 972,
+    "gain": 0.09228515625,
+    "lower": -0.0363826815881228,
+    "positive": false,
+    "histogram": [
+     4,
+     196,
+     477,
+     301,
+     46
+    ]
+   },
+   "nearest": {
+    "correct": 1086,
+    "gain": 0.03662109375,
+    "lower": -0.0920467440881228,
+    "positive": false,
+    "histogram": [
+     1,
+     34,
+     880,
+     107,
+     2
+    ]
+   }
+  },
+  {
+   "index": 18,
+   "ref": "O8-RX-0202",
+   "name": "Transient suppression",
+   "class_counts": [
+    561,
+    492
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1377,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 984,
+    "gain": 0.19189453125,
+    "lower": 0.0632266934118772,
+    "positive": true,
+    "histogram": [
+     24,
+     128,
+     414,
+     347,
+     111
+    ]
+   },
+   "nearest": {
+    "correct": 1420,
+    "gain": -0.02099609375,
+    "lower": -0.1496639315881228,
+    "positive": false,
+    "histogram": [
+     21,
+     240,
+     545,
+     197,
+     21
+    ]
+   }
+  },
+  {
+   "index": 19,
+   "ref": "O8-RX-0213",
+   "name": "Trend reversal",
+   "class_counts": [
+    490,
+    259
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1228,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 988,
+    "gain": 0.1171875,
+    "lower": -0.0114803378381228,
+    "positive": false,
+    "histogram": [
+     29,
+     203,
+     390,
+     303,
+     99
+    ]
+   },
+   "nearest": {
+    "correct": 1443,
+    "gain": -0.10498046875,
+    "lower": -0.2336483065881228,
+    "positive": false,
+    "histogram": [
+     47,
+     296,
+     520,
+     147,
+     14
+    ]
+   }
+  },
+  {
+   "index": 20,
+   "ref": "O8-RX-0224",
+   "name": "Tile contact",
+   "class_counts": [
+    519,
+    79
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1494,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1041,
+    "gain": 0.22119140625,
+    "lower": 0.0925235684118772,
+    "positive": true,
+    "histogram": [
+     7,
+     142,
+     378,
+     385,
+     112
+    ]
+   },
+   "nearest": {
+    "correct": 1352,
+    "gain": 0.0693359375,
+    "lower": -0.0593319003381228,
+    "positive": false,
+    "histogram": [
+     1,
+     119,
+     658,
+     229,
+     17
+    ]
+   }
+  },
+  {
+   "index": 21,
+   "ref": "O8-RX-0235",
+   "name": "Box containment",
+   "class_counts": [
+    439,
+    164
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1907,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1039,
+    "gain": 0.423828125,
+    "lower": 0.2951602871618772,
+    "positive": true,
+    "histogram": [
+     3,
+     39,
+     294,
+     463,
+     225
+    ]
+   },
+   "nearest": {
+    "correct": 1644,
+    "gain": 0.12841796875,
+    "lower": -0.0002498690881228005,
+    "positive": false,
+    "histogram": [
+     1,
+     33,
+     712,
+     258,
+     20
+    ]
+   }
+  },
+  {
+   "index": 22,
+   "ref": "O8-RX-0246",
+   "name": "Raster balance",
+   "class_counts": [
+    353,
+    268
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1768,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1027,
+    "gain": 0.36181640625,
+    "lower": 0.2331485684118772,
+    "positive": true,
+    "histogram": [
+     2,
+     70,
+     318,
+     453,
+     181
+    ]
+   },
+   "nearest": {
+    "correct": 1555,
+    "gain": 0.10400390625,
+    "lower": -0.0246639315881228,
+    "positive": false,
+    "histogram": [
+     3,
+     92,
+     641,
+     265,
+     23
+    ]
+   }
+  },
+  {
+   "index": 23,
+   "ref": "O8-RX-0257",
+   "name": "Occlusion cue",
+   "class_counts": [
+    28,
+    28
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 2048,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1034,
+    "gain": 0.4951171875,
+    "lower": 0.3664493496618772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     269,
+     496,
+     259
+    ]
+   },
+   "nearest": {
+    "correct": 2041,
+    "gain": 0.00341796875,
+    "lower": -0.1252498690881228,
+    "positive": false,
+    "histogram": [
+     0,
+     0,
+     1017,
+     7,
+     0
+    ]
+   }
+  },
+  {
+   "index": 24,
+   "ref": "O8-RX-0268",
+   "name": "Center alignment",
+   "class_counts": [
+    1160,
+    50
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1038,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1019,
+    "gain": 0.00927734375,
+    "lower": -0.1193904940881228,
+    "positive": false,
+    "histogram": [
+     3,
+     249,
+     506,
+     258,
+     8
+    ]
+   },
+   "nearest": {
+    "correct": 1068,
+    "gain": -0.0146484375,
+    "lower": -0.1433162753381228,
+    "positive": false,
+    "histogram": [
+     1,
+     77,
+     897,
+     49,
+     0
+    ]
+   }
+  },
+  {
+   "index": 25,
+   "ref": "O8-RX-0279",
+   "name": "Path clearance",
+   "class_counts": [
+    241,
+    3
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 2037,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1016,
+    "gain": 0.49853515625,
+    "lower": 0.3698673184118772,
+    "positive": true,
+    "histogram": [
+     0,
+     2,
+     249,
+     523,
+     250
+    ]
+   },
+   "nearest": {
+    "correct": 2045,
+    "gain": -0.00390625,
+    "lower": -0.1325740878381228,
+    "positive": false,
+    "histogram": [
+     0,
+     8,
+     1016,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "index": 26,
+   "ref": "O8-RX-0290",
+   "name": "Landmark symmetry",
+   "class_counts": [
+    1007,
+    71
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1178,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1022,
+    "gain": 0.076171875,
+    "lower": -0.0524959628381228,
+    "positive": false,
+    "histogram": [
+     16,
+     238,
+     400,
+     314,
+     56
+    ]
+   },
+   "nearest": {
+    "correct": 1154,
+    "gain": 0.01171875,
+    "lower": -0.1169490878381228,
+    "positive": false,
+    "histogram": [
+     3,
+     114,
+     773,
+     124,
+     10
+    ]
+   }
+  },
+  {
+   "index": 27,
+   "ref": "O8-RX-0301",
+   "name": "Distinct regions",
+   "class_counts": [
+    532,
+    252
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1795,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1035,
+    "gain": 0.37109375,
+    "lower": 0.2424259121618772,
+    "positive": true,
+    "histogram": [
+     5,
+     56,
+     328,
+     444,
+     191
+    ]
+   },
+   "nearest": {
+    "correct": 1540,
+    "gain": 0.12451171875,
+    "lower": -0.0041561190881228005,
+    "positive": false,
+    "histogram": [
+     2,
+     65,
+     653,
+     284,
+     20
+    ]
+   }
+  },
+  {
+   "index": 28,
+   "ref": "O8-RX-0312",
+   "name": "Local density",
+   "class_counts": [
+    135,
+    109
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1791,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1066,
+    "gain": 0.35400390625,
+    "lower": 0.2253360684118772,
+    "positive": true,
+    "histogram": [
+     4,
+     76,
+     330,
+     419,
+     195
+    ]
+   },
+   "nearest": {
+    "correct": 1623,
+    "gain": 0.08203125,
+    "lower": -0.0466365878381228,
+    "positive": false,
+    "histogram": [
+     7,
+     116,
+     627,
+     250,
+     24
+    ]
+   }
+  },
+  {
+   "index": 29,
+   "ref": "O8-RX-0323",
+   "name": "Nearest beacon",
+   "class_counts": [
+    630,
+    580
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1596,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1050,
+    "gain": 0.2666015625,
+    "lower": 0.1379337246618772,
+    "positive": true,
+    "histogram": [
+     11,
+     128,
+     346,
+     382,
+     157
+    ]
+   },
+   "nearest": {
+    "correct": 1651,
+    "gain": -0.02685546875,
+    "lower": -0.1555233065881228,
+    "positive": false,
+    "histogram": [
+     11,
+     187,
+     680,
+     138,
+     8
+    ]
+   }
+  },
+  {
+   "index": 30,
+   "ref": "O8-RX-0334",
+   "name": "Primacy binding",
+   "class_counts": [
+    720,
+    360
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1116,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1054,
+    "gain": 0.0302734375,
+    "lower": -0.0983944003381228,
+    "positive": false,
+    "histogram": [
+     55,
+     221,
+     408,
+     287,
+     53
+    ]
+   },
+   "nearest": {
+    "correct": 1166,
+    "gain": -0.0244140625,
+    "lower": -0.1530819003381228,
+    "positive": false,
+    "histogram": [
+     23,
+     233,
+     550,
+     207,
+     11
+    ]
+   }
+  },
+  {
+   "index": 31,
+   "ref": "O8-RX-0345",
+   "name": "Recency discrimination",
+   "class_counts": [
+    720,
+    360
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1211,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 994,
+    "gain": 0.10595703125,
+    "lower": -0.0227108065881228,
+    "positive": false,
+    "histogram": [
+     40,
+     185,
+     402,
+     312,
+     85
+    ]
+   },
+   "nearest": {
+    "correct": 1221,
+    "gain": -0.0048828125,
+    "lower": -0.1335506503381228,
+    "positive": false,
+    "histogram": [
+     23,
+     203,
+     595,
+     167,
+     36
+    ]
+   }
+  },
+  {
+   "index": 32,
+   "ref": "O8-RX-0356",
+   "name": "Source memory",
+   "class_counts": [
+    378,
+    702
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1135,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1027,
+    "gain": 0.052734375,
+    "lower": -0.0759334628381228,
+    "positive": false,
+    "histogram": [
+     42,
+     211,
+     439,
+     261,
+     71
+    ]
+   },
+   "nearest": {
+    "correct": 1206,
+    "gain": -0.03466796875,
+    "lower": -0.1633358065881228,
+    "positive": false,
+    "histogram": [
+     29,
+     228,
+     570,
+     179,
+     18
+    ]
+   }
+  },
+  {
+   "index": 33,
+   "ref": "O8-RX-0367",
+   "name": "Order memory",
+   "class_counts": [
+    420,
+    420
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1266,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 996,
+    "gain": 0.1318359375,
+    "lower": 0.0031680996618771995,
+    "positive": true,
+    "histogram": [
+     32,
+     189,
+     376,
+     331,
+     96
+    ]
+   },
+   "nearest": {
+    "correct": 1221,
+    "gain": 0.02197265625,
+    "lower": -0.1066951815881228,
+    "positive": false,
+    "histogram": [
+     29,
+     203,
+     518,
+     242,
+     32
+    ]
+   }
+  },
+  {
+   "index": 34,
+   "ref": "O8-RX-0378",
+   "name": "Count memory",
+   "class_counts": [
+    746,
+    332
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1034,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1002,
+    "gain": 0.015625,
+    "lower": -0.1130428378381228,
+    "positive": false,
+    "histogram": [
+     52,
+     240,
+     404,
+     280,
+     48
+    ]
+   },
+   "nearest": {
+    "correct": 1101,
+    "gain": -0.03271484375,
+    "lower": -0.1613826815881228,
+    "positive": false,
+    "histogram": [
+     33,
+     209,
+     587,
+     182,
+     13
+    ]
+   }
+  },
+  {
+   "index": 35,
+   "ref": "O8-RX-0389",
+   "name": "Chunk association",
+   "class_counts": [
+    773,
+    278
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1236,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1067,
+    "gain": 0.08251953125,
+    "lower": -0.0461483065881228,
+    "positive": false,
+    "histogram": [
+     42,
+     210,
+     384,
+     313,
+     75
+    ]
+   },
+   "nearest": {
+    "correct": 1183,
+    "gain": 0.02587890625,
+    "lower": -0.1027889315881228,
+    "positive": false,
+    "histogram": [
+     20,
+     174,
+     584,
+     225,
+     21
+    ]
+   }
+  },
+  {
+   "index": 36,
+   "ref": "O8-RX-0400",
+   "name": "Boundary memory",
+   "class_counts": [
+    112,
+    144
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1340,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1042,
+    "gain": 0.1455078125,
+    "lower": 0.0168399746618772,
+    "positive": true,
+    "histogram": [
+     23,
+     191,
+     365,
+     355,
+     90
+    ]
+   },
+   "nearest": {
+    "correct": 1297,
+    "gain": 0.02099609375,
+    "lower": -0.1076717440881228,
+    "positive": false,
+    "histogram": [
+     13,
+     196,
+     577,
+     211,
+     27
+    ]
+   }
+  },
+  {
+   "index": 37,
+   "ref": "O8-RX-0411",
+   "name": "Novelty recognition",
+   "class_counts": [
+    898,
+    179
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1164,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 979,
+    "gain": 0.09033203125,
+    "lower": -0.0383358065881228,
+    "positive": false,
+    "histogram": [
+     24,
+     214,
+     402,
+     321,
+     63
+    ]
+   },
+   "nearest": {
+    "correct": 1185,
+    "gain": -0.01025390625,
+    "lower": -0.1389217440881228,
+    "positive": false,
+    "histogram": [
+     9,
+     173,
+     674,
+     166,
+     2
+    ]
+   }
+  },
+  {
+   "index": 38,
+   "ref": "O8-RX-0422",
+   "name": "Alternation memory",
+   "class_counts": [
+    719,
+    359
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1109,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1013,
+    "gain": 0.046875,
+    "lower": -0.0817928378381228,
+    "positive": false,
+    "histogram": [
+     39,
+     233,
+     413,
+     271,
+     68
+    ]
+   },
+   "nearest": {
+    "correct": 1132,
+    "gain": -0.01123046875,
+    "lower": -0.1398983065881228,
+    "positive": false,
+    "histogram": [
+     32,
+     212,
+     541,
+     225,
+     14
+    ]
+   }
+  },
+  {
+   "index": 39,
+   "ref": "O8-RX-0433",
+   "name": "Nested retrieval",
+   "class_counts": [
+    846,
+    423
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1053,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1066,
+    "gain": -0.00634765625,
+    "lower": -0.1350154940881228,
+    "positive": false,
+    "histogram": [
+     55,
+     253,
+     422,
+     238,
+     56
+    ]
+   },
+   "nearest": {
+    "correct": 1052,
+    "gain": 0.00048828125,
+    "lower": -0.1281795565881228,
+    "positive": false,
+    "histogram": [
+     20,
+     206,
+     573,
+     203,
+     22
+    ]
+   }
+  },
+  {
+   "index": 40,
+   "ref": "O8-RX-0444",
+   "name": "Additive induction",
+   "class_counts": [
+    540,
+    85
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1250,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1074,
+    "gain": 0.0859375,
+    "lower": -0.0427303378381228,
+    "positive": false,
+    "histogram": [
+     5,
+     216,
+     451,
+     302,
+     50
+    ]
+   },
+   "nearest": {
+    "correct": 1174,
+    "gain": 0.037109375,
+    "lower": -0.0915584628381228,
+    "positive": false,
+    "histogram": [
+     3,
+     116,
+     714,
+     184,
+     7
+    ]
+   }
+  },
+  {
+   "index": 41,
+   "ref": "O8-RX-0455",
+   "name": "Scaling induction",
+   "class_counts": [
+    336,
+    64
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1221,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 985,
+    "gain": 0.115234375,
+    "lower": -0.0134334628381228,
+    "positive": false,
+    "histogram": [
+     15,
+     194,
+     432,
+     306,
+     77
+    ]
+   },
+   "nearest": {
+    "correct": 1187,
+    "gain": 0.0166015625,
+    "lower": -0.1120662753381228,
+    "positive": false,
+    "histogram": [
+     10,
+     137,
+     697,
+     169,
+     11
+    ]
+   }
+  },
+  {
+   "index": 42,
+   "ref": "O8-RX-0466",
+   "name": "Relational analogy",
+   "class_counts": [
+    200,
+    200
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1232,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1014,
+    "gain": 0.1064453125,
+    "lower": -0.0222225253381228,
+    "positive": false,
+    "histogram": [
+     35,
+     191,
+     398,
+     321,
+     79
+    ]
+   },
+   "nearest": {
+    "correct": 1605,
+    "gain": -0.18212890625,
+    "lower": -0.3107967440881228,
+    "positive": false,
+    "histogram": [
+     69,
+     347,
+     505,
+     94,
+     9
+    ]
+   }
+  },
+  {
+   "index": 43,
+   "ref": "O8-RX-0477",
+   "name": "Prototype induction",
+   "class_counts": [
+    210,
+    190
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1379,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1018,
+    "gain": 0.17626953125,
+    "lower": 0.0476016934118772,
+    "positive": true,
+    "histogram": [
+     23,
+     158,
+     395,
+     331,
+     117
+    ]
+   },
+   "nearest": {
+    "correct": 1345,
+    "gain": 0.0166015625,
+    "lower": -0.1120662753381228,
+    "positive": false,
+    "histogram": [
+     20,
+     218,
+     526,
+     228,
+     32
+    ]
+   }
+  },
+  {
+   "index": 44,
+   "ref": "O8-RX-0488",
+   "name": "Boundary induction",
+   "class_counts": [
+    696,
+    635
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1820,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 994,
+    "gain": 0.4033203125,
+    "lower": 0.2746524746618772,
+    "positive": true,
+    "histogram": [
+     1,
+     50,
+     313,
+     442,
+     218
+    ]
+   },
+   "nearest": {
+    "correct": 1653,
+    "gain": 0.08154296875,
+    "lower": -0.0471248690881228,
+    "positive": false,
+    "histogram": [
+     0,
+     72,
+     718,
+     229,
+     5
+    ]
+   }
+  },
+  {
+   "index": 45,
+   "ref": "O8-RX-0499",
+   "name": "Exclusive cue",
+   "class_counts": [
+    6,
+    6
+   ],
+   "status": "simulated",
+   "labels": 12,
+   "correct": 2048,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1029,
+    "gain": 0.49755859375,
+    "lower": 0.3688907559118772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     253,
+     523,
+     248
+    ]
+   },
+   "nearest": {
+    "correct": 135,
+    "gain": 0.93408203125,
+    "lower": 0.8054141934118773,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     0,
+     135,
+     889
+    ]
+   }
+  },
+  {
+   "index": 46,
+   "ref": "O8-RX-0510",
+   "name": "Role reversal",
+   "class_counts": [
+    240,
+    16
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1185,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1044,
+    "gain": 0.06884765625,
+    "lower": -0.0598201815881228,
+    "positive": false,
+    "histogram": [
+     4,
+     217,
+     483,
+     274,
+     46
+    ]
+   },
+   "nearest": {
+    "correct": 1184,
+    "gain": 0.00048828125,
+    "lower": -0.1281795565881228,
+    "positive": false,
+    "histogram": [
+     4,
+     112,
+     792,
+     111,
+     5
+    ]
+   }
+  },
+  {
+   "index": 47,
+   "ref": "O8-RX-0521",
+   "name": "Exception induction",
+   "class_counts": [
+    30,
+    30
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1357,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1032,
+    "gain": 0.15869140625,
+    "lower": 0.0300235684118772,
+    "positive": true,
+    "histogram": [
+     24,
+     199,
+     348,
+     334,
+     119
+    ]
+   },
+   "nearest": {
+    "correct": 1579,
+    "gain": -0.1083984375,
+    "lower": -0.2370662753381228,
+    "positive": false,
+    "histogram": [
+     39,
+     305,
+     527,
+     145,
+     8
+    ]
+   }
+  },
+  {
+   "index": 48,
+   "ref": "O8-RX-0532",
+   "name": "Metric learning",
+   "class_counts": [
+    240,
+    384
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1139,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1020,
+    "gain": 0.05810546875,
+    "lower": -0.0705623690881228,
+    "positive": false,
+    "histogram": [
+     34,
+     225,
+     427,
+     264,
+     74
+    ]
+   },
+   "nearest": {
+    "correct": 1349,
+    "gain": -0.1025390625,
+    "lower": -0.2312069003381228,
+    "positive": false,
+    "histogram": [
+     45,
+     298,
+     514,
+     156,
+     11
+    ]
+   }
+  },
+  {
+   "index": 49,
+   "ref": "O8-RX-0543",
+   "name": "Cyclic rule",
+   "class_counts": [
+    1078,
+    214
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1215,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1014,
+    "gain": 0.09814453125,
+    "lower": -0.0305233065881228,
+    "positive": false,
+    "histogram": [
+     28,
+     203,
+     412,
+     302,
+     79
+    ]
+   },
+   "nearest": {
+    "correct": 1102,
+    "gain": 0.05517578125,
+    "lower": -0.0734920565881228,
+    "positive": false,
+    "histogram": [
+     11,
+     137,
+     629,
+     222,
+     25
+    ]
+   }
+  },
+  {
+   "index": 50,
+   "ref": "O8-RX-0554",
+   "name": "Bounded walk",
+   "class_counts": [
+    379,
+    368
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1384,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1024,
+    "gain": 0.17578125,
+    "lower": 0.0471134121618772,
+    "positive": true,
+    "histogram": [
+     17,
+     190,
+     358,
+     334,
+     125
+    ]
+   },
+   "nearest": {
+    "correct": 1416,
+    "gain": -0.015625,
+    "lower": -0.1442928378381228,
+    "positive": false,
+    "histogram": [
+     17,
+     252,
+     518,
+     220,
+     17
+    ]
+   }
+  },
+  {
+   "index": 51,
+   "ref": "O8-RX-0565",
+   "name": "Inventory feasibility",
+   "class_counts": [
+    669,
+    411
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1671,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1011,
+    "gain": 0.322265625,
+    "lower": 0.1935977871618772,
+    "positive": true,
+    "histogram": [
+     7,
+     99,
+     321,
+     421,
+     176
+    ]
+   },
+   "nearest": {
+    "correct": 1594,
+    "gain": 0.03759765625,
+    "lower": -0.0910701815881228,
+    "positive": false,
+    "histogram": [
+     4,
+     155,
+     640,
+     210,
+     15
+    ]
+   }
+  },
+  {
+   "index": 52,
+   "ref": "O8-RX-0576",
+   "name": "Toggle dynamics",
+   "class_counts": [
+    122,
+    122
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 2048,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1007,
+    "gain": 0.50830078125,
+    "lower": 0.3796329434118772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     246,
+     515,
+     263
+    ]
+   },
+   "nearest": {
+    "correct": 1161,
+    "gain": 0.43310546875,
+    "lower": 0.3044376309118772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     330,
+     501,
+     193
+    ]
+   }
+  },
+  {
+   "index": 53,
+   "ref": "O8-RX-0587",
+   "name": "First arrival",
+   "class_counts": [
+    460,
+    288
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1511,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1018,
+    "gain": 0.24072265625,
+    "lower": 0.1120548184118772,
+    "positive": true,
+    "histogram": [
+     12,
+     139,
+     352,
+     386,
+     135
+    ]
+   },
+   "nearest": {
+    "correct": 1438,
+    "gain": 0.03564453125,
+    "lower": -0.0930233065881228,
+    "positive": false,
+    "histogram": [
+     10,
+     163,
+     615,
+     216,
+     20
+    ]
+   }
+  },
+  {
+   "index": 54,
+   "ref": "O8-RX-0598",
+   "name": "Goal persistence",
+   "class_counts": [
+    495,
+    251
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1689,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1065,
+    "gain": 0.3046875,
+    "lower": 0.1760196621618772,
+    "positive": true,
+    "histogram": [
+     7,
+     105,
+     327,
+     427,
+     158
+    ]
+   },
+   "nearest": {
+    "correct": 1624,
+    "gain": 0.03173828125,
+    "lower": -0.0969295565881228,
+    "positive": false,
+    "histogram": [
+     4,
+     129,
+     700,
+     180,
+     11
+    ]
+   }
+  },
+  {
+   "index": 55,
+   "ref": "O8-RX-0609",
+   "name": "Counter reset",
+   "class_counts": [
+    1210,
+    130
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1173,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1000,
+    "gain": 0.08447265625,
+    "lower": -0.0441951815881228,
+    "positive": false,
+    "histogram": [
+     17,
+     207,
+     435,
+     316,
+     49
+    ]
+   },
+   "nearest": {
+    "correct": 1255,
+    "gain": -0.0400390625,
+    "lower": -0.1687069003381228,
+    "positive": false,
+    "histogram": [
+     11,
+     184,
+     710,
+     114,
+     5
+    ]
+   }
+  },
+  {
+   "index": 56,
+   "ref": "O8-RX-0620",
+   "name": "Repeated location",
+   "class_counts": [
+    98,
+    648
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1368,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1000,
+    "gain": 0.1796875,
+    "lower": 0.0510196621618772,
+    "positive": true,
+    "histogram": [
+     11,
+     170,
+     380,
+     366,
+     97
+    ]
+   },
+   "nearest": {
+    "correct": 1289,
+    "gain": 0.03857421875,
+    "lower": -0.0900936190881228,
+    "positive": false,
+    "histogram": [
+     7,
+     117,
+     698,
+     194,
+     8
+    ]
+   }
+  },
+  {
+   "index": 57,
+   "ref": "O8-RX-0631",
+   "name": "Actuator saturation",
+   "class_counts": [
+    688,
+    87
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1114,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1031,
+    "gain": 0.04052734375,
+    "lower": -0.0881404940881228,
+    "positive": false,
+    "histogram": [
+     15,
+     230,
+     475,
+     265,
+     39
+    ]
+   },
+   "nearest": {
+    "correct": 1205,
+    "gain": -0.04443359375,
+    "lower": -0.1731014315881228,
+    "positive": false,
+    "histogram": [
+     12,
+     195,
+     692,
+     122,
+     3
+    ]
+   }
+  },
+  {
+   "index": 58,
+   "ref": "O8-RX-0642",
+   "name": "Rotation tracking",
+   "class_counts": [
+    560,
+    186
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1305,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1036,
+    "gain": 0.13134765625,
+    "lower": 0.0026798184118771995,
+    "positive": true,
+    "histogram": [
+     34,
+     178,
+     385,
+     339,
+     88
+    ]
+   },
+   "nearest": {
+    "correct": 1109,
+    "gain": 0.095703125,
+    "lower": -0.0329647128381228,
+    "positive": false,
+    "histogram": [
+     12,
+     136,
+     547,
+     302,
+     27
+    ]
+   }
+  },
+  {
+   "index": 59,
+   "ref": "O8-RX-0653",
+   "name": "Two-axis motion",
+   "class_counts": [
+    997,
+    81
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1131,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1040,
+    "gain": 0.04443359375,
+    "lower": -0.0842342440881228,
+    "positive": false,
+    "histogram": [
+     14,
+     213,
+     493,
+     276,
+     28
+    ]
+   },
+   "nearest": {
+    "correct": 1170,
+    "gain": -0.01904296875,
+    "lower": -0.1477108065881228,
+    "positive": false,
+    "histogram": [
+     8,
+     142,
+     759,
+     111,
+     4
+    ]
+   }
+  },
+  {
+   "index": 60,
+   "ref": "O8-RX-0664",
+   "name": "Value release",
+   "class_counts": [
+    124,
+    204
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1754,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1059,
+    "gain": 0.33935546875,
+    "lower": 0.2106876309118772,
+    "positive": true,
+    "histogram": [
+     3,
+     78,
+     338,
+     431,
+     174
+    ]
+   },
+   "nearest": {
+    "correct": 1697,
+    "gain": 0.02783203125,
+    "lower": -0.1008358065881228,
+    "positive": false,
+    "histogram": [
+     3,
+     101,
+     767,
+     142,
+     11
+    ]
+   }
+  },
+  {
+   "index": 61,
+   "ref": "O8-RX-0675",
+   "name": "Threshold certainty",
+   "class_counts": [
+    218,
+    504
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1730,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1006,
+    "gain": 0.353515625,
+    "lower": 0.2248477871618772,
+    "positive": true,
+    "histogram": [
+     8,
+     84,
+     306,
+     428,
+     198
+    ]
+   },
+   "nearest": {
+    "correct": 1510,
+    "gain": 0.107421875,
+    "lower": -0.0212459628381228,
+    "positive": false,
+    "histogram": [
+     3,
+     100,
+     619,
+     278,
+     24
+    ]
+   }
+  },
+  {
+   "index": 62,
+   "ref": "O8-RX-0686",
+   "name": "Floor reconstruction",
+   "class_counts": [
+    632,
+    66
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1146,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1000,
+    "gain": 0.0712890625,
+    "lower": -0.0573787753381228,
+    "positive": false,
+    "histogram": [
+     6,
+     219,
+     467,
+     287,
+     45
+    ]
+   },
+   "nearest": {
+    "correct": 1179,
+    "gain": -0.01611328125,
+    "lower": -0.1447811190881228,
+    "positive": false,
+    "histogram": [
+     1,
+     152,
+     753,
+     115,
+     3
+    ]
+   }
+  },
+  {
+   "index": 63,
+   "ref": "O8-RX-0697",
+   "name": "Prefix pinning",
+   "class_counts": [
+    48,
+    43
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1779,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1040,
+    "gain": 0.36083984375,
+    "lower": 0.2321720059118772,
+    "positive": true,
+    "histogram": [
+     5,
+     77,
+     315,
+     428,
+     199
+    ]
+   },
+   "nearest": {
+    "correct": 1656,
+    "gain": 0.06005859375,
+    "lower": -0.0686092440881228,
+    "positive": false,
+    "histogram": [
+     1,
+     93,
+     723,
+     196,
+     11
+    ]
+   }
+  },
+  {
+   "index": 64,
+   "ref": "O8-RX-0708",
+   "name": "Cell complement",
+   "class_counts": [
+    66,
+    47
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1631,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1044,
+    "gain": 0.28662109375,
+    "lower": 0.1579532559118772,
+    "positive": true,
+    "histogram": [
+     11,
+     115,
+     324,
+     424,
+     150
+    ]
+   },
+   "nearest": {
+    "correct": 1488,
+    "gain": 0.06982421875,
+    "lower": -0.0588436190881228,
+    "positive": false,
+    "histogram": [
+     4,
+     128,
+     632,
+     241,
+     19
+    ]
+   }
+  },
+  {
+   "index": 65,
+   "ref": "O8-RX-0719",
+   "name": "Overlap consistency",
+   "class_counts": [
+    0,
+    5
+   ],
+   "status": "no fresh balanced pair"
+  },
+  {
+   "index": 66,
+   "ref": "O8-RX-0730",
+   "name": "Midpoint rounding",
+   "class_counts": [
+    658,
+    64
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1106,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1030,
+    "gain": 0.037109375,
+    "lower": -0.0915584628381228,
+    "positive": false,
+    "histogram": [
+     10,
+     247,
+     451,
+     289,
+     27
+    ]
+   },
+   "nearest": {
+    "correct": 1150,
+    "gain": -0.021484375,
+    "lower": -0.1501522128381228,
+    "positive": false,
+    "histogram": [
+     5,
+     140,
+     778,
+     96,
+     5
+    ]
+   }
+  },
+  {
+   "index": 67,
+   "ref": "O8-RX-0741",
+   "name": "Endpoint coupling",
+   "class_counts": [
+    1023,
+    63
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1086,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1041,
+    "gain": 0.02197265625,
+    "lower": -0.1066951815881228,
+    "positive": false,
+    "histogram": [
+     4,
+     270,
+     444,
+     289,
+     17
+    ]
+   },
+   "nearest": {
+    "correct": 1173,
+    "gain": -0.04248046875,
+    "lower": -0.1711483065881228,
+    "positive": false,
+    "histogram": [
+     4,
+     164,
+     775,
+     77,
+     4
+    ]
+   }
+  },
+  {
+   "index": 68,
+   "ref": "O8-RX-0752",
+   "name": "Sign repair",
+   "class_counts": [
+    28,
+    34
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1743,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 979,
+    "gain": 0.373046875,
+    "lower": 0.2443790371618772,
+    "positive": true,
+    "histogram": [
+     4,
+     70,
+     314,
+     430,
+     206
+    ]
+   },
+   "nearest": {
+    "correct": 2018,
+    "gain": -0.13427734375,
+    "lower": -0.2629451815881228,
+    "positive": false,
+    "histogram": [
+     16,
+     252,
+     747,
+     9,
+     0
+    ]
+   }
+  },
+  {
+   "index": 69,
+   "ref": "O8-RX-0763",
+   "name": "Subrange limits",
+   "class_counts": [
+    4,
+    7
+   ],
+   "status": "simulated",
+   "labels": 11,
+   "correct": 2048,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1044,
+    "gain": 0.490234375,
+    "lower": 0.3615665371618772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     272,
+     500,
+     252
+    ]
+   },
+   "nearest": {
+    "correct": 1706,
+    "gain": 0.1669921875,
+    "lower": 0.0383243496618772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     721,
+     264,
+     39
+    ]
+   }
+  },
+  {
+   "index": 70,
+   "ref": "O8-RX-0774",
+   "name": "Selector routing",
+   "class_counts": [
+    2,
+    2
+   ],
+   "status": "simulated",
+   "labels": 4,
+   "correct": 517,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1034,
+    "gain": -0.25244140625,
+    "lower": -0.3811092440881228,
+    "positive": false,
+    "histogram": [
+     122,
+     395,
+     385,
+     122,
+     0
+    ]
+   },
+   "nearest": {
+    "correct": 753,
+    "gain": -0.115234375,
+    "lower": -0.2439022128381228,
+    "positive": false,
+    "histogram": [
+     0,
+     236,
+     788,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "index": 71,
+   "ref": "O8-RX-0785",
+   "name": "Exact identification",
+   "class_counts": [
+    695,
+    382
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1122,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1011,
+    "gain": 0.05419921875,
+    "lower": -0.0744686190881228,
+    "positive": false,
+    "histogram": [
+     49,
+     214,
+     411,
+     277,
+     73
+    ]
+   },
+   "nearest": {
+    "correct": 1087,
+    "gain": 0.01708984375,
+    "lower": -0.1115779940881228,
+    "positive": false,
+    "histogram": [
+     13,
+     218,
+     543,
+     221,
+     29
+    ]
+   }
+  },
+  {
+   "index": 72,
+   "ref": "O8-RX-0796",
+   "name": "Safe choice",
+   "class_counts": [
+    1853,
+    889
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1382,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1065,
+    "gain": 0.15478515625,
+    "lower": 0.0261173184118772,
+    "positive": true,
+    "histogram": [
+     24,
+     183,
+     377,
+     332,
+     108
+    ]
+   },
+   "nearest": {
+    "correct": 1279,
+    "gain": 0.05029296875,
+    "lower": -0.0783748690881228,
+    "positive": false,
+    "histogram": [
+     8,
+     163,
+     591,
+     242,
+     20
+    ]
+   }
+  },
+  {
+   "index": 73,
+   "ref": "O8-RX-0807",
+   "name": "Feature sufficiency",
+   "class_counts": [
+    2,
+    2
+   ],
+   "status": "simulated",
+   "labels": 4,
+   "correct": 1024,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1026,
+    "gain": -0.0009765625,
+    "lower": -0.1296444003381228,
+    "positive": false,
+    "histogram": [
+     0,
+     268,
+     490,
+     266,
+     0
+    ]
+   },
+   "nearest": {
+    "correct": 749,
+    "gain": 0.13427734375,
+    "lower": 0.0056095059118771995,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     749,
+     275,
+     0
+    ]
+   }
+  },
+  {
+   "index": 74,
+   "ref": "O8-RX-0818",
+   "name": "Budget feasibility",
+   "class_counts": [
+    94,
+    129
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1889,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1024,
+    "gain": 0.42236328125,
+    "lower": 0.2936954434118772,
+    "positive": true,
+    "histogram": [
+     0,
+     34,
+     300,
+     481,
+     209
+    ]
+   },
+   "nearest": {
+    "correct": 1761,
+    "gain": 0.0625,
+    "lower": -0.0661678378381228,
+    "positive": false,
+    "histogram": [
+     1,
+     57,
+     789,
+     167,
+     10
+    ]
+   }
+  },
+  {
+   "index": 75,
+   "ref": "O8-RX-0829",
+   "name": "Candidate elimination",
+   "class_counts": [
+    431,
+    294
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1125,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1007,
+    "gain": 0.0576171875,
+    "lower": -0.0710506503381228,
+    "positive": false,
+    "histogram": [
+     47,
+     224,
+     397,
+     276,
+     80
+    ]
+   },
+   "nearest": {
+    "correct": 1190,
+    "gain": -0.03173828125,
+    "lower": -0.1604061190881228,
+    "positive": false,
+    "histogram": [
+     21,
+     222,
+     594,
+     175,
+     12
+    ]
+   }
+  },
+  {
+   "index": 76,
+   "ref": "O8-RX-0840",
+   "name": "Redundant reading",
+   "class_counts": [
+    50,
+    27
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1593,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1001,
+    "gain": 0.2890625,
+    "lower": 0.1603946621618772,
+    "positive": true,
+    "histogram": [
+     9,
+     111,
+     351,
+     385,
+     168
+    ]
+   },
+   "nearest": {
+    "correct": 1463,
+    "gain": 0.0634765625,
+    "lower": -0.0651912753381228,
+    "positive": false,
+    "histogram": [
+     0,
+     65,
+     773,
+     177,
+     9
+    ]
+   }
+  },
+  {
+   "index": 77,
+   "ref": "O8-RX-0851",
+   "name": "Joint dependency",
+   "class_counts": [
+    6,
+    6
+   ],
+   "status": "simulated",
+   "labels": 12,
+   "correct": 2048,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1032,
+    "gain": 0.49609375,
+    "lower": 0.3674259121618772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     259,
+     514,
+     251
+    ]
+   },
+   "nearest": {
+    "correct": 309,
+    "gain": 0.84912109375,
+    "lower": 0.7204532559118773,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     0,
+     309,
+     715
+    ]
+   }
+  },
+  {
+   "index": 78,
+   "ref": "O8-RX-0862",
+   "name": "Branch invariance",
+   "class_counts": [
+    823,
+    504
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1778,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1048,
+    "gain": 0.3564453125,
+    "lower": 0.2277774746618772,
+    "positive": true,
+    "histogram": [
+     2,
+     73,
+     324,
+     443,
+     182
+    ]
+   },
+   "nearest": {
+    "correct": 1658,
+    "gain": 0.05859375,
+    "lower": -0.0700740878381228,
+    "positive": false,
+    "histogram": [
+     1,
+     97,
+     720,
+     193,
+     13
+    ]
+   }
+  },
+  {
+   "index": 79,
+   "ref": "O8-RX-0873",
+   "name": "Pointer composition",
+   "class_counts": [
+    2852,
+    552
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1097,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1031,
+    "gain": 0.0322265625,
+    "lower": -0.0964412753381228,
+    "positive": false,
+    "histogram": [
+     38,
+     236,
+     419,
+     284,
+     47
+    ]
+   },
+   "nearest": {
+    "correct": 1123,
+    "gain": -0.0126953125,
+    "lower": -0.1413631503381228,
+    "positive": false,
+    "histogram": [
+     9,
+     177,
+     678,
+     151,
+     9
+    ]
+   }
+  },
+  {
+   "index": 80,
+   "ref": "O8-RX-0884",
+   "name": "Credit tracking",
+   "class_counts": [
+    96,
+    20
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1820,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 998,
+    "gain": 0.4013671875,
+    "lower": 0.2726993496618772,
+    "positive": true,
+    "histogram": [
+     4,
+     53,
+     294,
+     463,
+     210
+    ]
+   },
+   "nearest": {
+    "correct": 1723,
+    "gain": 0.04736328125,
+    "lower": -0.0813045565881228,
+    "positive": false,
+    "histogram": [
+     1,
+     103,
+     724,
+     190,
+     6
+    ]
+   }
+  },
+  {
+   "index": 81,
+   "ref": "O8-RX-0895",
+   "name": "Repetition inference",
+   "class_counts": [
+    2,
+    2
+   ],
+   "status": "simulated",
+   "labels": 4,
+   "correct": 2048,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1047,
+    "gain": 0.48876953125,
+    "lower": 0.3601016934118772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     263,
+     521,
+     240
+    ]
+   },
+   "nearest": {
+    "correct": 1061,
+    "gain": 0.48193359375,
+    "lower": 0.3532657559118772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     281,
+     499,
+     244
+    ]
+   }
+  },
+  {
+   "index": 82,
+   "ref": "O8-RX-0906",
+   "name": "Parity syndrome",
+   "class_counts": [
+    2,
+    2
+   ],
+   "status": "simulated",
+   "labels": 4,
+   "correct": 2048,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 992,
+    "gain": 0.515625,
+    "lower": 0.3869571621618772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     242,
+     508,
+     274
+    ]
+   },
+   "nearest": {
+    "correct": 1004,
+    "gain": 0.509765625,
+    "lower": 0.3810977871618772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     247,
+     510,
+     267
+    ]
+   }
+  },
+  {
+   "index": 83,
+   "ref": "O8-RX-0917",
+   "name": "Shared fault cap",
+   "class_counts": [
+    66,
+    11
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1442,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1043,
+    "gain": 0.19482421875,
+    "lower": 0.0661563809118772,
+    "positive": true,
+    "histogram": [
+     9,
+     143,
+     420,
+     344,
+     108
+    ]
+   },
+   "nearest": {
+    "correct": 1395,
+    "gain": 0.02294921875,
+    "lower": -0.1057186190881228,
+    "positive": false,
+    "histogram": [
+     0,
+     95,
+     788,
+     140,
+     1
+    ]
+   }
+  },
+  {
+   "index": 84,
+   "ref": "O8-RX-0928",
+   "name": "Report collision",
+   "class_counts": [
+    79,
+    175
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1353,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1032,
+    "gain": 0.15673828125,
+    "lower": 0.0280704434118772,
+    "positive": true,
+    "histogram": [
+     22,
+     162,
+     393,
+     367,
+     80
+    ]
+   },
+   "nearest": {
+    "correct": 1236,
+    "gain": 0.05712890625,
+    "lower": -0.0715389315881228,
+    "positive": false,
+    "histogram": [
+     8,
+     153,
+     601,
+     238,
+     24
+    ]
+   }
+  },
+  {
+   "index": 85,
+   "ref": "O8-RX-0939",
+   "name": "Forced origin",
+   "class_counts": [
+    553,
+    172
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1196,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1046,
+    "gain": 0.0732421875,
+    "lower": -0.0554256503381228,
+    "positive": false,
+    "histogram": [
+     33,
+     233,
+     373,
+     321,
+     64
+    ]
+   },
+   "nearest": {
+    "correct": 1150,
+    "gain": 0.0224609375,
+    "lower": -0.1062069003381228,
+    "positive": false,
+    "histogram": [
+     15,
+     153,
+     643,
+     197,
+     16
+    ]
+   }
+  },
+  {
+   "index": 86,
+   "ref": "O8-RX-0950",
+   "name": "Fault localization",
+   "class_counts": [
+    510,
+    510
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1216,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 992,
+    "gain": 0.109375,
+    "lower": -0.0192928378381228,
+    "positive": false,
+    "histogram": [
+     39,
+     191,
+     403,
+     289,
+     102
+    ]
+   },
+   "nearest": {
+    "correct": 1185,
+    "gain": 0.01513671875,
+    "lower": -0.1135311190881228,
+    "positive": false,
+    "histogram": [
+     20,
+     210,
+     535,
+     237,
+     22
+    ]
+   }
+  },
+  {
+   "index": 87,
+   "ref": "O8-RX-0961",
+   "name": "Selector redundancy",
+   "class_counts": [
+    0,
+    0
+   ],
+   "status": "no fresh balanced pair"
+  },
+  {
+   "index": 88,
+   "ref": "O8-RX-0972",
+   "name": "Fresh source survival",
+   "class_counts": [
+    41,
+    37
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1397,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1018,
+    "gain": 0.18505859375,
+    "lower": 0.0563907559118772,
+    "positive": true,
+    "histogram": [
+     29,
+     158,
+     358,
+     363,
+     116
+    ]
+   },
+   "nearest": {
+    "correct": 1253,
+    "gain": 0.0703125,
+    "lower": -0.0583553378381228,
+    "positive": false,
+    "histogram": [
+     7,
+     127,
+     622,
+     251,
+     17
+    ]
+   }
+  },
+  {
+   "index": 89,
+   "ref": "O8-RX-0983",
+   "name": "Live set update",
+   "class_counts": [
+    1095,
+    200
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1203,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1006,
+    "gain": 0.09619140625,
+    "lower": -0.0324764315881228,
+    "positive": false,
+    "histogram": [
+     14,
+     214,
+     421,
+     311,
+     64
+    ]
+   },
+   "nearest": {
+    "correct": 1126,
+    "gain": 0.03759765625,
+    "lower": -0.0910701815881228,
+    "positive": false,
+    "histogram": [
+     9,
+     124,
+     681,
+     201,
+     9
+    ]
+   }
+  },
+  {
+   "index": 90,
+   "ref": "O8-RX-0994",
+   "name": "Arrow reversal",
+   "class_counts": [
+    242,
+    10
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1073,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1017,
+    "gain": 0.02734375,
+    "lower": -0.1013240878381228,
+    "positive": false,
+    "histogram": [
+     4,
+     226,
+     522,
+     254,
+     18
+    ]
+   },
+   "nearest": {
+    "correct": 1194,
+    "gain": -0.05908203125,
+    "lower": -0.1877498690881228,
+    "positive": false,
+    "histogram": [
+     1,
+     173,
+     798,
+     50,
+     2
+    ]
+   }
+  },
+  {
+   "index": 91,
+   "ref": "O8-RX-1005",
+   "name": "Path composition",
+   "class_counts": [
+    190,
+    62
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1283,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1009,
+    "gain": 0.1337890625,
+    "lower": 0.0051212246618771995,
+    "positive": true,
+    "histogram": [
+     26,
+     193,
+     386,
+     319,
+     100
+    ]
+   },
+   "nearest": {
+    "correct": 1182,
+    "gain": 0.04931640625,
+    "lower": -0.0793514315881228,
+    "positive": false,
+    "histogram": [
+     15,
+     148,
+     610,
+     223,
+     28
+    ]
+   }
+  },
+  {
+   "index": 92,
+   "ref": "O8-RX-1016",
+   "name": "Fan detection",
+   "class_counts": [
+    206,
+    46
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1061,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1022,
+    "gain": 0.01904296875,
+    "lower": -0.1096248690881228,
+    "positive": false,
+    "histogram": [
+     31,
+     226,
+     470,
+     267,
+     30
+    ]
+   },
+   "nearest": {
+    "correct": 1073,
+    "gain": -0.005859375,
+    "lower": -0.1345272128381228,
+    "positive": false,
+    "histogram": [
+     12,
+     180,
+     649,
+     174,
+     9
+    ]
+   }
+  },
+  {
+   "index": 93,
+   "ref": "O8-RX-1027",
+   "name": "Legend binding",
+   "class_counts": [
+    808,
+    646
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1651,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 989,
+    "gain": 0.3232421875,
+    "lower": 0.1945743496618772,
+    "positive": true,
+    "histogram": [
+     12,
+     88,
+     320,
+     434,
+     170
+    ]
+   },
+   "nearest": {
+    "correct": 1606,
+    "gain": 0.02197265625,
+    "lower": -0.1066951815881228,
+    "positive": false,
+    "histogram": [
+     9,
+     168,
+     635,
+     193,
+     19
+    ]
+   }
+  },
+  {
+   "index": 94,
+   "ref": "O8-RX-1038",
+   "name": "Baseline shift",
+   "class_counts": [
+    64,
+    53
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 2045,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1034,
+    "gain": 0.49365234375,
+    "lower": 0.3649845059118772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     266,
+     505,
+     253
+    ]
+   },
+   "nearest": {
+    "correct": 2008,
+    "gain": 0.01806640625,
+    "lower": -0.1106014315881228,
+    "positive": false,
+    "histogram": [
+     0,
+     1,
+     985,
+     38,
+     0
+    ]
+   }
+  },
+  {
+   "index": 95,
+   "ref": "O8-RX-1049",
+   "name": "Tick interpolation",
+   "class_counts": [
+    632,
+    14
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1029,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1082,
+    "gain": -0.02587890625,
+    "lower": -0.1545467440881228,
+    "positive": false,
+    "histogram": [
+     0,
+     285,
+     509,
+     228,
+     2
+    ]
+   },
+   "nearest": {
+    "correct": 1005,
+    "gain": 0.01171875,
+    "lower": -0.1169490878381228,
+    "positive": false,
+    "histogram": [
+     0,
+     31,
+     938,
+     55,
+     0
+    ]
+   }
+  },
+  {
+   "index": 96,
+   "ref": "O8-RX-1060",
+   "name": "Error whiskers",
+   "class_counts": [
+    28,
+    23
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1943,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1039,
+    "gain": 0.44140625,
+    "lower": 0.3127384121618772,
+    "positive": true,
+    "histogram": [
+     2,
+     28,
+     294,
+     464,
+     236
+    ]
+   },
+   "nearest": {
+    "correct": 1783,
+    "gain": 0.078125,
+    "lower": -0.0505428378381228,
+    "positive": false,
+    "histogram": [
+     1,
+     38,
+     802,
+     166,
+     17
+    ]
+   }
+  },
+  {
+   "index": 97,
+   "ref": "O8-RX-1071",
+   "name": "Slope ranking",
+   "class_counts": [
+    219,
+    179
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1694,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1019,
+    "gain": 0.32958984375,
+    "lower": 0.2009220059118772,
+    "positive": true,
+    "histogram": [
+     5,
+     89,
+     333,
+     420,
+     177
+    ]
+   },
+   "nearest": {
+    "correct": 1547,
+    "gain": 0.07177734375,
+    "lower": -0.0568904940881228,
+    "positive": false,
+    "histogram": [
+     7,
+     116,
+     640,
+     245,
+     16
+    ]
+   }
+  },
+  {
+   "index": 98,
+   "ref": "O8-RX-1082",
+   "name": "Series crossover",
+   "class_counts": [
+    425,
+    200
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1292,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1045,
+    "gain": 0.12060546875,
+    "lower": -0.0080623690881228,
+    "positive": false,
+    "histogram": [
+     29,
+     201,
+     385,
+     312,
+     97
+    ]
+   },
+   "nearest": {
+    "correct": 1406,
+    "gain": -0.0556640625,
+    "lower": -0.1843319003381228,
+    "positive": false,
+    "histogram": [
+     23,
+     282,
+     526,
+     172,
+     21
+    ]
+   }
+  },
+  {
+   "index": 99,
+   "ref": "O8-RX-1093",
+   "name": "Stacked contribution",
+   "class_counts": [
+    28,
+    23
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1826,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1039,
+    "gain": 0.38427734375,
+    "lower": 0.2556095059118772,
+    "positive": true,
+    "histogram": [
+     3,
+     55,
+     303,
+     478,
+     185
+    ]
+   },
+   "nearest": {
+    "correct": 1786,
+    "gain": 0.01953125,
+    "lower": -0.1091365878381228,
+    "positive": false,
+    "histogram": [
+     2,
+     93,
+     797,
+     127,
+     5
+    ]
+   }
+  },
+  {
+   "index": 100,
+   "ref": "O8-RX-1104",
+   "name": "Forced switch",
+   "class_counts": [
+    4,
+    0
+   ],
+   "status": "no fresh balanced pair"
+  },
+  {
+   "index": 101,
+   "ref": "O8-RX-1115",
+   "name": "Site removal",
+   "class_counts": [
+    204,
+    32
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1376,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1055,
+    "gain": 0.15673828125,
+    "lower": 0.0280704434118772,
+    "positive": true,
+    "histogram": [
+     13,
+     177,
+     405,
+     334,
+     95
+    ]
+   },
+   "nearest": {
+    "correct": 1248,
+    "gain": 0.0625,
+    "lower": -0.0661678378381228,
+    "positive": false,
+    "histogram": [
+     10,
+     146,
+     594,
+     254,
+     20
+    ]
+   }
+  },
+  {
+   "index": 102,
+   "ref": "O8-RX-1126",
+   "name": "Necessary input",
+   "class_counts": [
+    117,
+    3
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 2037,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1020,
+    "gain": 0.49658203125,
+    "lower": 0.3679141934118772,
+    "positive": true,
+    "histogram": [
+     0,
+     5,
+     260,
+     496,
+     263
+    ]
+   },
+   "nearest": {
+    "correct": 1969,
+    "gain": 0.033203125,
+    "lower": -0.0954647128381228,
+    "positive": false,
+    "histogram": [
+     0,
+     2,
+     952,
+     70,
+     0
+    ]
+   }
+  },
+  {
+   "index": 103,
+   "ref": "O8-RX-1137",
+   "name": "Paired toggle",
+   "class_counts": [
+    2,
+    2
+   ],
+   "status": "simulated",
+   "labels": 4,
+   "correct": 768,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1034,
+    "gain": -0.1298828125,
+    "lower": -0.2585506503381228,
+    "positive": false,
+    "histogram": [
+     77,
+     312,
+     435,
+     200,
+     0
+    ]
+   },
+   "nearest": {
+    "correct": 768,
+    "gain": 0.0,
+    "lower": -0.1286678378381228,
+    "positive": false,
+    "histogram": [
+     0,
+     0,
+     1024,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "index": 104,
+   "ref": "O8-RX-1148",
+   "name": "Winner removal",
+   "class_counts": [
+    620,
+    130
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1568,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1012,
+    "gain": 0.271484375,
+    "lower": 0.1428165371618772,
+    "positive": true,
+    "histogram": [
+     4,
+     125,
+     344,
+     413,
+     138
+    ]
+   },
+   "nearest": {
+    "correct": 1440,
+    "gain": 0.0625,
+    "lower": -0.0661678378381228,
+    "positive": false,
+    "histogram": [
+     4,
+     110,
+     677,
+     220,
+     13
+    ]
+   }
+  },
+  {
+   "index": 105,
+   "ref": "O8-RX-1159",
+   "name": "Priority override",
+   "class_counts": [
+    0,
+    0
+   ],
+   "status": "no fresh balanced pair"
+  },
+  {
+   "index": 106,
+   "ref": "O8-RX-1170",
+   "name": "Budget cut",
+   "class_counts": [
+    1065,
+    284
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1265,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1039,
+    "gain": 0.1103515625,
+    "lower": -0.0183162753381228,
+    "positive": false,
+    "histogram": [
+     24,
+     202,
+     404,
+     312,
+     82
+    ]
+   },
+   "nearest": {
+    "correct": 1310,
+    "gain": -0.02197265625,
+    "lower": -0.1506404940881228,
+    "positive": false,
+    "histogram": [
+     21,
+     210,
+     601,
+     177,
+     15
+    ]
+   }
+  },
+  {
+   "index": 107,
+   "ref": "O8-RX-1181",
+   "name": "Witness deletion",
+   "class_counts": [
+    2190,
+    550
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1130,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 997,
+    "gain": 0.06494140625,
+    "lower": -0.0637264315881228,
+    "positive": false,
+    "histogram": [
+     32,
+     219,
+     417,
+     296,
+     60
+    ]
+   },
+   "nearest": {
+    "correct": 1109,
+    "gain": 0.01025390625,
+    "lower": -0.1184139315881228,
+    "positive": false,
+    "histogram": [
+     10,
+     183,
+     629,
+     180,
+     22
+    ]
+   }
+  },
+  {
+   "index": 108,
+   "ref": "O8-RX-1192",
+   "name": "Barrier crossing",
+   "class_counts": [
+    1199,
+    128
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1530,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1054,
+    "gain": 0.232421875,
+    "lower": 0.1037540371618772,
+    "positive": true,
+    "histogram": [
+     5,
+     143,
+     377,
+     369,
+     130
+    ]
+   },
+   "nearest": {
+    "correct": 1581,
+    "gain": -0.02490234375,
+    "lower": -0.1535701815881228,
+    "positive": false,
+    "histogram": [
+     3,
+     160,
+     747,
+     113,
+     1
+    ]
+   }
+  },
+  {
+   "index": 109,
+   "ref": "O8-RX-1203",
+   "name": "Route substitution",
+   "class_counts": [
+    404,
+    323
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1885,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1010,
+    "gain": 0.42724609375,
+    "lower": 0.2985782559118772,
+    "positive": true,
+    "histogram": [
+     3,
+     32,
+     294,
+     477,
+     218
+    ]
+   },
+   "nearest": {
+    "correct": 1629,
+    "gain": 0.125,
+    "lower": -0.0036678378381228005,
+    "positive": false,
+    "histogram": [
+     0,
+     42,
+     704,
+     258,
+     20
+    ]
+   }
+  },
+  {
+   "index": 110,
+   "ref": "O8-RX-1214",
+   "name": "Magnitude after sign",
+   "class_counts": [
+    42,
+    5
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 2048,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1050,
+    "gain": 0.4873046875,
+    "lower": 0.3586368496618772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     270,
+     510,
+     244
+    ]
+   },
+   "nearest": {
+    "correct": 2046,
+    "gain": 0.0009765625,
+    "lower": -0.1276912753381228,
+    "positive": false,
+    "histogram": [
+     0,
+     0,
+     1022,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "index": 111,
+   "ref": "O8-RX-1225",
+   "name": "Attribution after total",
+   "class_counts": [
+    3,
+    0
+   ],
+   "status": "no fresh balanced pair"
+  },
+  {
+   "index": 112,
+   "ref": "O8-RX-1236",
+   "name": "Order after count",
+   "class_counts": [
+    117,
+    117
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 2048,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1016,
+    "gain": 0.50390625,
+    "lower": 0.3752384121618772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     254,
+     508,
+     262
+    ]
+   },
+   "nearest": {
+    "correct": 1620,
+    "gain": 0.208984375,
+    "lower": 0.0803165371618772,
+    "positive": true,
+    "histogram": [
+     0,
+     0,
+     644,
+     332,
+     48
+    ]
+   }
+  },
+  {
+   "index": 113,
+   "ref": "O8-RX-1247",
+   "name": "Identity after parity",
+   "class_counts": [
+    0,
+    0
+   ],
+   "status": "no fresh balanced pair"
+  },
+  {
+   "index": 114,
+   "ref": "O8-RX-1258",
+   "name": "Spread after mean",
+   "class_counts": [
+    646,
+    698
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1944,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1040,
+    "gain": 0.44140625,
+    "lower": 0.3127384121618772,
+    "positive": true,
+    "histogram": [
+     0,
+     36,
+     277,
+     482,
+     229
+    ]
+   },
+   "nearest": {
+    "correct": 1830,
+    "gain": 0.0556640625,
+    "lower": -0.0730037753381228,
+    "positive": false,
+    "histogram": [
+     2,
+     57,
+     795,
+     165,
+     5
+    ]
+   }
+  },
+  {
+   "index": 115,
+   "ref": "O8-RX-1269",
+   "name": "Multiplicity after maximum",
+   "class_counts": [
+    675,
+    667
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1616,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 983,
+    "gain": 0.30908203125,
+    "lower": 0.1804141934118772,
+    "positive": true,
+    "histogram": [
+     15,
+     96,
+     324,
+     419,
+     170
+    ]
+   },
+   "nearest": {
+    "correct": 1235,
+    "gain": 0.18603515625,
+    "lower": 0.0573673184118772,
+    "positive": true,
+    "histogram": [
+     7,
+     99,
+     496,
+     350,
+     72
+    ]
+   }
+  },
+  {
+   "index": 116,
+   "ref": "O8-RX-1280",
+   "name": "Location after alarm",
+   "class_counts": [
+    619,
+    679
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 2035,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 983,
+    "gain": 0.513671875,
+    "lower": 0.3850040371618772,
+    "positive": true,
+    "histogram": [
+     0,
+     2,
+     229,
+     532,
+     261
+    ]
+   },
+   "nearest": {
+    "correct": 1722,
+    "gain": 0.15283203125,
+    "lower": 0.0241641934118772,
+    "positive": true,
+    "histogram": [
+     0,
+     6,
+     719,
+     279,
+     20
+    ]
+   }
+  },
+  {
+   "index": 117,
+   "ref": "O8-RX-1291",
+   "name": "Width after decision",
+   "class_counts": [
+    34,
+    17
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1949,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1029,
+    "gain": 0.44921875,
+    "lower": 0.3205509121618772,
+    "positive": true,
+    "histogram": [
+     0,
+     29,
+     281,
+     479,
+     235
+    ]
+   },
+   "nearest": {
+    "correct": 1970,
+    "gain": -0.01025390625,
+    "lower": -0.1389217440881228,
+    "positive": false,
+    "histogram": [
+     0,
+     64,
+     918,
+     41,
+     1
+    ]
+   }
+  },
+  {
+   "index": 118,
+   "ref": "O8-RX-1302",
+   "name": "Margin after victory",
+   "class_counts": [
+    18,
+    35
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1783,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1048,
+    "gain": 0.35888671875,
+    "lower": 0.2302188809118772,
+    "positive": true,
+    "histogram": [
+     5,
+     65,
+     321,
+     456,
+     177
+    ]
+   },
+   "nearest": {
+    "correct": 1693,
+    "gain": 0.0439453125,
+    "lower": -0.0847225253381228,
+    "positive": false,
+    "histogram": [
+     4,
+     117,
+     697,
+     197,
+     9
+    ]
+   }
+  },
+  {
+   "index": 119,
+   "ref": "O8-RX-1313",
+   "name": "Uniqueness after existence",
+   "class_counts": [
+    119,
+    6
+   ],
+   "status": "simulated",
+   "labels": 32,
+   "correct": 1027,
+   "max_correct": 2048,
+   "train_lookup_correct": 2048,
+   "cache": {
+    "correct": 1048,
+    "gain": -0.01025390625,
+    "lower": -0.1389217440881228,
+    "positive": false,
+    "histogram": [
+     0,
+     265,
+     516,
+     242,
+     1
+    ]
+   },
+   "nearest": {
+    "correct": 1251,
+    "gain": -0.109375,
+    "lower": -0.2380428378381228,
+    "positive": false,
+    "histogram": [
+     0,
+     244,
+     760,
+     20,
+     0
+    ]
+   }
+  }
+ ]
+}

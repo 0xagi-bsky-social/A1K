@@ -1,0 +1,233 @@
+{
+  "report/Prune.lean": {
+    "N9.inherited": [],
+    "N9.rightCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "N9.necessary": [],
+    "N9.equivalent": [
+      "Quot.sound",
+      "propext"
+    ],
+    "N9.bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "report/Joint9.lean": {
+    "Joint9.transfer": [],
+    "Joint9.block": [],
+    "Joint9.withdrawal": [],
+    "Joint9.invalidate": [],
+    "Joint9.continuation": []
+  },
+  "report/Wire9.lean": {
+    "Wire9.direct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Wire9.boundary": [],
+    "Wire9.endpoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "evidence/Guard.lean": {
+    "O9.sound": [],
+    "O9.obstruction": [],
+    "O9.complete": [],
+    "O9.ternary": [
+      "Quot.sound",
+      "propext"
+    ],
+    "O9.oneRead": [
+      "Quot.sound",
+      "propext"
+    ],
+    "O9.paidSet": [
+      "Quot.sound",
+      "propext"
+    ],
+    "O9.sharedFailure": []
+  },
+  "evidence/Joint9.lean": {
+    "Joint9.transfer": [],
+    "Joint9.block": []
+  },
+  "evidence/Private9.lean": {
+    "Private9.equalLog": [],
+    "Private9.blocked": []
+  },
+  "evidence/Wire9.lean": {
+    "Wire9.direct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Wire9.boundary": []
+  },
+  "baseline/Order.lean": {
+    "Order8.stable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Order8.bucket_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "baseline/Fibre.lean": {
+    "PeerO8.fibre": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PeerO8.pairwise_fails": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "baseline/Rank8.lean": {
+    "Rank8.splitDigit": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Rank8.bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Rank8.step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rank8.loop_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rank8.inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rank8.perm": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Rank8.packed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rank8.pop_at_index": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rank8.bytes": [
+      "propext"
+    ],
+    "Rank8.serial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rank8.ordered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rank8.forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rank8.fold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rank8.byteShape": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Rank8.negativeTest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "baseline/Release8.lean": {
+    "Noema8.mem": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Noema8.release_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Noema8.blocked": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Noema8.refine_common": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Noema8.compose": [],
+    "Noema8.radix": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Noema8.weak": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Noema8.aligned": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "Supplement.lean": {
+    "Companion.purchase_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Companion.coordinate_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Companion.restored": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Companion.tie_witness": [],
+    "Companion.dist_self": [
+      "propext"
+    ],
+    "Companion.via_word": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Companion.collision_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Companion.impossible_joint": [
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}
